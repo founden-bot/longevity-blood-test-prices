@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.longevityfrontier/longevity-review",
+  "title": "Longevity Review",
+  "description": "PhenoAge, HOMA-IR & Omega-3 calculators, US blood-panel cost optimizer, and longevity trial grades.",
+  "version": "1.1.0",
+  "websiteUrl": "https://longevityfrontier.co",
+  "repository": {
+    "url": "https://github.com/founden-bot/longevity-blood-test-prices",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://longevityfrontier.co/api/mcp"
+    }
+  ]
+}
