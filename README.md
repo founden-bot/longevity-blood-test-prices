@@ -1,49 +1,69 @@
-# Longevity Review Open Dataset: US Blood-Test Prices, Human Evidence Grades & PhenoAge Reference
+# Longevity Review Open Dataset (2027): US Blood-Test Prices, Optimal Ranges, Protocols & Clinical Calculators
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24819271-blue.svg)](https://zenodo.org/records/24819271)
 
-Open, citation-ready longevity dataset published by **[Longevity Review](https://longevityfrontier.co)** under **CC BY 4.0**. Includes:
+Open, citation-ready 2027 longevity dataset published by **[Longevity Review](https://longevityfrontier.co)** under **CC BY 4.0**. Designed for researchers, clinicians, longevity writers, AI agents, and developers building evidence-based blood-work and healthspan tools.
 
-- **55 evidence-graded longevity interventions** (G1 proven in people through G7 claim outruns evidence) backed by **354 completed human clinical trials** ([data/interventions.csv](data/interventions.csv), [data/human-trials.csv](data/human-trials.csv), [data/human-trials-summary.json](data/human-trials-summary.json)).
-- **Verified December 2026 US self-order blood-test & longevity telehealth prices** across Quest Diagnostics and Labcorp brokers ([data/longevity-prices.json](data/longevity-prices.json), [data/longevity-prices.md](data/longevity-prices.md), live index at [longevityfrontier.co/labs/price-index](https://longevityfrontier.co/labs/price-index)).
-- **Morgan Levine (2018) / Liu (2019) PhenoAge biological-age reference math** ([data/phenoage-reference.json](data/phenoage-reference.json)).
-- **Free, No-Auth Remote MCP Server** for AI assistants (`https://longevityfrontier.co/api/mcp`).
-- **Free 1-Line Embeddable Calculators** for longevity Substacks, blogs, coaches, and clinics (`https://longevityfrontier.co/embed`).
+## Dataset Files (CC BY 4.0)
+
+| File | Format | Scope | Live Companion Tool / Hub |
+| :--- | :--- | :--- | :--- |
+| `data/single-biomarker-costs.csv` / `.json` | CSV, JSON | 27 single-biomarker US self-order lowest cash-pay prices (Quest, Labcorp, at-home DBS), reference vs longevity targets | [27 Biomarker Price Guides](https://longevityfrontier.co/labs/tests) & [Panel Builder](https://longevityfrontier.co/labs/panel-builder) |
+| `data/phenoage-optimal-ranges-2027.csv` / `.json` | CSV, JSON | All 9 Morgan Levine (2018) / Liu (2019) PhenoAge markers, coefficients, US/SI units, standard vs optimal longevity ranges | [PhenoAge Calculator](https://longevityfrontier.co/labs/phenoage-calculator) |
+| `data/homa-ir-thresholds-2027.csv` / `.json` | CSV, JSON | Peer-reviewed HOMA-IR (Matthews 1985), QUICKI (Katz 2000), and TG:HDL clinical insulin-resistance bands & SI conversions | [HOMA-IR Calculator](https://longevityfrontier.co/labs/homa-ir-calculator) |
+| `data/omega3-index-dosing-2027.csv` / `.json` | CSV, JSON | Harris & von Schacky risk zones + Walker et al. (AJCN 2019) EPA+DHA daily dosing matrix by baseline % (3.0%-8.0%), body weight, and rTG vs ethyl ester form | [Omega-3 Index Calculator](https://longevityfrontier.co/labs/omega3-index-calculator) |
+| `data/longevity-protocols-2027.csv` / `.json` | CSV, JSON | 10 goal-based 2027 blood-work protocols (ApoB Heart, PhenoAge, Metabolic/HOMA-IR, Hormones, Rapamycin/NAD+, Menopause, Athletes, At-Home) with DIY cost math | [2027 Longevity Protocols](https://longevityfrontier.co/labs/protocols) |
+| `data/interventions.csv` | CSV | 55 evidence-graded longevity interventions (G1 proven in people through G7 claim outruns evidence) | [Evidence Matrix](https://longevityfrontier.co) |
+| `data/human-trials.csv` & `human-trials-summary.json` | CSV, JSON | 354 completed human clinical trials indexed by intervention and endpoint | [Human Trials Index](https://longevityfrontier.co) |
+| `data/longevity-prices.json` / `.md` | JSON, MD | Full verified US self-order lab broker & longevity telehealth 12-month cash-pay index | [Live Price Index](https://longevityfrontier.co/labs/price-index) |
+| `docs/2027-longevity-blood-test-benchmark.md` | MD | 2027 US Longevity Blood Test Benchmark report (DIY Quest/Labcorp vs $199-$489 annual memberships) | [15 Provider Comparisons](https://longevityfrontier.co/labs/compare) |
 
 ---
 
-## Verified December 2026 US Cash-Pay Blood Test Benchmarks
+## Live Interactive Calculators & Buyer Tools
+
+- **[Morgan Levine PhenoAge Biological Age Calculator](https://longevityfrontier.co/labs/phenoage-calculator)**: Computes PhenoAge biological age, 10-year mortality score `M`, and per-marker year drivers in US or SI units, with a 9-marker DIY Quest blood panel from $54.40 net.
+- **[HOMA-IR, QUICKI & TG:HDL Insulin Resistance Calculator](https://longevityfrontier.co/labs/homa-ir-calculator)**: Instant fasting glucose + fasting insulin sensitivity scoring with US/SI unit switching and lowest cash-pay fasting insulin lab routes.
+- **[Omega-3 Index & EPA+DHA Dosing Calculator](https://longevityfrontier.co/labs/omega3-index-calculator)**: Estimates daily EPA+DHA dose (triglyceride vs ethyl ester) required to reach the >= 8.0% RBC Omega-3 Index longevity band, paired with CLIA at-home testing.
+- **[2027 Interactive Longevity Blood Panel Builder](https://longevityfrontier.co/labs/panel-builder)**: Select up to 16 core longevity biomarkers (ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Cystatin C, Omega-3 Index, Hormones) to compare DIY Quest/Labcorp/OmegaQuant pricing against Superpower ($199/yr), Function Health ($365/yr), and InsideTracker ($489).
+- **[10 Goal-Based 2027 Longevity Lab Protocols](https://longevityfrontier.co/labs/protocols)**: Exact biomarker lists, retest cadences, and verified DIY self-order math by health goal.
+- **[Verified Lab & Clinic Deal Codes Hub](https://longevityfrontier.co/codes)**: Active, verified discount codes and real all-in annual price breakdowns (including draw fees).
+
+---
+
+## Verified 2027 US Cash-Pay Blood Test Benchmarks
 
 | Panel / Goal | Cheapest Self-Order Route | Verified Code | Est. Net Price (HSA/FSA Eligible) |
 | :--- | :--- | :--- | :--- |
-| Levine PhenoAge 3-Test (CMP + CBC w/ Diff + hs-CRP) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $66.28 list (+ $12.95 draw) |
-| 5-Test Longevity Baseline (ApoB + HbA1c + hs-CRP + CMP + CBC) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $114.20 list (+ $12.95 draw) |
-| Cardiometabolic + ApoB + Lp(a) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $127.00 list (+ $12.95 draw) |
+| Levine PhenoAge 3-Test (CMP + CBC w/ Diff + hs-CRP) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $54.40 - $66.28 (+ $12.95 draw) |
+| 5-Test Longevity Baseline (ApoB + HbA1c + hs-CRP + CMP + CBC) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $110.02 net (+ $12.95 draw) |
+| Cardiometabolic + ApoB + Lp(a) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $120.90 net (+ $12.95 draw) |
 | 120+ Biomarker Quest Sweep (No Subscription) | Vitals Vault (Quest) | None needed | $99 all-in ($0 draw fee) |
 | 140+ Quest Sweep w/ ApoB & Fasting Insulin | Vitals Vault (Quest) | None needed | $199 all-in ($0 draw fee) |
+| At-Home RBC Omega-3 Index (CLIA Dried Blood Spot) | OmegaQuant | Check `/codes` | From $54.95 ($0 draw fee) |
 | Labcorp Walk-In (Lp(a) / HbA1c / CBC+CMP) | Private MD Labs | `JUSTIN774` (15% off) | ~$33 to $48.45 |
 | Standalone ApoB / hs-CRP All-In Draw | Everlywell | None needed | $50 ApoB / $56 hs-CRP |
 
-Compare custom biomarker combinations live: **[Custom Longevity Lab Panel Cost Optimizer](https://longevityfrontier.co/labs/panel-optimizer)** | **[Function Health vs InsideTracker vs DIY Break-Even Calculator](https://longevityfrontier.co/labs/membership-vs-diy)** | **[Verified Promo Codes Hub](https://longevityfrontier.co/labs/coupons)**
-
 ---
 
-## Free 1-Line Embeddable Calculators (Blogs, Clinics & Coaches)
+## Free 1-Line Embeddable Calculators (Substacks, Blogs, Clinics & Coaches)
 
-Drop either calculator onto any HTTPS website (WordPress, Ghost, Webflow, Notion, or custom HTML) in one line. Zero API keys, zero logins, and zero reader blood values stored on our servers.
+Drop any of our four calculators onto any HTTPS website (WordPress, Ghost, Webflow, Notion, or custom HTML) in one line. Zero API keys, zero logins, and zero reader blood values stored on our servers. Grab custom tags or Substack-friendly links at **[longevityfrontier.co/embed](https://longevityfrontier.co/embed)**.
 
-### 1. Morgan Levine PhenoAge Biological Age Calculator (US + SI Units)
 ```html
-<iframe src="https://longevityfrontier.co/embed/phenoage?from=embed_github" title="Morgan Levine PhenoAge Biological Age Calculator by Longevity Review" width="100%" height="920" style="border:1px solid #e5e7eb;border-radius:8px;max-width:780px;background:#fff;" loading="lazy"></iframe>
-```
+<!-- 1. PhenoAge Biological Age Calculator (US + SI) -->
+<iframe src="https://longevityfrontier.co/embed/phenoage?from=embed_github" title="PhenoAge Biological Age Calculator by Longevity Review" width="100%" height="920" style="border:1px solid #e5e7eb;border-radius:8px;max-width:780px;background:#fff;" loading="lazy"></iframe>
 
-### 2. Custom Longevity Lab Panel Cost Optimizer
-```html
+<!-- 2. HOMA-IR & QUICKI Insulin Resistance Calculator (US + SI) -->
+<iframe src="https://longevityfrontier.co/embed/homa-ir?from=embed_github" title="HOMA-IR Insulin Resistance Calculator by Longevity Review" width="100%" height="780" style="border:1px solid #e5e7eb;border-radius:8px;max-width:780px;background:#fff;" loading="lazy"></iframe>
+
+<!-- 3. Omega-3 Index EPA+DHA Dosing Calculator -->
+<iframe src="https://longevityfrontier.co/embed/omega3-index?from=embed_github" title="Omega-3 Index Dosing Calculator by Longevity Review" width="100%" height="780" style="border:1px solid #e5e7eb;border-radius:8px;max-width:780px;background:#fff;" loading="lazy"></iframe>
+
+<!-- 4. Custom Longevity Lab Panel Cost Optimizer -->
 <iframe src="https://longevityfrontier.co/embed/panel-optimizer?from=embed_github" title="Custom Longevity Lab Panel Cost Optimizer by Longevity Review" width="100%" height="980" style="border:1px solid #e5e7eb;border-radius:8px;max-width:780px;background:#fff;" loading="lazy"></iframe>
 ```
-
-Customize your newsletter tag or grab Substack-friendly links at **[longevityfrontier.co/embed](https://longevityfrontier.co/embed)**.
 
 ---
 
@@ -68,23 +88,17 @@ Longevity Review hosts a public, read-only Streamable HTTP **Model Context Proto
 ```
 
 ### Exposed MCP Tools
-1. `calculate_phenoage`: Computes Morgan Levine (2018) / Liu (2019) PhenoAge biological age, 10-year mortality score `M`, and per-marker drivers (US or SI units).
-2. `compare_lab_panel_prices`: Computes lowest verified US cash-pay self-order lab routes for any custom biomarker combination.
-3. `compare_longevity_telehealth`: Ranks verified 12-month US cash-pay telehealth costs by goal (GLP-1, TRT, longevity Rx, NAD+) and state.
-4. `lookup_longevity_evidence`: Queries human evidence grades (G1-G7) and clinical trial summaries across the graded corpus.
+1. `calculate_phenoage`: Computes Morgan Levine (2018) / Liu (2019) PhenoAge biological age, 10-year mortality score `M`, and per-marker year drivers (US or SI units).
+2. `calculate_homa_ir`: Computes HOMA-IR, QUICKI, and optional TG:HDL insulin-resistance score and clinical band (US or SI units).
+3. `calculate_omega3_dose`: Computes RBC Omega-3 Index cardiovascular risk band and daily EPA+DHA dosing target (triglyceride vs ethyl ester) to reach >= 8.0%.
+4. `compare_lab_panel_prices`: Computes lowest verified US cash-pay self-order lab routes for any custom biomarker combination.
+5. `compare_longevity_telehealth`: Ranks verified 12-month US cash-pay telehealth costs by goal (GLP-1, TRT, longevity Rx, NAD+) and state.
+6. `lookup_longevity_evidence`: Queries human evidence grades (G1-G7) and clinical trial summaries across the graded corpus.
 
 ---
 
 ## Citation
 
-> Longevity Review (2026). *Evidence-Graded Longevity Interventions, Human Trials, and Open US Biomarker Price Index*. Zenodo DOI: [10.5281/zenodo.24819271](https://zenodo.org/records/24819271). Available at `https://longevityfrontier.co/labs/price-index`.
+> Longevity Review (2026-2027). *Evidence-Graded Longevity Interventions, Human Trials, Clinical Calculator Reference Tables, and Open US Biomarker Price Index*. Zenodo DOI: [10.5281/zenodo.24819271](https://zenodo.org/records/24819271). Live calculators and price index at `https://longevityfrontier.co/labs/price-index`.
 
 Educational only, not medical advice. Licensed under [CC BY 4.0](LICENSE).
-
-
-## 2027 Benchmark Report & Interactive Tools
-
-- **[2027 US Longevity Blood Test Price Benchmark](docs/2027-longevity-blood-test-benchmark.md)** - summary findings across 27 single-biomarker self-order tests vs $199 to $489 annual memberships (CC BY 4.0).
-- **[2027 Interactive Longevity Blood Panel Builder](https://longevityfrontier.co/labs/panel-builder)** - toggle 16 biomarkers (including ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Cystatin C, and Omega-3 Index) to compare lowest DIY Quest/Labcorp/OmegaQuant pricing vs Superpower ($199/yr), Function Health ($365/yr), and InsideTracker ($489).
-- **[27 Single-Biomarker US Self-Order Price Guides](https://longevityfrontier.co/labs/tests)** - line-by-line Quest and Labcorp cash-pay prices.
-- **[15 Head-to-Head 2027 Provider Comparisons](https://longevityfrontier.co/labs/compare)** - side-by-side price math across Function Health, InsideTracker, Superpower, Vitals Vault, Ulta Lab Tests, Private MD Labs, Walk-In Lab, Everlywell, and OmegaQuant.

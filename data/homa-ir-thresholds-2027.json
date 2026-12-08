@@ -1,0 +1,125 @@
+{
+  "schema_version": "2027.1",
+  "license": "CC BY 4.0",
+  "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator",
+  "embed_url": "https://longevityfrontier.co/embed/homa-ir",
+  "mcp_tool": "calculate_homa_ir",
+  "si_conversions": {
+    "glucose_mmol_to_mgdl": 18.0182,
+    "insulin_pmol_to_uiu": 6.945,
+    "tg_mmol_to_mgdl": 88.57,
+    "hdl_mmol_to_mgdl": 38.67
+  },
+  "thresholds": [
+    {
+      "metric": "HOMA-IR",
+      "band_id": "optimal",
+      "band_label": "Optimal insulin sensitivity",
+      "threshold_us": "< 1.0",
+      "formula": "(Fasting Glucose mg/dL * Fasting Insulin uIU/mL) / 405",
+      "citation": "Matthews et al., Diabetologia (1985)",
+      "clinical_interpretation": "Fasting glucose and insulin sit in the most insulin-sensitive clinical band.",
+      "retest_cadence": "Annual",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "HOMA-IR",
+      "band_id": "normal",
+      "band_label": "Normal range",
+      "threshold_us": "1.0 - 1.8",
+      "formula": "(Fasting Glucose mg/dL * Fasting Insulin uIU/mL) / 405",
+      "citation": "Matthews et al., Diabetologia (1985)",
+      "clinical_interpretation": "Within standard non-diabetic reference ranges; watch upward drift over time with annual fasting insulin and HbA1c.",
+      "retest_cadence": "Annual",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "HOMA-IR",
+      "band_id": "early_ir",
+      "band_label": "Early insulin resistance",
+      "threshold_us": "1.9 - 2.8",
+      "formula": "(Fasting Glucose mg/dL * Fasting Insulin uIU/mL) / 405",
+      "citation": "Matthews et al., Diabetologia (1985)",
+      "clinical_interpretation": "Signals early hyperinsulinemia that routine fasting glucose alone often misses. Pair with HbA1c and ApoB.",
+      "retest_cadence": "Every 3 to 6 months",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "HOMA-IR",
+      "band_id": "significant_ir",
+      "band_label": "Elevated insulin resistance",
+      "threshold_us": ">= 2.9",
+      "formula": "(Fasting Glucose mg/dL * Fasting Insulin uIU/mL) / 405",
+      "citation": "Matthews et al., Diabetologia (1985)",
+      "clinical_interpretation": "Strongly associated with progressive metabolic dysfunction and elevated cardiometabolic risk. Confirm with repeat fasting labs and clinical follow-up.",
+      "retest_cadence": "Every 3 months with clinician",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "QUICKI",
+      "band_id": "optimal",
+      "band_label": "High insulin sensitivity",
+      "threshold_us": ">= 0.382",
+      "formula": "1 / (log10(Fasting Insulin uIU/mL) + log10(Fasting Glucose mg/dL))",
+      "citation": "Katz et al., JCEM (2000)",
+      "clinical_interpretation": "Corresponds closely to HOMA-IR < 1.0 and strong clamp-measured insulin sensitivity.",
+      "retest_cadence": "Annual",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "QUICKI",
+      "band_id": "normal",
+      "band_label": "Normal insulin sensitivity",
+      "threshold_us": "0.340 - 0.381",
+      "formula": "1 / (log10(Fasting Insulin uIU/mL) + log10(Fasting Glucose mg/dL))",
+      "citation": "Katz et al., JCEM (2000)",
+      "clinical_interpretation": "Standard non-diabetic metabolic sensitivity range.",
+      "retest_cadence": "Annual",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "QUICKI",
+      "band_id": "insulin_resistant",
+      "band_label": "Insulin resistance",
+      "threshold_us": "< 0.340",
+      "formula": "1 / (log10(Fasting Insulin uIU/mL) + log10(Fasting Glucose mg/dL))",
+      "citation": "Katz et al., JCEM (2000)",
+      "clinical_interpretation": "Consistent with insulin resistance and impaired glucose disposal.",
+      "retest_cadence": "Every 3 to 6 months",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "TG:HDL Ratio",
+      "band_id": "optimal",
+      "band_label": "Optimal",
+      "threshold_us": "< 1.5 (mg/dL ratio)",
+      "formula": "Fasting Triglycerides (mg/dL) / HDL-C (mg/dL)",
+      "citation": "McLaughlin et al., Ann Intern Med (2003)",
+      "clinical_interpretation": "Low probability of small dense LDL predominance and hepatic insulin resistance.",
+      "retest_cadence": "Annual",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "TG:HDL Ratio",
+      "band_id": "borderline",
+      "band_label": "Borderline",
+      "threshold_us": "1.5 - 2.9 (mg/dL ratio)",
+      "formula": "Fasting Triglycerides (mg/dL) / HDL-C (mg/dL)",
+      "citation": "McLaughlin et al., Ann Intern Med (2003)",
+      "clinical_interpretation": "Intermediate metabolic risk; track alongside ApoB and fasting insulin.",
+      "retest_cadence": "Every 6 to 12 months",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    },
+    {
+      "metric": "TG:HDL Ratio",
+      "band_id": "elevated",
+      "band_label": "Elevated",
+      "threshold_us": ">= 3.0 (mg/dL ratio)",
+      "formula": "Fasting Triglycerides (mg/dL) / HDL-C (mg/dL)",
+      "citation": "McLaughlin et al., Ann Intern Med (2003)",
+      "clinical_interpretation": "Elevated surrogate marker of insulin resistance and atherogenic dyslipidemia.",
+      "retest_cadence": "Every 3 to 6 months",
+      "calculator_url": "https://longevityfrontier.co/labs/homa-ir-calculator"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "schema_version": "2027.1",
+  "license": "CC BY 4.0",
+  "hub_url": "https://longevityfrontier.co/labs/protocols",
+  "count": 10,
+  "protocols": [
+    {
+      "slug": "apob-heart-longevity-panel-2027",
+      "title": "ApoB & Heart Longevity Blood Panel (2027 Protocol)",
+      "short_title": "ApoB & Heart Longevity",
+      "cadence": "Annual ApoB/HbA1c/hs-CRP; once-in-a-lifetime Lp(a)",
+      "estimated_diy_cost_usd": "$120.90 - $199",
+      "direct_answer": "Atherosclerotic cardiovascular disease remains the #1 threat to human healthspan. Measuring ApoB (every plaque-forming particle), once-in-a-lifetime Lp(a), hs-CRP, HbA1c, and Omega-3 Index costs $120.90 to $199 without a doctor or annual subscription.",
+      "optimizer_marker_ids": [
+        "apob",
+        "lpa",
+        "hscrp",
+        "hba1c",
+        "lipid_panel",
+        "omega_3"
+      ],
+      "biomarkers": [
+        {
+          "marker": "Apolipoprotein B (ApoB)",
+          "target": "< 60-80 mg/dL",
+          "retest": "Every 6-12 mo",
+          "whyShort": "Direct atherogenic particle count"
+        },
+        {
+          "marker": "Lipoprotein(a) [Lp(a)]",
+          "target": "< 75 nmol/L",
+          "retest": "Once in lifetime",
+          "whyShort": "Genetic independent plaque risk"
+        },
+        {
+          "marker": "hs-CRP",
+          "target": "< 0.5-1.0 mg/L",
+          "retest": "Annual",
+          "whyShort": "Residual vascular inflammation"
+        },
+        {
+          "marker": "HbA1c",
+          "target": "< 5.3%",
+          "retest": "Annual",
+          "whyShort": "90-day glycemic exposure"
+        },
+        {
+          "marker": "Omega-3 Index",
+          "target": ">= 8.0%",
+          "retest": "Annual",
+          "whyShort": "Cardiovascular mortality predictor"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/apob-heart-longevity-panel-2027"
+    },
+    {
+      "slug": "at-home-omega-3-vitamin-d-2027",
+      "title": "At-Home Omega-3 Index & Vitamin D Blood Protocol (2027)",
+      "short_title": "At-Home Omega-3 & Vitamin D",
+      "cadence": "Baseline, then 16 weeks after changing EPA/DHA dose",
+      "estimated_diy_cost_usd": "$54.95 - $104",
+      "direct_answer": "If you want to verify omega-3 supplementation and vitamin D status without booking a venous draw, OmegaQuant's CLIA dried blood spot kit ($54.95 Basic, $0 draw fee) pairs cleanly with at-home HbA1c ($49) or a single annual Quest draw.",
+      "optimizer_marker_ids": [
+        "omega_3",
+        "vitamin_d",
+        "hba1c"
+      ],
+      "biomarkers": [
+        {
+          "marker": "Omega-3 Index (EPA+DHA)",
+          "target": "8.0% - 11.0%",
+          "retest": "4 mo after change",
+          "whyShort": "RBC turnover takes ~120 days"
+        },
+        {
+          "marker": "25-OH Vitamin D",
+          "target": "30 - 50 ng/mL",
+          "retest": "Annual (winter)",
+          "whyShort": "Avoids deficiency & over-dosing"
+        },
+        {
+          "marker": "HbA1c",
+          "target": "< 5.3%",
+          "retest": "Annual",
+          "whyShort": "Baseline metabolic anchor"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/at-home-omega-3-vitamin-d-2027"
+    },
+    {
+      "slug": "nad-nmn-rapamycin-baseline-blood-work-2027",
+      "title": "NAD+, NMN & Rapamycin Baseline Blood Work Protocol (2027)",
+      "short_title": "NAD+, NMN & Rapamycin Labs",
+      "cadence": "Baseline before starting, then 8-12 weeks after",
+      "estimated_diy_cost_usd": "$110.02 - $199",
+      "direct_answer": "Before starting off-label rapamycin or spending $600+/year on NMN/NAD+ stacks, lock in objective 90-day safety and aging markers: CBC with differential (white cells/platelets), CMP (glucose, liver, kidney), ApoB, HbA1c, and hs-CRP ($110.02 net at Quest).",
+      "optimizer_marker_ids": [
+        "apob",
+        "hba1c",
+        "hscrp",
+        "phenoage_base",
+        "fasting_insulin",
+        "liver_panel"
+      ],
+      "biomarkers": [
+        {
+          "marker": "CBC with Differential",
+          "target": "WBC 4.0-5.8, Plt norm",
+          "retest": "8-12 weeks",
+          "whyShort": "Tracks mTOR hematologic safety"
+        },
+        {
+          "marker": "Fasting Glucose & HbA1c",
+          "target": "< 86 mg/dL, < 5.3%",
+          "retest": "8-12 weeks",
+          "whyShort": "Catches rapamycin hyperglycemia"
+        },
+        {
+          "marker": "ApoB",
+          "target": "< 70-80 mg/dL",
+          "retest": "8-12 weeks",
+          "whyShort": "Catches rapamycin lipid drift"
+        },
+        {
+          "marker": "CMP (Liver & Kidney)",
+          "target": "ALT/AST < 25, eGFR > 90",
+          "retest": "8-12 weeks",
+          "whyShort": "Organ safety baseline"
+        },
+        {
+          "marker": "hs-CRP + PhenoAge",
+          "target": "< 0.5 mg/L",
+          "retest": "90 days",
+          "whyShort": "Objective aging-score tracking"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/nad-nmn-rapamycin-baseline-blood-work-2027"
+    },
+    {
+      "slug": "mens-40-plus-annual-longevity-panel-2027",
+      "title": "Men's 40+ Annual Longevity Blood Panel (2027 Protocol)",
+      "short_title": "Men's 40+ Annual Panel",
+      "cadence": "Annual morning fasting draw (before 10:00 AM for testosterone)",
+      "estimated_diy_cost_usd": "$165 - $250",
+      "direct_answer": "For men 40+, cardiovascular particle load (ApoB + once-in-a-lifetime Lp(a)), insulin resistance, kidney filtration (Cystatin C), Levine PhenoAge (CMP + CBC + hs-CRP), and morning LC/MS-MS Free & Total Testosterone form a complete annual baseline for $165 to $250 DIY.",
+      "optimizer_marker_ids": [
+        "apob",
+        "lpa",
+        "hba1c",
+        "hscrp",
+        "phenoage_base",
+        "fasting_insulin",
+        "testosterone",
+        "cystatin_c"
+      ],
+      "biomarkers": [
+        {
+          "marker": "ApoB + Lp(a)",
+          "target": "< 70 mg/dL, < 75 nmol/L",
+          "retest": "Annual / Once",
+          "whyShort": "Primary male mortality driver"
+        },
+        {
+          "marker": "Free & Total Testosterone",
+          "target": "AM fasting LC/MS-MS",
+          "retest": "Annual",
+          "whyShort": "Muscle, bone & energy baseline"
+        },
+        {
+          "marker": "HbA1c + Fasting Insulin",
+          "target": "< 5.3%, < 5 uIU/mL",
+          "retest": "Annual",
+          "whyShort": "Early metabolic drift check"
+        },
+        {
+          "marker": "Cystatin C (eGFR)",
+          "target": "eGFR > 90",
+          "retest": "Annual",
+          "whyShort": "Unaffected by high muscle mass"
+        },
+        {
+          "marker": "PhenoAge (CMP+CBC+hs-CRP)",
+          "target": "Below chrono age",
+          "retest": "Annual",
+          "whyShort": "9-marker mortality predictor"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/mens-40-plus-annual-longevity-panel-2027"
+    },
+    {
+      "slug": "womens-40-plus-annual-longevity-panel-2027",
+      "title": "Women's 40+ Annual Longevity Blood Panel (2027 Protocol)",
+      "short_title": "Women's 40+ Annual Panel",
+      "cadence": "Annual fasting morning draw",
+      "estimated_diy_cost_usd": "$99 - $199",
+      "direct_answer": "Perimenopause and post-menopause shift lipids (ApoB), thyroid function, and bone/metabolic risk rapidly. Pairing ApoB + Lp(a), full Thyroid (TSH + Free T4), Ferritin, Vitamin D, and Levine PhenoAge costs $99 to $199 one-time at Quest Diagnostics with zero membership.",
+      "optimizer_marker_ids": [
+        "apob",
+        "lpa",
+        "hba1c",
+        "hscrp",
+        "phenoage_base",
+        "thyroid",
+        "ferritin",
+        "vitamin_d",
+        "b12"
+      ],
+      "biomarkers": [
+        {
+          "marker": "ApoB + Lp(a)",
+          "target": "< 70 mg/dL, < 75 nmol/L",
+          "retest": "Annual / Once",
+          "whyShort": "Lipids climb sharply at menopause"
+        },
+        {
+          "marker": "TSH + Free T4",
+          "target": "TSH 0.5 - 2.5 mIU/L",
+          "retest": "Annual",
+          "whyShort": "High hypothyroidism prevalence"
+        },
+        {
+          "marker": "Ferritin (Iron stores)",
+          "target": "40 - 100 ng/mL",
+          "retest": "Annual",
+          "whyShort": "Energy, hair & VO2 max capacity"
+        },
+        {
+          "marker": "25-OH Vitamin D + B12",
+          "target": "30-50 ng/mL, > 500",
+          "retest": "Annual",
+          "whyShort": "Bone density & nerve health"
+        },
+        {
+          "marker": "PhenoAge (CMP+CBC+hs-CRP)",
+          "target": "Below chrono age",
+          "retest": "Annual",
+          "whyShort": "9-marker clinical aging index"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/womens-40-plus-annual-longevity-panel-2027"
+    },
+    {
+      "slug": "metabolic-insulin-resistance-panel-2027",
+      "title": "Metabolic & Insulin Resistance Blood Panel (2027 Protocol)",
+      "short_title": "Metabolic & Insulin Resistance",
+      "cadence": "Every 6-12 months (10-12 hour overnight fast)",
+      "estimated_diy_cost_usd": "$85 - $135",
+      "direct_answer": "Standard annual physicals only check fasting glucose, missing hyperinsulinemia for a decade. Adding Fasting Insulin ($18-$25 DIY) alongside HbA1c, CMP (glucose + ALT/AST), and Lipid Panel gives you HOMA-IR and metabolic syndrome status for under $110.",
+      "optimizer_marker_ids": [
+        "fasting_insulin",
+        "hba1c",
+        "lipid_panel",
+        "hscrp",
+        "liver_panel"
+      ],
+      "biomarkers": [
+        {
+          "marker": "Fasting Insulin",
+          "target": "< 5.0 uIU/mL",
+          "retest": "Every 6-12 mo",
+          "whyShort": "Earliest insulin resistance signal"
+        },
+        {
+          "marker": "HbA1c",
+          "target": "< 5.3%",
+          "retest": "Every 6-12 mo",
+          "whyShort": "90-day glycemic average"
+        },
+        {
+          "marker": "HOMA-IR (Glucose x Insulin / 405)",
+          "target": "< 1.0 - 1.5",
+          "retest": "Every 6-12 mo",
+          "whyShort": "Quantified insulin sensitivity"
+        },
+        {
+          "marker": "Triglycerides / HDL Ratio",
+          "target": "< 1.5",
+          "retest": "Annual",
+          "whyShort": "Surrogate metabolic risk index"
+        },
+        {
+          "marker": "ALT & AST (CMP)",
+          "target": "< 25 U/L",
+          "retest": "Annual",
+          "whyShort": "Early fatty liver screening"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/metabolic-insulin-resistance-panel-2027"
+    },
+    {
+      "slug": "phenoage-9-marker-retest-protocol-2027",
+      "title": "9-Marker Levine PhenoAge Retest Protocol (2027)",
+      "short_title": "PhenoAge 9-Marker Retest",
+      "cadence": "Every 6 months (fasted, healthy, no intense workout 24h prior)",
+      "estimated_diy_cost_usd": "$69.29 - $99",
+      "direct_answer": "Instead of spending $499 on unvalidated epigenetic kits, run the exact 3-test Levine PhenoAge protocol (CMP + CBC with differential + hs-CRP) every 6 months under standardized morning fasting conditions for $69.29 net via Ulta Lab Tests.",
+      "optimizer_marker_ids": [
+        "phenoage_base",
+        "hscrp"
+      ],
+      "biomarkers": [
+        {
+          "marker": "CMP (Albumin, Creatinine, Glucose, ALP)",
+          "target": "Optimal PhenoAge",
+          "retest": "Every 6 mo",
+          "whyShort": "4 of 9 PhenoAge variables"
+        },
+        {
+          "marker": "CBC w/ Diff (Lymph %, MCV, RDW, WBC)",
+          "target": "RDW < 12.6%",
+          "retest": "Every 6 mo",
+          "whyShort": "4 of 9 PhenoAge variables"
+        },
+        {
+          "marker": "hs-CRP",
+          "target": "< 0.5 mg/L",
+          "retest": "Every 6 mo",
+          "whyShort": "Highest-leverage inflammatory input"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/phenoage-9-marker-retest-protocol-2027"
+    },
+    {
+      "slug": "glp1-safety-muscle-preservation-labs-2027",
+      "title": "GLP-1 Safety & Muscle-Preservation Blood Panel (2027)",
+      "short_title": "GLP-1 Safety & Muscle Labs",
+      "cadence": "Baseline, 12 weeks, and every 6 months during titration",
+      "estimated_diy_cost_usd": "$99 - $155",
+      "direct_answer": "Rapid weight loss on semaglutide or tirzepatide improves HbA1c and hs-CRP dramatically, but requires tracking hydration/kidney function (CMP + Cystatin C), liver enzymes, B12/Ferritin from lower food intake, and ApoB ($99 to $135 DIY).",
+      "optimizer_marker_ids": [
+        "hba1c",
+        "phenoage_base",
+        "apob",
+        "hscrp",
+        "b12",
+        "ferritin",
+        "cystatin_c"
+      ],
+      "biomarkers": [
+        {
+          "marker": "CMP (Kidney & Liver)",
+          "target": "Normal electrolytes/ALT",
+          "retest": "12 weeks",
+          "whyShort": "Tracks dehydration & gallbladder"
+        },
+        {
+          "marker": "HbA1c",
+          "target": "< 5.3%",
+          "retest": "12-24 weeks",
+          "whyShort": "Quantifies glycemic response"
+        },
+        {
+          "marker": "Vitamin B12 & Ferritin",
+          "target": "B12 > 500, Ferritin > 40",
+          "retest": "6 months",
+          "whyShort": "Catches calorie-deficit depletion"
+        },
+        {
+          "marker": "ApoB & hs-CRP",
+          "target": "< 70 mg/dL, < 1.0 mg/L",
+          "retest": "6 months",
+          "whyShort": "Tracks cardiometabolic payoff"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/glp1-safety-muscle-preservation-labs-2027"
+    },
+    {
+      "slug": "thyroid-ferritin-fatigue-longevity-panel-2027",
+      "title": "Thyroid, Ferritin & Fatigue Longevity Blood Panel (2027)",
+      "short_title": "Thyroid, Ferritin & Fatigue",
+      "cadence": "Baseline, then 8-12 weeks after treating any deficiency",
+      "estimated_diy_cost_usd": "$99 - $130",
+      "direct_answer": "Persistent fatigue is most frequently driven by subclinical hypothyroidism, depleted iron stores (low ferritin even with normal hemoglobin), B12/Vitamin D deficiency, or glycemic swings. Vitals Vault Essential ($99 flat, $0 draw fee) covers all of these in one Quest draw.",
+      "optimizer_marker_ids": [
+        "thyroid",
+        "ferritin",
+        "vitamin_d",
+        "b12",
+        "hba1c",
+        "phenoage_base"
+      ],
+      "biomarkers": [
+        {
+          "marker": "TSH + Free T4 / Free T3",
+          "target": "TSH 0.5 - 2.5 mIU/L",
+          "retest": "8-12 weeks",
+          "whyShort": "Complete thyroid axis check"
+        },
+        {
+          "marker": "Ferritin",
+          "target": "50 - 120 ng/mL",
+          "retest": "12 weeks",
+          "whyShort": "Iron stores drop before anemia"
+        },
+        {
+          "marker": "Vitamin B12 & 25-OH Vit D",
+          "target": "> 500 pg/mL, 30-50",
+          "retest": "12 weeks",
+          "whyShort": "Reversible fatigue drivers"
+        },
+        {
+          "marker": "CBC w/ Differential",
+          "target": "Normal Hgb & MCV",
+          "retest": "Annual",
+          "whyShort": "Screens macro/microcytic anemia"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/thyroid-ferritin-fatigue-longevity-panel-2027"
+    },
+    {
+      "slug": "athletic-vo2max-recovery-blood-panel-2027",
+      "title": "Athletic VO2 Max & Recovery Biomarker Panel (2027)",
+      "short_title": "Athletic VO2 Max & Recovery",
+      "cadence": "Twice yearly (pre-season & peak block; rest 24-48h before draw)",
+      "estimated_diy_cost_usd": "$154 - $254",
+      "direct_answer": "Cardiorespiratory fitness (VO2 max) is one of the strongest G1 predictors of all-cause mortality. Athletes training hard should verify oxygen-carrying stores (Ferritin + CBC), muscle-independent kidney filtration (Cystatin C), inflammation (hs-CRP), and Omega-3 Index.",
+      "optimizer_marker_ids": [
+        "ferritin",
+        "phenoage_base",
+        "cystatin_c",
+        "hscrp",
+        "testosterone",
+        "vitamin_d",
+        "omega_3"
+      ],
+      "biomarkers": [
+        {
+          "marker": "Ferritin + CBC",
+          "target": "Ferritin 60 - 150 ng/mL",
+          "retest": "Every 6 mo",
+          "whyShort": "Oxygen transport & VO2 max"
+        },
+        {
+          "marker": "Cystatin C",
+          "target": "eGFR > 90",
+          "retest": "Annual",
+          "whyShort": "Avoids false-high creatinine"
+        },
+        {
+          "marker": "hs-CRP (48h rested)",
+          "target": "< 0.5 mg/L",
+          "retest": "Every 6 mo",
+          "whyShort": "Systemic recovery & overtraining"
+        },
+        {
+          "marker": "Omega-3 Index",
+          "target": ">= 8.0%",
+          "retest": "Annual",
+          "whyShort": "Cardiovascular & recovery support"
+        },
+        {
+          "marker": "Free & Total Testosterone",
+          "target": "AM rested LC/MS-MS",
+          "retest": "Annual",
+          "whyShort": "Anabolic / overtraining signal"
+        }
+      ],
+      "url": "https://longevityfrontier.co/labs/protocols/athletic-vo2max-recovery-blood-panel-2027"
+    }
+  ]
+}
