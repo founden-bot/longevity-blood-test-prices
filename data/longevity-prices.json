@@ -1,0 +1,1982 @@
+{
+  "name": "Longevity Review longevity lab and telehealth price index",
+  "description": "US list prices for self-order longevity blood tests and telehealth programs (GLP-1, testosterone, rapamycin, metformin, NAD+), each read from the provider's own page, and the full 12-month cost of each goal at each provider, ranked lowest first.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with a link to the source page.",
+  "currency": "USD",
+  "last_read": "2026-12-08",
+  "pages": {
+    "calculator": "https://longevityfrontier.co/labs/cost-calculator",
+    "price_index": "https://longevityfrontier.co/labs/price-index",
+    "markdown": "https://longevityfrontier.co/data/longevity-prices.md",
+    "json": "https://longevityfrontier.co/data/longevity-prices.json"
+  },
+  "method": "Each 12-month cost adds the first month at its own price, the renewals, one-time fees and, for a clinic program, the baseline blood tests a safe start needs where the clinic does not include them (at self-order lab prices). Lab goals assume a baseline draw and one recheck. Clinic programs use each clinic's lowest-priced plan where it lists one. List prices before any discount code.",
+  "goals": [
+    {
+      "goal": "heart",
+      "label": "ApoB and Lp(a)",
+      "what_a_year_is": "ApoB and Lp(a) at the first draw, ApoB again on the recheck (Lp(a) is genetic: once in a lifetime is enough).",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/heart",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "Ulta Lab Tests",
+          "route": "Cardiometabolic panel, then ApoB",
+          "format": "Quest draw, one-click panel",
+          "twelve_month_cost_usd": 163.95,
+          "includes": [
+            {
+              "item": "ApoB, Lp(a), lipids, HbA1c, hs-CRP panel",
+              "times": 1,
+              "each_usd": 127,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-cardiometabolic-apob-panel"
+            },
+            {
+              "item": "ApoB recheck",
+              "times": 1,
+              "each_usd": 36.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-apolipoprotein-b-test"
+            }
+          ],
+          "code": {
+            "code": "LONGEVITY15",
+            "discount": "15% off"
+          },
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "The first draw adds lipids, HbA1c and hs-CRP to ApoB and Lp(a) in one cart item.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/heart",
+          "order": "https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=price_data_ulta"
+        },
+        {
+          "rank": 2,
+          "provider": "Private MD Labs",
+          "route": "ApoB and Lp(a), Quest or Labcorp",
+          "format": "Quest or Labcorp draw",
+          "twelve_month_cost_usd": 288,
+          "includes": [
+            {
+              "item": "ApoB",
+              "times": 2,
+              "each_usd": 120,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-apob-test"
+            },
+            {
+              "item": "Lp(a)",
+              "times": 1,
+              "each_usd": 48,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-cardio-iq-lipoprotein-a"
+            }
+          ],
+          "code": {
+            "code": "JUSTIN774",
+            "discount": "15% off"
+          },
+          "states": "Laboratory testing in 46 states; New York, New Jersey and Rhode Island are excluded by state law, and Hawaii too.",
+          "note": "The only route here with a Labcorp draw as well as Quest.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/heart",
+          "order": "https://longevityfrontier.co/go/lab/privatemdlabs/apob-test?at=price_data_privatemdlabs"
+        },
+        {
+          "rank": 3,
+          "provider": "Vitals Vault",
+          "route": "160+ marker panel with ApoB and Lp(a)",
+          "format": "Quest draw, $0 draw fee",
+          "twelve_month_cost_usd": 598,
+          "includes": [
+            {
+              "item": "Max panel, 160+ markers",
+              "times": 1,
+              "each_usd": 399,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-vitalsvault-max"
+            },
+            {
+              "item": "Advanced panel recheck, with ApoB",
+              "times": 1,
+              "each_usd": 199,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-vitalsvault-advanced"
+            }
+          ],
+          "states": "47 states through Quest; not New York, New Jersey, Hawaii or Rhode Island.",
+          "note": "Max adds 160+ markers to ApoB and Lp(a); the recheck is the $199 Advanced panel, which has ApoB.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/heart",
+          "order": "https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_vitalsvault"
+        },
+        {
+          "rank": 4,
+          "provider": "Everlywell",
+          "route": "ApoB, all-in price",
+          "format": "Lab draw, price includes the draw",
+          "twelve_month_cost_usd": 100,
+          "includes": [
+            {
+              "item": "ApoB",
+              "times": 2,
+              "each_usd": 50,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-everlywell-12914"
+            }
+          ],
+          "states": "Lab visits are not open in New York, New Jersey or Rhode Island.",
+          "note": "Everlywell sells no Lp(a) test: add it elsewhere once.",
+          "incomplete": "Does not include Lp(a)",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/heart",
+          "order": "https://longevityfrontier.co/go/lab/everlywell/12914?at=price_data_everlywell"
+        }
+      ]
+    },
+    {
+      "goal": "bioage",
+      "label": "Biological age",
+      "what_a_year_is": "The three routine blood tests behind PhenoAge (metabolic panel, blood count, hs-CRP), the biological-age measure from a standard draw.",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/bioage",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "Ulta Lab Tests",
+          "route": "PhenoAge 3-test panel",
+          "format": "Quest draw, one-click panel",
+          "twelve_month_cost_usd": 132.56,
+          "includes": [
+            {
+              "item": "CMP, CBC and hs-CRP panel",
+              "times": 2,
+              "each_usd": 66.28,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-phenoage-biological-age-panel"
+            }
+          ],
+          "code": {
+            "code": "LONGEVITY15",
+            "discount": "15% off"
+          },
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "All nine PhenoAge inputs from one draw; the calculator on this site turns them into your biological age.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/bioage",
+          "order": "https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=price_data_ulta"
+        },
+        {
+          "rank": 2,
+          "provider": "Private MD Labs",
+          "route": "CBC with CMP, plus hs-CRP",
+          "format": "Quest or Labcorp draw",
+          "twelve_month_cost_usd": 260,
+          "includes": [
+            {
+              "item": "CBC and CMP",
+              "times": 2,
+              "each_usd": 57,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-cbc-cmp"
+            },
+            {
+              "item": "hs-CRP",
+              "times": 2,
+              "each_usd": 73,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment"
+            }
+          ],
+          "code": {
+            "code": "JUSTIN774",
+            "discount": "15% off"
+          },
+          "states": "Laboratory testing in 46 states; New York, New Jersey and Rhode Island are excluded by state law, and Hawaii too.",
+          "note": "The same nine PhenoAge inputs, with a Labcorp draw possible.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/bioage",
+          "order": "https://longevityfrontier.co/go/lab/privatemdlabs/cbc-cmp?at=price_data_privatemdlabs"
+        },
+        {
+          "rank": 3,
+          "provider": "Everlywell",
+          "route": "Everlywell 360, 83 tests",
+          "format": "Quest draw, annual plan",
+          "twelve_month_cost_usd": 399,
+          "includes": [
+            {
+              "item": "Everlywell 360 (one year)",
+              "times": 1,
+              "each_usd": 399,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-everlywell-360"
+            }
+          ],
+          "states": "Lab visits are not open in New York, New Jersey or Rhode Island.",
+          "note": "One broad draw a year with a clinician review; its age score is the seller's own.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/bioage",
+          "order": "https://longevityfrontier.co/go/lab/everlywell/360?at=price_data_everlywell"
+        },
+        {
+          "rank": 4,
+          "provider": "Vitals Vault",
+          "route": "160+ marker panel with biological age",
+          "format": "Quest draw, $0 draw fee",
+          "twelve_month_cost_usd": 798,
+          "includes": [
+            {
+              "item": "Max panel, 160+ markers",
+              "times": 2,
+              "each_usd": 399,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-vitalsvault-max"
+            }
+          ],
+          "states": "47 states through Quest; not New York, New Jersey, Hawaii or Rhode Island.",
+          "note": "One-time, no subscription; its biological age is the seller's own score, and the panel holds the PhenoAge inputs.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/bioage",
+          "order": "https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_vitalsvault"
+        }
+      ]
+    },
+    {
+      "goal": "glp1",
+      "label": "GLP-1 (semaglutide, tirzepatide)",
+      "what_a_year_is": "Twelve months of a compounded GLP-1 program from a licensed US telehealth clinic, plus the baseline blood tests where the clinic does not include them.",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "Nu Image Medical",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 1151.85,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 89,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-glp1-12mo"
+            },
+            {
+              "item": "First shipment, 2-day express",
+              "times": 1,
+              "each_usd": 15,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-first-shipping"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Licensed providers in all 50 states.",
+          "note": "Injection or tablet at the same price; semaglutide and tirzepatide cost the same here.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/glp1?at=price_data_glp1-sema-nuimage"
+        },
+        {
+          "rank": 2,
+          "provider": "HealthRX",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, overnight shipping",
+          "twelve_month_cost_usd": 1262.85,
+          "includes": [
+            {
+              "item": "12-month plan, first month",
+              "times": 1,
+              "each_usd": 39,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo-first"
+            },
+            {
+              "item": "12-month plan, each month after",
+              "times": 11,
+              "each_usd": 105,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Same price at every dose; visit, medication and shipping included.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1-sema-healthrx"
+        },
+        {
+          "rank": 3,
+          "provider": "Effecty",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1328.85,
+          "includes": [
+            {
+              "item": "12-month plan, billed yearly",
+              "times": 12,
+              "each_usd": 130,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-effecty-sema-12mo"
+            },
+            {
+              "item": "Code SAVEMORE on a 12-month order",
+              "times": 1,
+              "each_usd": -300,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-effecty-12mo-code"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "code": {
+            "code": "SAVEMORE",
+            "discount": "$75 to $300 off"
+          },
+          "states": "Ships GLP-1s to all states nationwide.",
+          "note": "Same price at every dose, no membership fee.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1-sema-effecty"
+        },
+        {
+          "rank": 4,
+          "provider": "Measured",
+          "route": "Compounded semaglutide",
+          "format": "Online care, medication included",
+          "twelve_month_cost_usd": 1496.85,
+          "includes": [
+            {
+              "item": "Lowest listed monthly price",
+              "times": 12,
+              "each_usd": 119,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-measured-sema-from"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Available in 26 states.",
+          "note": "Membership included; its page lists $119 a month at the lowest, with $199 beside it.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/measured/glp1?at=price_data_glp1-sema-measured"
+        },
+        {
+          "rank": 5,
+          "provider": "Strut Health",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1856.85,
+          "includes": [
+            {
+              "item": "Monthly vial",
+              "times": 12,
+              "each_usd": 149,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-strut-sema-month"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Ships to every state except Arkansas; some medications are not available in every state.",
+          "note": "One flat monthly price; an oral form is the same $149.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/strut-health/glp1?at=price_data_glp1-sema-strut"
+        },
+        {
+          "rank": 6,
+          "provider": "HeliMeds",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, express shipping",
+          "twelve_month_cost_usd": 2183.85,
+          "includes": [
+            {
+              "item": "First 12-week supply",
+              "times": 1,
+              "each_usd": 435,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-12wk-first"
+            },
+            {
+              "item": "12-week refills",
+              "times": 3,
+              "each_usd": 485,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-12wk-refill"
+            },
+            {
+              "item": "One 4-week refill to finish the year",
+              "times": 1,
+              "each_usd": 225,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-refill"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Priced by 4-week supply, so a year is 13 supplies; licensed in 38 states.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1-sema-helimeds"
+        },
+        {
+          "rank": 7,
+          "provider": "Elevated Health",
+          "route": "Compounded semaglutide",
+          "format": "Online visit, free expedited delivery",
+          "twelve_month_cost_usd": 3520.85,
+          "includes": [
+            {
+              "item": "First month",
+              "times": 1,
+              "each_usd": 196,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-elevated-sema-first"
+            },
+            {
+              "item": "Each month after",
+              "times": 11,
+              "each_usd": 296,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-elevated-sema-month"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Same price at every dose, no membership fee, 30-day first-month guarantee.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1-sema-elevated"
+        },
+        {
+          "rank": 8,
+          "provider": "Direct Meds",
+          "route": "Compounded semaglutide injections",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 3632.85,
+          "includes": [
+            {
+              "item": "Each month",
+              "times": 12,
+              "each_usd": 297,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-sema-month"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Every US state except Mississippi, where telehealth prescriptions are prohibited.",
+          "note": "Medication, nurse support, shipping and follow-ups in one monthly price; sublingual semaglutide is $249 a month. Its 6- and 12-month plans and new-customer offers are priced at checkout.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/direct-meds/glp1?at=price_data_glp1-sema-directmeds"
+        }
+      ]
+    },
+    {
+      "goal": "trt",
+      "label": "Testosterone (TRT, enclomiphene)",
+      "what_a_year_is": "Twelve months of clinician-managed testosterone care, plus the morning testosterone, blood count and PSA tests the guideline asks for where the clinic does not include them.",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "Strut Health",
+          "route": "Enclomiphene, 6.25 mg",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1112.7,
+          "includes": [
+            {
+              "item": "30-day supply",
+              "times": 12,
+              "each_usd": 79,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-strut-enclomiphene"
+            },
+            {
+              "item": "Morning testosterone (2 before, 1 on treatment)",
+              "times": 3,
+              "each_usd": 29.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-testosterone-total-male-test-adult-only"
+            },
+            {
+              "item": "Blood count (before and on treatment)",
+              "times": 2,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "PSA",
+              "times": 1,
+              "each_usd": 28.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-psa-total-test"
+            }
+          ],
+          "states": "Ships to every state except Arkansas; some medications are not available in every state.",
+          "note": "Raises your own testosterone rather than replacing it; 12.5 mg is $99 and 25 mg $119 a month. Strut checks levels before and every 6 months.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/strut-health/enclomiphene?at=price_data_trt-strut-enclomiphene"
+        },
+        {
+          "rank": 2,
+          "provider": "Nu Image Medical",
+          "route": "Enclomiphene, rapid-dissolve tablet",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 1127.7,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 79,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-enclomiphene-12mo"
+            },
+            {
+              "item": "First shipment, 2-day express",
+              "times": 1,
+              "each_usd": 15,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-first-shipping"
+            },
+            {
+              "item": "Morning testosterone (2 before, 1 on treatment)",
+              "times": 3,
+              "each_usd": 29.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-testosterone-total-male-test-adult-only"
+            },
+            {
+              "item": "Blood count (before and on treatment)",
+              "times": 2,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "PSA",
+              "times": 1,
+              "each_usd": 28.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-psa-total-test"
+            }
+          ],
+          "states": "Licensed providers in all 50 states.",
+          "note": "Raises your own testosterone rather than replacing it. The 12-month plan is charged per term ($948) and ships every 3 months.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/enclomiphene?at=price_data_trt-nuimage-enclomiphene"
+        },
+        {
+          "rank": 3,
+          "provider": "BiltRx",
+          "route": "Testosterone cypionate injections, 75 mg",
+          "format": "Lab visit or home kit, online visit, ships every 3 months",
+          "twelve_month_cost_usd": 1340,
+          "includes": [
+            {
+              "item": "3-month supply",
+              "times": 4,
+              "each_usd": 195,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-3mo"
+            },
+            {
+              "item": "Consult fee, each order",
+              "times": 4,
+              "each_usd": 50,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-consult"
+            },
+            {
+              "item": "Shipping, each order",
+              "times": 4,
+              "each_usd": 30,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-shipping"
+            },
+            {
+              "item": "Initial labs and consult, at a lab",
+              "times": 1,
+              "each_usd": 130,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-labs-first"
+            },
+            {
+              "item": "Renewal labs and consult, at a lab",
+              "times": 1,
+              "each_usd": 110,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-labs-renewal"
+            }
+          ],
+          "states": "Available in all 50 states.",
+          "note": "Labs are BiltRx's own (a home kit costs $145 first and $133 on renewal); one renewal check is counted in the year, as the guideline asks for one on treatment. 100 mg is $227 per 3 months, cream from $292.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt-biltrx-testosterone"
+        },
+        {
+          "rank": 4,
+          "provider": "Gala",
+          "route": "Testosterone injection, gel, or enclomiphene",
+          "format": "In-person lab panel, video visit, free shipping",
+          "twelve_month_cost_usd": 1597,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 1,
+              "each_usd": 1547,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-gala-trt-12mo"
+            },
+            {
+              "item": "Initial lab panel (added to first payment)",
+              "times": 1,
+              "each_usd": 50,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-gala-trt-initial-lab"
+            }
+          ],
+          "states": "Not offered in Louisiana; 14 states (AL, AR, CT, DE, GA, HI, MN, MO, NC, ND, OK, PA, RI, SC) offer enclomiphene rather than testosterone.",
+          "note": "Same price for testosterone injection, gel, or enclomiphene (with anastrozole if merited); provider video visits, care team and shipping included. No monthly plan (6-month plan is $774). Medication is refunded in full if not prescribed; the $50 lab panel is non-refundable once ordered.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/gala/trt?at=price_data_trt-gala-testosterone"
+        },
+        {
+          "rank": 5,
+          "provider": "Nu Image Medical",
+          "route": "Testosterone cypionate injections",
+          "format": "Online visit, ships every 3 months",
+          "twelve_month_cost_usd": 1852.7,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 1,
+              "each_usd": 1668,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-trt-12mo"
+            },
+            {
+              "item": "First shipment, 2-day express",
+              "times": 1,
+              "each_usd": 15,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-first-shipping"
+            },
+            {
+              "item": "Signature on the first testosterone shipment",
+              "times": 1,
+              "each_usd": 5,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-trt-signature"
+            },
+            {
+              "item": "Morning testosterone (2 before, 1 on treatment)",
+              "times": 3,
+              "each_usd": 29.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-testosterone-total-male-test-adult-only"
+            },
+            {
+              "item": "Blood count (before and on treatment)",
+              "times": 2,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "PSA",
+              "times": 1,
+              "each_usd": 28.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-psa-total-test"
+            }
+          ],
+          "states": "Licensed providers in all 50 states.",
+          "note": "Brand-name testosterone cypionate, not compounded. Plans start at 3 months. Labs are Nu Image's $129 at-home kit or your own results from the last 90 days, priced here at self-order lab prices.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/trt?at=price_data_trt-nuimage-testosterone"
+        },
+        {
+          "rank": 6,
+          "provider": "Elevated Health",
+          "route": "Compounded testosterone injections",
+          "format": "Quest or Labcorp draw, online visit, home delivery",
+          "twelve_month_cost_usd": 2028,
+          "includes": [
+            {
+              "item": "Lab assessment",
+              "times": 1,
+              "each_usd": 39,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-labs"
+            },
+            {
+              "item": "First month, after the lab credit",
+              "times": 1,
+              "each_usd": 130,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-first"
+            },
+            {
+              "item": "Each month after",
+              "times": 11,
+              "each_usd": 169,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-month"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Follow-up blood tests, provider visits, the injection kit and shipping are in the monthly price. Compounded testosterone is not FDA-approved. If the first results do not qualify, the $39 is refunded.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/trt",
+          "order": "https://longevityfrontier.co/go/clinic/elevated-health/trt?at=price_data_trt-elevated-testosterone"
+        }
+      ]
+    },
+    {
+      "goal": "longevity-rx",
+      "label": "Rapamycin or metformin",
+      "what_a_year_is": "Twelve months of a clinician-prescribed longevity protocol, plus the baseline blood count, metabolic panel, lipids and HbA1c to start safely.",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "HealthRX",
+          "route": "Metformin ER 500 mg",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1375.8,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 107,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-metformin-12mo"
+            },
+            {
+              "item": "Blood count (CBC)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Member prices, membership included with the plan; a provider decides whether to prescribe.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx",
+          "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-metformin-healthrx"
+        },
+        {
+          "rank": 2,
+          "provider": "HealthRX",
+          "route": "Rapamycin (sirolimus) 1 mg",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1555.8,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 122,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-rapamycin-12mo"
+            },
+            {
+              "item": "Blood count (CBC)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Member prices, membership included with the plan; a provider decides whether to prescribe.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx",
+          "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-rapamycin-healthrx"
+        }
+      ]
+    },
+    {
+      "goal": "nad",
+      "label": "NAD+",
+      "what_a_year_is": "Twelve months of a clinician-prescribed NAD+ program from a licensed US telehealth clinic.",
+      "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+      "routes": [
+        {
+          "rank": 1,
+          "provider": "Nu Image Medical",
+          "route": "NAD+ injection",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 1203,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 99,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-nad-12mo"
+            },
+            {
+              "item": "First shipment, 2-day express",
+              "times": 1,
+              "each_usd": 15,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-first-shipping"
+            }
+          ],
+          "states": "Licensed providers in all 50 states.",
+          "note": "Compounded NAD+; later shipments ship free.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/nad?at=price_data_nad-nuimage"
+        },
+        {
+          "rank": 2,
+          "provider": "HealthRX",
+          "route": "NAD+ injection, 1,000 mg a month",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 1548,
+          "includes": [
+            {
+              "item": "12-month plan",
+              "times": 12,
+              "each_usd": 129,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-12mo"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Member prices, membership included with the plan.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_nad-healthrx"
+        },
+        {
+          "rank": 3,
+          "provider": "Direct Meds",
+          "route": "NAD+ injections, 500 mg",
+          "format": "Online visit, 2-day shipping",
+          "twelve_month_cost_usd": 2288,
+          "includes": [
+            {
+              "item": "First month",
+              "times": 1,
+              "each_usd": 99,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-first"
+            },
+            {
+              "item": "Each month after",
+              "times": 11,
+              "each_usd": 199,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-month"
+            }
+          ],
+          "states": "Every US state except Mississippi, where telehealth prescriptions are prohibited.",
+          "note": "Medication, doctor review, compounding, supplies and 2-day shipping included, no subscription; 1,000 mg is $249 a month ($180 the first).",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad-directmeds"
+        },
+        {
+          "rank": 4,
+          "provider": "Strut Health",
+          "route": "NAD+ injection, 1,000 mg vial",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 2388,
+          "includes": [
+            {
+              "item": "One vial a month",
+              "times": 12,
+              "each_usd": 199,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-strut-nad-month"
+            }
+          ],
+          "states": "Ships to every state except Arkansas; some medications are not available in every state.",
+          "note": "Provider consultations and shipping included.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/strut-health/nad?at=price_data_nad-strut"
+        }
+      ]
+    }
+  ],
+  "prices": [
+    {
+      "ref": "lab-everlywell-12914",
+      "kind": "lab",
+      "provider": "Everlywell",
+      "what": "ApoB",
+      "price_usd": 50,
+      "providers_words": "The test and the licensed clinician who orders it, then a blood draw at one of its 2,000+ partner labs with nothing due there. No fasting; results usually in 1 to 2 days.",
+      "read_on": "Everlywell's own page for this test",
+      "read": "2026-12-02",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-everlywell-12914",
+      "order": "https://longevityfrontier.co/go/lab/everlywell/12914?at=price_data_heart_everlywell"
+    },
+    {
+      "ref": "lab-privatemdlabs-cardio-iq-lipoprotein-a",
+      "kind": "lab",
+      "provider": "Private MD Labs",
+      "what": "Lp(a)",
+      "price_usd": 48,
+      "providers_words": "Quest Diagnostics Cardio IQ Lipoprotein(a) [Lp(a)] blood draw with physician order included; no fasting required. Use code JUSTIN774 at checkout for 15% off.",
+      "read_on": "Private MD Labs's own page for this test",
+      "read": "2026-12-04",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-cardio-iq-lipoprotein-a",
+      "order": "https://longevityfrontier.co/go/lab/privatemdlabs/cardio-iq-lipoprotein-a?at=price_data_heart_privatemdlabs"
+    },
+    {
+      "ref": "lab-privatemdlabs-apob-test",
+      "kind": "lab",
+      "provider": "Private MD Labs",
+      "what": "ApoB",
+      "price_usd": 120,
+      "providers_words": "ApoB blood draw at Quest Diagnostics or Labcorp with physician order included. Use code JUSTIN774 at checkout for 15% off.",
+      "read_on": "Private MD Labs's own page for this test",
+      "read": "2026-12-03",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-apob-test",
+      "order": "https://longevityfrontier.co/go/lab/privatemdlabs/apob-test?at=price_data_heart_privatemdlabs"
+    },
+    {
+      "ref": "lab-ulta-apolipoprotein-b-test",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "ApoB",
+      "price_usd": 36.95,
+      "providers_words": "The ApoB test, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 at checkout for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-06",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-apolipoprotein-b-test",
+      "order": "https://longevityfrontier.co/go/lab/ulta/apolipoprotein-b-test?at=price_data_heart_ulta"
+    },
+    {
+      "ref": "lab-ulta-o-mega-enterprise-longevity-review-cardiometabolic-apob-panel",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "ApoB, Lp(a), lipids, HbA1c, hs-CRP panel",
+      "price_usd": 127,
+      "providers_words": "One-click Quest Diagnostics cardiometabolic bundle of 5 tests (10 biomarkers): ApoB, Lipoprotein(a) [Lp(a)], standard Lipid Panel, HbA1c, and hs-CRP. Use code LONGEVITY15 at checkout for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-05",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-cardiometabolic-apob-panel",
+      "order": "https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=price_data_heart_ulta"
+    },
+    {
+      "ref": "lab-vitalsvault-advanced",
+      "kind": "lab",
+      "provider": "Vitals Vault",
+      "what": "Advanced panel, 140+ biomarkers with ApoB",
+      "price_usd": 199,
+      "providers_words": "Advanced $199",
+      "read_on": "https://vitalsvault.com/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-vitalsvault-advanced",
+      "order": "https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_heart_vitalsvault"
+    },
+    {
+      "ref": "lab-vitalsvault-max",
+      "kind": "lab",
+      "provider": "Vitals Vault",
+      "what": "Max panel, 160+ biomarkers with ApoB, Lp(a) and biological age",
+      "price_usd": 399,
+      "providers_words": "We start at $99, paid once. Essential $99, Advanced $199, Max $399.",
+      "read_on": "https://vitalsvault.com/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-vitalsvault-max",
+      "order": "https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_heart_vitalsvault"
+    },
+    {
+      "ref": "lab-everlywell-360",
+      "kind": "lab",
+      "provider": "Everlywell",
+      "what": "Everlywell 360 (one year)",
+      "price_usd": 399,
+      "providers_words": "Everlywell 360 annual membership: 83 key biomarkers drawn at 2,000+ Quest Diagnostics locations, biological-age insights, and clinician-reviewed care plan. HSA/FSA eligible.",
+      "read_on": "Everlywell's own page for this test",
+      "read": "2026-12-04",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-everlywell-360",
+      "order": "https://longevityfrontier.co/go/lab/everlywell/360?at=price_data_bioage_everlywell"
+    },
+    {
+      "ref": "lab-privatemdlabs-cbc-cmp",
+      "kind": "lab",
+      "provider": "Private MD Labs",
+      "what": "CBC and CMP",
+      "price_usd": 57,
+      "providers_words": "Combined CBC with differential and Comprehensive Metabolic Panel (all eight non-CRP PhenoAge inputs in one order) at Quest Diagnostics; physician order included. Regular list $57 (promotional pricing may be lower); use code JUSTIN774 for 15% off.",
+      "read_on": "Private MD Labs's own page for this test",
+      "read": "2026-12-03",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-cbc-cmp",
+      "order": "https://longevityfrontier.co/go/lab/privatemdlabs/cbc-cmp?at=price_data_bioage_privatemdlabs"
+    },
+    {
+      "ref": "lab-privatemdlabs-c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment",
+      "kind": "lab",
+      "provider": "Private MD Labs",
+      "what": "hs-CRP",
+      "price_usd": 73,
+      "providers_words": "High-sensitivity CRP blood draw at Quest Diagnostics or Labcorp with physician order included. Use code JUSTIN774 at checkout for 15% off.",
+      "read_on": "Private MD Labs's own page for this test",
+      "read": "2026-12-03",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-privatemdlabs-c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment",
+      "order": "https://longevityfrontier.co/go/lab/privatemdlabs/c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment?at=price_data_bioage_privatemdlabs"
+    },
+    {
+      "ref": "lab-ulta-o-mega-enterprise-longevity-review-phenoage-biological-age-panel",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "CMP, CBC and hs-CRP panel",
+      "price_usd": 66.28,
+      "providers_words": "One-click Quest Diagnostics bundle of all 3 Levine PhenoAge tests (55 biomarkers): CMP, CBC with differential and platelets, and hs-CRP (saves $16.57 vs $82.85 a la carte). Use code LONGEVITY15 at checkout for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-05",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-phenoage-biological-age-panel",
+      "order": "https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=price_data_bioage_ulta"
+    },
+    {
+      "ref": "clinic-directmeds-sema-month",
+      "kind": "clinic",
+      "provider": "Direct Meds",
+      "what": "Compounded semaglutide injections: each month",
+      "price_usd": 297,
+      "providers_words": "Plans start at $249/month for sublingual Semaglutide, and $297/month for injections",
+      "read_on": "https://directmeds.com/solutions/weight-loss",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-sema-month",
+      "order": "https://longevityfrontier.co/go/clinic/direct-meds/glp1?at=price_data_glp1_glp1-sema-directmeds"
+    },
+    {
+      "ref": "clinic-effecty-12mo-code",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded semaglutide: code SAVEMORE on a 12-month order",
+      "price_usd": -300,
+      "providers_words": "12 MONTHS $300 off",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-12mo-code",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-sema-effecty"
+    },
+    {
+      "ref": "clinic-effecty-sema-first",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded semaglutide: first month with code SAVEMORE",
+      "price_usd": 95,
+      "providers_words": "Starting at $95/month, price after $75 first month discount",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-sema-first",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-sema-effecty"
+    },
+    {
+      "ref": "clinic-effecty-sema-12mo",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded semaglutide: 12-month plan, billed yearly",
+      "price_usd": 130,
+      "providers_words": "12-Month, billed yearly $130",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-sema-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-sema-effecty"
+    },
+    {
+      "ref": "clinic-effecty-tirz-first",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded tirzepatide: first month with code SAVEMORE",
+      "price_usd": 160,
+      "providers_words": "Monthly $235, $75 off 1st order",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-tirz-first",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-tirz-effecty"
+    },
+    {
+      "ref": "clinic-effecty-sema-month",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded semaglutide: each month after",
+      "price_usd": 170,
+      "providers_words": "Monthly, billed monthly $170",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-sema-month",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-sema-effecty"
+    },
+    {
+      "ref": "clinic-effecty-tirz-12mo",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded tirzepatide: 12-month plan, billed yearly",
+      "price_usd": 190,
+      "providers_words": "12-Month $190",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-tirz-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-tirz-effecty"
+    },
+    {
+      "ref": "clinic-effecty-tirz-month",
+      "kind": "clinic",
+      "provider": "Effecty",
+      "what": "Compounded tirzepatide: each month after",
+      "price_usd": 235,
+      "providers_words": "Monthly $235",
+      "read_on": "https://www.effecty.com/weight-loss/compounded-tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-effecty-tirz-month",
+      "order": "https://longevityfrontier.co/go/clinic/effecty/glp1?at=price_data_glp1_glp1-tirz-effecty"
+    },
+    {
+      "ref": "clinic-elevated-sema-first",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded semaglutide: first month",
+      "price_usd": 196,
+      "providers_words": "$196 first month",
+      "read_on": "https://www.elevatedhealth.com/semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-sema-first",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-sema-elevated"
+    },
+    {
+      "ref": "clinic-elevated-tirz-first",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded tirzepatide: first month",
+      "price_usd": 259,
+      "providers_words": "$259 first month",
+      "read_on": "https://www.elevatedhealth.com/tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-first",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-tirz-elevated"
+    },
+    {
+      "ref": "clinic-elevated-sema-month",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded semaglutide: each month after",
+      "price_usd": 296,
+      "providers_words": "then $296/month",
+      "read_on": "https://www.elevatedhealth.com/semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-sema-month",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-sema-elevated"
+    },
+    {
+      "ref": "clinic-elevated-tirz-month",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded tirzepatide: each month after",
+      "price_usd": 359,
+      "providers_words": "then $359/month",
+      "read_on": "https://www.elevatedhealth.com/tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-month",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-tirz-elevated"
+    },
+    {
+      "ref": "clinic-elevated-tirz-3mo-first",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded tirzepatide: 3-month plan, first 3 months",
+      "price_usd": 810,
+      "providers_words": "3-Month Plan $810 first 3 months",
+      "read_on": "https://www.elevatedhealth.com/tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-3mo-first",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-tirz-elevated"
+    },
+    {
+      "ref": "clinic-elevated-tirz-3mo",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded tirzepatide: 3-month plan, each 3 months after",
+      "price_usd": 910,
+      "providers_words": "Then $910 every 3 months",
+      "read_on": "https://www.elevatedhealth.com/tirzepatide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-tirz-elevated"
+    },
+    {
+      "ref": "clinic-healthrx-sema-12mo-first",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded semaglutide: 12-month plan, first month",
+      "price_usd": 39,
+      "providers_words": "12-Month Plan $39 for the first month",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo-first",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-sema-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-tirz-12mo-first",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded tirzepatide: 12-month plan, first month",
+      "price_usd": 39,
+      "providers_words": "12-Month Plan $39 for the first month",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-tirz-12mo-first",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-tirz-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-sema-12mo",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded semaglutide: 12-month plan, each month after",
+      "price_usd": 105,
+      "providers_words": "12-Month Plan $105/mo",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-sema-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-sema-month",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded semaglutide: month to month",
+      "price_usd": 139,
+      "providers_words": "Monthly Plan $139/mo",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-month",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-sema-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-tirz-12mo",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded tirzepatide: 12-month plan, each month after",
+      "price_usd": 159,
+      "providers_words": "12-Month Plan $159/mo",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-tirz-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-tirz-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-tirz-month",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Compounded tirzepatide: month to month",
+      "price_usd": 244,
+      "providers_words": "Monthly Plan $244/mo",
+      "read_on": "https://healthrx.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-tirz-month",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/glp1?at=price_data_glp1_glp1-tirz-healthrx"
+    },
+    {
+      "ref": "clinic-helimeds-sema-first",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded semaglutide: first 4-week supply",
+      "price_usd": 175,
+      "providers_words": "1 Month, Save $50 First Order, $175",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-first",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-sema-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-sema-refill",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded semaglutide: one 4-week refill to finish the year",
+      "price_usd": 225,
+      "providers_words": "4-week supply, refills at $225",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-refill",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-sema-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-tirz-first",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded tirzepatide: first 4-week supply",
+      "price_usd": 235,
+      "providers_words": "1 Month, Save $50 First Order, $235",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-tirz-first",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-tirz-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-tirz-refill",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded tirzepatide: one 4-week refill to finish the year",
+      "price_usd": 285,
+      "providers_words": "4-week supply, refills at $285",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-tirz-refill",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-tirz-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-sema-12wk-first",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded semaglutide: first 12-week supply",
+      "price_usd": 435,
+      "providers_words": "3 Month, $145/mo, 12-week supply",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-12wk-first",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-sema-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-sema-12wk-refill",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded semaglutide: 12-week refills",
+      "price_usd": 485,
+      "providers_words": "12-week supply, refills at $485",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-sema-12wk-refill",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-sema-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-tirz-12wk-first",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded tirzepatide: first 12-week supply",
+      "price_usd": 597,
+      "providers_words": "3 Month, $199/mo, 12-week supply",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-tirz-12wk-first",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-tirz-helimeds"
+    },
+    {
+      "ref": "clinic-helimeds-tirz-12wk-refill",
+      "kind": "clinic",
+      "provider": "HeliMeds",
+      "what": "Compounded tirzepatide: 12-week refills",
+      "price_usd": 647,
+      "providers_words": "12-week supply, refills at $647",
+      "read_on": "https://www.helimeds.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-helimeds-tirz-12wk-refill",
+      "order": "https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1_glp1-tirz-helimeds"
+    },
+    {
+      "ref": "clinic-measured-sema-from",
+      "kind": "clinic",
+      "provider": "Measured",
+      "what": "Compounded semaglutide: lowest listed monthly price",
+      "price_usd": 119,
+      "providers_words": "From $119/mo",
+      "read_on": "https://trymeasured.com/medications/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-measured-sema-from",
+      "order": "https://longevityfrontier.co/go/clinic/measured/glp1?at=price_data_glp1_glp1-sema-measured"
+    },
+    {
+      "ref": "clinic-measured-sema-list",
+      "kind": "clinic",
+      "provider": "Measured",
+      "what": "Compounded semaglutide: listed monthly price",
+      "price_usd": 199,
+      "providers_words": "From $119/mo $199 Save $960!",
+      "read_on": "https://trymeasured.com/medications/compounded-semaglutide",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-measured-sema-list",
+      "order": "https://longevityfrontier.co/go/clinic/measured/glp1?at=price_data_glp1_glp1-sema-measured"
+    },
+    {
+      "ref": "clinic-measured-tirz-from",
+      "kind": "clinic",
+      "provider": "Measured",
+      "what": "Compounded tirzepatide: lowest listed monthly price",
+      "price_usd": 219,
+      "providers_words": "Compounded tirzepatide From $219/mo",
+      "read_on": "https://trymeasured.com/medications",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-measured-tirz-from",
+      "order": "https://longevityfrontier.co/go/clinic/measured/glp1?at=price_data_glp1_glp1-tirz-measured"
+    },
+    {
+      "ref": "clinic-nuimage-first-shipping",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Compounded semaglutide: first shipment, 2-day express",
+      "price_usd": 15,
+      "providers_words": "2-Day Express $15 (later shipments ship free)",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-first-shipping",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/glp1?at=price_data_glp1_glp1-sema-nuimage"
+    },
+    {
+      "ref": "clinic-nuimage-glp1-12mo",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Compounded semaglutide: 12-month plan",
+      "price_usd": 89,
+      "providers_words": "$89/mo 12-month ($1,068 per term)",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-glp1-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/glp1?at=price_data_glp1_glp1-sema-nuimage"
+    },
+    {
+      "ref": "clinic-nuimage-glp1-month",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Compounded semaglutide: month to month",
+      "price_usd": 299,
+      "providers_words": "$299/mo monthly",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-glp1-month",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/glp1?at=price_data_glp1_glp1-sema-nuimage"
+    },
+    {
+      "ref": "clinic-strut-sema-month",
+      "kind": "clinic",
+      "provider": "Strut Health",
+      "what": "Compounded semaglutide: monthly vial",
+      "price_usd": 149,
+      "providers_words": "MONTHLY VIAL $149",
+      "read_on": "https://www.struthealth.com/weight-loss/semaglutide/injectable",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-strut-sema-month",
+      "order": "https://longevityfrontier.co/go/clinic/strut-health/glp1?at=price_data_glp1_glp1-sema-strut"
+    },
+    {
+      "ref": "clinic-strut-tirz-month",
+      "kind": "clinic",
+      "provider": "Strut Health",
+      "what": "Compounded tirzepatide: monthly price",
+      "price_usd": 219,
+      "providers_words": "$219/mo, Flat-Rate Pricing",
+      "read_on": "https://www.struthealth.com/weight-loss/tirzepatide/injectable",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-strut-tirz-month",
+      "order": "https://longevityfrontier.co/go/clinic/strut-health/glp1?at=price_data_glp1_glp1-tirz-strut"
+    },
+    {
+      "ref": "lab-ulta-a1c-test",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "HbA1c",
+      "price_usd": 22.95,
+      "providers_words": "The HbA1c test, from a blood draw at the lab. Use code LONGEVITY15 at checkout for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-06",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test",
+      "order": "https://longevityfrontier.co/go/lab/ulta/a1c-test?at=price_data_glp1_glp1-sema-nuimage_labs"
+    },
+    {
+      "ref": "lab-ulta-comprehensive-metabolic-panel-test-cmp",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "Metabolic panel (CMP)",
+      "price_usd": 22.95,
+      "providers_words": "The metabolic panel, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-06",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp",
+      "order": "https://longevityfrontier.co/go/lab/ulta/comprehensive-metabolic-panel-test-cmp?at=price_data_glp1_glp1-sema-nuimage_labs"
+    },
+    {
+      "ref": "lab-ulta-lipid-panel-test",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "Lipid panel",
+      "price_usd": 22.95,
+      "providers_words": "Total, LDL and HDL cholesterol and triglycerides. Run by Quest Diagnostics from a draw at a Quest lab, with the order included.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test",
+      "order": "https://longevityfrontier.co/go/lab/ulta/lipid-panel-test?at=price_data_glp1_glp1-sema-nuimage_labs"
+    },
+    {
+      "ref": "clinic-biltrx-trt-shipping",
+      "kind": "clinic",
+      "provider": "BiltRx",
+      "what": "Testosterone cypionate injections, 75 mg: shipping, each order",
+      "price_usd": 30,
+      "providers_words": "Plus a $50 consult fee and $30 shipping per order",
+      "read_on": "https://biltrx.com/all-medications/testosterone-injections/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-shipping",
+      "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt_trt-biltrx-testosterone"
+    },
+    {
+      "ref": "clinic-biltrx-trt-consult",
+      "kind": "clinic",
+      "provider": "BiltRx",
+      "what": "Testosterone cypionate injections, 75 mg: consult fee, each order",
+      "price_usd": 50,
+      "providers_words": "Plus a $50 consult fee and $30 shipping per order",
+      "read_on": "https://biltrx.com/all-medications/testosterone-injections/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-consult",
+      "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt_trt-biltrx-testosterone"
+    },
+    {
+      "ref": "clinic-biltrx-trt-labs-renewal",
+      "kind": "clinic",
+      "provider": "BiltRx",
+      "what": "Testosterone cypionate injections, 75 mg: renewal labs and consult, at a lab",
+      "price_usd": 110,
+      "providers_words": "One time | Renewal labs and consult (lab visit or at-home kit) | $110 / $133",
+      "read_on": "https://biltrx.com/all-medications/testosterone-injections/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-labs-renewal",
+      "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt_trt-biltrx-testosterone"
+    },
+    {
+      "ref": "clinic-biltrx-trt-labs-first",
+      "kind": "clinic",
+      "provider": "BiltRx",
+      "what": "Testosterone cypionate injections, 75 mg: initial labs and consult, at a lab",
+      "price_usd": 130,
+      "providers_words": "One time | Initial labs and consult (lab visit or at-home kit) | $130 / $145",
+      "read_on": "https://biltrx.com/all-medications/testosterone-injections/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-labs-first",
+      "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt_trt-biltrx-testosterone"
+    },
+    {
+      "ref": "clinic-biltrx-trt-3mo",
+      "kind": "clinic",
+      "provider": "BiltRx",
+      "what": "Testosterone cypionate injections, 75 mg: 3-month supply",
+      "price_usd": 195,
+      "providers_words": "3 months | Testosterone cypionate 75 mg | $195",
+      "read_on": "https://biltrx.com/all-medications/testosterone-injections/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-biltrx-trt-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/biltrx/trt?at=price_data_trt_trt-biltrx-testosterone"
+    },
+    {
+      "ref": "clinic-elevated-trt-labs",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded testosterone injections: lab assessment",
+      "price_usd": 39,
+      "providers_words": "Lab assessment $39 for provider-ordered bloodwork at Quest or Labcorp",
+      "read_on": "https://trt.elevatedhealth.com/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-labs",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/trt?at=price_data_trt_trt-elevated-testosterone"
+    },
+    {
+      "ref": "clinic-elevated-trt-first",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded testosterone injections: first month, after the lab credit",
+      "price_usd": 130,
+      "providers_words": "your $39 lab fee is credited, leaving $130 due",
+      "read_on": "https://trt.elevatedhealth.com/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-first",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/trt?at=price_data_trt_trt-elevated-testosterone"
+    },
+    {
+      "ref": "clinic-elevated-trt-month",
+      "kind": "clinic",
+      "provider": "Elevated Health",
+      "what": "Compounded testosterone injections: each month after",
+      "price_usd": 169,
+      "providers_words": "$169 per month after the first month, including medication, shipping, follow-up labs and provider care",
+      "read_on": "https://trt.elevatedhealth.com/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-trt-month",
+      "order": "https://longevityfrontier.co/go/clinic/elevated-health/trt?at=price_data_trt_trt-elevated-testosterone"
+    },
+    {
+      "ref": "clinic-gala-trt-initial-lab",
+      "kind": "clinic",
+      "provider": "Gala",
+      "what": "Testosterone injection, gel, or enclomiphene: initial lab panel (added to first payment)",
+      "price_usd": 50,
+      "providers_words": "Your first payment adds the $50 initial lab panel",
+      "read_on": "https://galahealth.co/mens-health/trt-cost",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-gala-trt-initial-lab",
+      "order": "https://longevityfrontier.co/go/clinic/gala/trt?at=price_data_trt_trt-gala-testosterone"
+    },
+    {
+      "ref": "clinic-gala-trt-3mo",
+      "kind": "clinic",
+      "provider": "Gala",
+      "what": "Testosterone injection, gel, or enclomiphene: 3-month plan, renewed each quarter",
+      "price_usd": 447,
+      "providers_words": "The 3-month plan is $447 ($149 a month)",
+      "read_on": "https://galahealth.co/mens-health/trt-cost",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-gala-trt-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/gala/trt?at=price_data_trt_trt-gala-testosterone"
+    },
+    {
+      "ref": "clinic-gala-trt-12mo",
+      "kind": "clinic",
+      "provider": "Gala",
+      "what": "Testosterone injection, gel, or enclomiphene: 12-month plan",
+      "price_usd": 1547,
+      "providers_words": "the 12-month plan $1547 (about $128.92 a month)",
+      "read_on": "https://galahealth.co/mens-health/trt-cost",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-gala-trt-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/gala/trt?at=price_data_trt_trt-gala-testosterone"
+    },
+    {
+      "ref": "clinic-nuimage-trt-signature",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Testosterone cypionate injections: signature on the first testosterone shipment",
+      "price_usd": 5,
+      "providers_words": "Signature Required: $5. Locked on for testosterone products (Schedule III)",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-trt-signature",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/trt?at=price_data_trt_trt-nuimage-testosterone"
+    },
+    {
+      "ref": "clinic-nuimage-enclomiphene-12mo",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Enclomiphene, rapid-dissolve tablet: 12-month plan",
+      "price_usd": 79,
+      "providers_words": "$79/mo 12-month",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-enclomiphene-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/enclomiphene?at=price_data_trt_trt-nuimage-enclomiphene"
+    },
+    {
+      "ref": "clinic-nuimage-enclomiphene-month",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Enclomiphene, rapid-dissolve tablet: month to month",
+      "price_usd": 149,
+      "providers_words": "Compounded Enclomiphene RDT $149/mo monthly",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-enclomiphene-month",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/enclomiphene?at=price_data_trt_trt-nuimage-enclomiphene"
+    },
+    {
+      "ref": "clinic-nuimage-trt-3mo",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Testosterone cypionate injections: 3-month plan, renewed each quarter",
+      "price_usd": 567,
+      "providers_words": "3-month plan $189 /mo $567 total",
+      "read_on": "https://nuimage.com/testosterone-injection",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-trt-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/trt?at=price_data_trt_trt-nuimage-testosterone"
+    },
+    {
+      "ref": "clinic-nuimage-trt-12mo",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "Testosterone cypionate injections: 12-month plan",
+      "price_usd": 1668,
+      "providers_words": "12-month plan $139 /mo $1,668 total",
+      "read_on": "https://nuimage.com/testosterone-injection",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-trt-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/trt?at=price_data_trt_trt-nuimage-testosterone"
+    },
+    {
+      "ref": "clinic-strut-enclomiphene",
+      "kind": "clinic",
+      "provider": "Strut Health",
+      "what": "Enclomiphene, 6.25 mg: 30-day supply",
+      "price_usd": 79,
+      "providers_words": "6.25MG $79",
+      "read_on": "https://www.struthealth.com/testosterone/enclomiphene",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-strut-enclomiphene",
+      "order": "https://longevityfrontier.co/go/clinic/strut-health/enclomiphene?at=price_data_trt_trt-strut-enclomiphene"
+    },
+    {
+      "ref": "lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "Blood count (before and on treatment)",
+      "price_usd": 22.95,
+      "providers_words": "The blood count, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 for 15% off.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-06",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test",
+      "order": "https://longevityfrontier.co/go/lab/ulta/complete-blood-count-with-differential-and-platelets-cbc-test?at=price_data_trt_trt-strut-enclomiphene_labs"
+    },
+    {
+      "ref": "lab-ulta-psa-total-test",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "PSA",
+      "price_usd": 28.95,
+      "providers_words": "Total PSA. Run by Quest Diagnostics from a draw at a Quest lab, with the order included.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-psa-total-test",
+      "order": "https://longevityfrontier.co/go/lab/ulta/psa-total-test?at=price_data_trt_trt-strut-enclomiphene_labs"
+    },
+    {
+      "ref": "lab-ulta-testosterone-total-male-test-adult-only",
+      "kind": "lab",
+      "provider": "Ulta Lab Tests",
+      "what": "Morning testosterone (2 before, 1 on treatment)",
+      "price_usd": 29.95,
+      "providers_words": "Total testosterone alone, for men. Run by Quest Diagnostics from a draw at a Quest lab, with the order included.",
+      "read_on": "Ulta Lab Tests's own page for this test",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-testosterone-total-male-test-adult-only",
+      "order": "https://longevityfrontier.co/go/lab/ulta/testosterone-total-male-test-adult-only?at=price_data_trt_trt-strut-enclomiphene_labs"
+    },
+    {
+      "ref": "clinic-healthrx-metformin-12mo",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Metformin ER 500 mg: 12-month plan",
+      "price_usd": 107,
+      "providers_words": "12-Month Plan $107/mo",
+      "read_on": "https://healthrx.com/products/metformin",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-metformin-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_longevity-rx_rx-metformin-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-rapamycin-12mo",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Rapamycin (sirolimus) 1 mg: 12-month plan",
+      "price_usd": 122,
+      "providers_words": "12-Month Plan $122/mo",
+      "read_on": "https://healthrx.com/products/rapamycin",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-rapamycin-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_longevity-rx_rx-rapamycin-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-metformin-month",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Metformin ER 500 mg: 1-month plan",
+      "price_usd": 134,
+      "providers_words": "1-Month Plan $134/mo",
+      "read_on": "https://healthrx.com/products/metformin",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-metformin-month",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_longevity-rx_rx-metformin-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-rapamycin-month",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "Rapamycin (sirolimus) 1 mg: 1-month plan",
+      "price_usd": 152,
+      "providers_words": "1-Month Plan $152/mo",
+      "read_on": "https://healthrx.com/products/rapamycin",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-rapamycin-month",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_longevity-rx_rx-rapamycin-healthrx"
+    },
+    {
+      "ref": "clinic-directmeds-nad-first",
+      "kind": "clinic",
+      "provider": "Direct Meds",
+      "what": "NAD+ injections, 500 mg: first month",
+      "price_usd": 99,
+      "providers_words": "$100 off your first month, just $99 for 500mg",
+      "read_on": "https://directmeds.com/dm-q2spc-nad/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-first",
+      "order": "https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad_nad-directmeds"
+    },
+    {
+      "ref": "clinic-directmeds-nad-month",
+      "kind": "clinic",
+      "provider": "Direct Meds",
+      "what": "NAD+ injections, 500 mg: each month after",
+      "price_usd": 199,
+      "providers_words": "we charge $249/month for 1000mg and $199/month for 500mg",
+      "read_on": "https://directmeds.com/dm-q2spc-nad/",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-month",
+      "order": "https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad_nad-directmeds"
+    },
+    {
+      "ref": "clinic-healthrx-nad-first",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "NAD+ injection, 1,000 mg a month: first month",
+      "price_usd": 99,
+      "providers_words": "$99 Billed Today (First Month)",
+      "read_on": "https://healthrx.com/products/nad-injection",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-first",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_nad_nad-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-nad-12mo",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "NAD+ injection, 1,000 mg a month: 12-month plan",
+      "price_usd": 129,
+      "providers_words": "12-Month Plan $129/mo",
+      "read_on": "https://healthrx.com/products/nad-injection",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_nad_nad-healthrx"
+    },
+    {
+      "ref": "clinic-healthrx-nad-month",
+      "kind": "clinic",
+      "provider": "HealthRX",
+      "what": "NAD+ injection, 1,000 mg a month: each month after",
+      "price_usd": 161,
+      "providers_words": "Then $161 Every Month",
+      "read_on": "https://healthrx.com/products/nad-injection",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-month",
+      "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_nad_nad-healthrx"
+    },
+    {
+      "ref": "clinic-nuimage-nad-12mo",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "NAD+ injection: 12-month plan",
+      "price_usd": 99,
+      "providers_words": "NAD+ $99/mo 12-month",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-nad-12mo",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/nad?at=price_data_nad_nad-nuimage"
+    },
+    {
+      "ref": "clinic-nuimage-nad-month",
+      "kind": "clinic",
+      "provider": "Nu Image Medical",
+      "what": "NAD+ injection: month to month",
+      "price_usd": 199,
+      "providers_words": "NAD+ $199/mo monthly",
+      "read_on": "https://nuimage.com/pricing",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-nuimage-nad-month",
+      "order": "https://longevityfrontier.co/go/clinic/nu-image-medical/nad?at=price_data_nad_nad-nuimage"
+    },
+    {
+      "ref": "clinic-strut-nad-month",
+      "kind": "clinic",
+      "provider": "Strut Health",
+      "what": "NAD+ injection, 1,000 mg vial: one vial a month",
+      "price_usd": 199,
+      "providers_words": "One 1000mg vial is $199 per month",
+      "read_on": "https://www.struthealth.com/peptides/nad",
+      "read": "2026-12-08",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-strut-nad-month",
+      "order": "https://longevityfrontier.co/go/clinic/strut-health/nad?at=price_data_nad_nad-strut"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model": "Morgan Levine / Zuyun Liu PhenoAge (Aging 2018; PLOS Medicine 2018 with 2019 correction)",
+  "interactive_calculator": "https://longevityfrontier.co/labs/phenoage",
+  "embed_url": "https://longevityfrontier.co/embed/phenoage",
+  "mcp_tool": "calculate_phenoage at https://longevityfrontier.co/api/mcp",
+  "citations": [
+    "https://pubmed.ncbi.nlm.nih.gov/29676998/",
+    "https://pubmed.ncbi.nlm.nih.gov/30596641/"
+  ],
+  "coefficients": {
+    "intercept": -19.9067,
+    "albumin_g_L": -0.0336,
+    "creatinine_umol_L": 0.0095,
+    "glucose_mmol_L": 0.1953,
+    "ln_crp_mg_dL": 0.0954,
+    "lymphocyte_pct": -0.012,
+    "mcv_fL": 0.0268,
+    "rdw_pct": 0.3306,
+    "alp_U_L": 0.0019,
+    "wbc_10e9_L": 0.0554,
+    "age_years": 0.0804
+  },
+  "mortality_score_formula": "M = 1 - exp((-1.51714 * exp(xb)) / 0.0076927)",
+  "phenoage_formula": "PhenoAge = 141.50225 + (ln(-0.00553 * ln(1 - M)) / 0.090165)"
+}
