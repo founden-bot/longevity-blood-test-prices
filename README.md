@@ -80,3 +80,11 @@ Longevity Review hosts a public, read-only Streamable HTTP **Model Context Proto
 > Longevity Review (2026). *Evidence-Graded Longevity Interventions, Human Trials, and Open US Biomarker Price Index*. Zenodo DOI: [10.5281/zenodo.24819271](https://zenodo.org/records/24819271). Available at `https://longevityfrontier.co/labs/price-index`.
 
 Educational only, not medical advice. Licensed under [CC BY 4.0](LICENSE).
+
+
+## 2027 Benchmark Report & Interactive Tools
+
+- **[2027 US Longevity Blood Test Price Benchmark](docs/2027-longevity-blood-test-benchmark.md)** - summary findings across 27 single-biomarker self-order tests vs $199 to $489 annual memberships (CC BY 4.0).
+- **[2027 Interactive Longevity Blood Panel Builder](https://longevityfrontier.co/labs/panel-builder)** - toggle 16 biomarkers (including ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Cystatin C, and Omega-3 Index) to compare lowest DIY Quest/Labcorp/OmegaQuant pricing vs Superpower ($199/yr), Function Health ($365/yr), and InsideTracker ($489).
+- **[27 Single-Biomarker US Self-Order Price Guides](https://longevityfrontier.co/labs/tests)** - line-by-line Quest and Labcorp cash-pay prices.
+- **[15 Head-to-Head 2027 Provider Comparisons](https://longevityfrontier.co/labs/compare)** - side-by-side price math across Function Health, InsideTracker, Superpower, Vitals Vault, Ulta Lab Tests, Private MD Labs, Walk-In Lab, Everlywell, and OmegaQuant.
