@@ -25,7 +25,7 @@ Open, citation-ready longevity dataset published by **[Longevity Review](https:/
 | Labcorp Walk-In (Lp(a) / HbA1c / CBC+CMP) | Private MD Labs | `JUSTIN774` (15% off) | ~$33 to $48.45 |
 | Standalone ApoB / hs-CRP All-In Draw | Everlywell | None needed | $50 ApoB / $56 hs-CRP |
 
-Compare custom biomarker combinations live: **[Custom Longevity Lab Panel Cost Optimizer](https://longevityfrontier.co/labs/panel-optimizer)** | **[Verified Promo Codes Hub](https://longevityfrontier.co/labs/coupons)**
+Compare custom biomarker combinations live: **[Custom Longevity Lab Panel Cost Optimizer](https://longevityfrontier.co/labs/panel-optimizer)** | **[Function Health vs InsideTracker vs DIY Break-Even Calculator](https://longevityfrontier.co/labs/membership-vs-diy)** | **[Verified Promo Codes Hub](https://longevityfrontier.co/labs/coupons)**
 
 ---
 
