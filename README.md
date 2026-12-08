@@ -41,7 +41,9 @@ Open, citation-ready 2027 longevity dataset published by **[Longevity Review](ht
 | Cardiometabolic + ApoB + Lp(a) | Ulta Lab Tests (Quest) | `LONGEVITY15` (partner links) | $120.90 net (+ $12.95 draw) |
 | 120+ Biomarker Quest Sweep (No Subscription) | Vitals Vault (Quest) | None needed | $99 all-in ($0 draw fee) |
 | 140+ Quest Sweep w/ ApoB & Fasting Insulin | Vitals Vault (Quest) | None needed | $199 all-in ($0 draw fee) |
-| At-Home RBC Omega-3 Index (CLIA Dried Blood Spot) | OmegaQuant | Check `/codes` | From $54.95 ($0 draw fee) |
+| At-Home RBC Omega-3 Index (CLIA Dried Blood Spot) | OmegaQuant | Check `/codes` | $54.95 Basic / $79.95 Plus / $99.95 Complete ($0 draw) |
+| At-Home HbA1c / Thyroid / Metabolism / Anti-Aging Kits | myLab Box | None needed | $74 HbA1c / $99 Metabolism / $139 Thyroid / $225 Anti-Aging ($0 draw) |
+| Nationwide Walk-In Panels (4,500+ US draw sites, Labcorp) | Walk-In Lab | None needed | Standalone IGF-1 ($75) & full hormone/metabolic panels |
 | Labcorp Walk-In (Lp(a) / HbA1c / CBC+CMP) | Private MD Labs | `JUSTIN774` (15% off) | ~$33 to $48.45 |
 | Standalone ApoB / hs-CRP All-In Draw | Everlywell | None needed | $50 ApoB / $56 hs-CRP |
 
@@ -72,7 +74,7 @@ Drop any of our four calculators onto any HTTPS website (WordPress, Ghost, Webfl
 Longevity Review hosts a public, read-only Streamable HTTP **Model Context Protocol (MCP)** server with zero authentication required:
 
 - **Endpoint:** `https://longevityfrontier.co/api/mcp`
-- **Official MCP Registry:** `co.longevityfrontier/longevity-review` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=longevityfrontier))
+- **Official MCP Registry:** `co.longevityfrontier/longevity-review` v1.1.0 ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=longevityfrontier))
 - **Glama Verified Listing:** [glama.ai/mcp/connectors/co.longevityfrontier/longevity-review](https://glama.ai/mcp/connectors/co.longevityfrontier/longevity-review)
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://longevityfrontier.co/.well-known/mcp.json) | [`/.well-known/agent-card.json`](https://longevityfrontier.co/.well-known/agent-card.json) | [`/llms.txt`](https://longevityfrontier.co/llms.txt)
 
