@@ -1,1 +1,56 @@
-slug,name,category,evidence_grade,url
+slug,name,category,grade_code,evidence_grade,url
+rapamycin-sirolimus,Rapamycin (Sirolimus),Pharmaceutical,G4,Strong preclinical / Emerging human,https://longevityfrontier.co/interventions/rapamycin-sirolimus
+metformin,Metformin,Pharmaceutical,G3,Moderate human (contested for non-diabetics),https://longevityfrontier.co/interventions/metformin
+acarbose,Acarbose,Pharmaceutical,G4,"Strong preclinical (male-biased), limited human aging data",https://longevityfrontier.co/interventions/acarbose
+sglt2-inhibitors,"SGLT2 Inhibitors (Canagliflozin, Empagliflozin, Dapagliflozin)",Pharmaceutical,G1,"Strong human (cardiorenal), preclinical for aging",https://longevityfrontier.co/interventions/sglt2-inhibitors
+glp1-agonists-semaglutide-tirzepatide,"GLP-1 Receptor Agonists (Semaglutide, Tirzepatide)",Pharmaceutical,G1,"Strong human (cardiometabolic), emerging for aging",https://longevityfrontier.co/interventions/glp1-agonists-semaglutide-tirzepatide
+17-alpha-estradiol,17-Alpha-Estradiol,Pharmaceutical,G4,Preclinical only,https://longevityfrontier.co/interventions/17-alpha-estradiol
+dasatinib-quercetin-senolytics,Senolytics: Dasatinib + Quercetin (D+Q),Pharmaceutical,G4,Emerging human (mixed),https://longevityfrontier.co/interventions/dasatinib-quercetin-senolytics
+fisetin,Fisetin,Supplement,G5,Preclinical / Emerging human (trials largely unreported or null),https://longevityfrontier.co/interventions/fisetin
+nad-precursors-nmn-nr,NAD+ Precursors (NMN & Nicotinamide Riboside),Supplement,G2,"Emerging human (raises NAD+, clinical benefit unproven)",https://longevityfrontier.co/interventions/nad-precursors-nmn-nr
+spermidine,Spermidine,Supplement,G3,Preclinical strong / Contested in humans,https://longevityfrontier.co/interventions/spermidine
+resveratrol,Resveratrol,Supplement,G6,Contested / largely negative,https://longevityfrontier.co/interventions/resveratrol
+urolithin-a,Urolithin A,Supplement,G2,Human RCTs (immune markers met; muscle benefits secondary),https://longevityfrontier.co/interventions/urolithin-a
+taurine,Taurine,Supplement,G4,Contested,https://longevityfrontier.co/interventions/taurine
+glynac-glycine-nac,GlyNAC (Glycine + N-Acetylcysteine),Supplement,G2,"Emerging human (small, mostly single-group trials)",https://longevityfrontier.co/interventions/glynac-glycine-nac
+sulforaphane,Sulforaphane,Supplement,G2,Preclinical / Emerging human (surrogate endpoints),https://longevityfrontier.co/interventions/sulforaphane
+alpha-ketoglutarate-akg,Alpha-Ketoglutarate (Calcium AKG),Supplement,G5,Preclinical / weak human,https://longevityfrontier.co/interventions/alpha-ketoglutarate-akg
+lithium-low-dose,Lithium (Low Dose),Pharmaceutical,G3,Preclinical / epidemiological,https://longevityfrontier.co/interventions/lithium-low-dose
+aspirin-low-dose,Aspirin (Low Dose),Pharmaceutical,G6,Strong human (largely negative for healthy aging),https://longevityfrontier.co/interventions/aspirin-low-dose
+statins-longevity,Statins (in a Longevity Context),Pharmaceutical,G1,"Strong human (for CVD, not aging per se)",https://longevityfrontier.co/interventions/statins-longevity
+coq10-ubiquinol,Coenzyme Q10 / Ubiquinol,Supplement,G2,"Moderate human (limited, one notable trial)",https://longevityfrontier.co/interventions/coq10-ubiquinol
+omega-3-fatty-acids,Omega-3 Fatty Acids (EPA/DHA),Supplement,G6,Strong human (largely null for primary prevention/mortality),https://longevityfrontier.co/interventions/omega-3-fatty-acids
+vitamin-d,Vitamin D,Supplement,G6,Strong human (null in replete people; matters in deficiency),https://longevityfrontier.co/interventions/vitamin-d
+creatine-monohydrate,Creatine Monohydrate,Supplement,G2,"Moderate human (muscle strong, longevity indirect)",https://longevityfrontier.co/interventions/creatine-monohydrate
+collagen-peptides,Collagen Peptides,Supplement,G2,"Moderate human (skin/joint only, industry-funded)",https://longevityfrontier.co/interventions/collagen-peptides
+ta-65-telomerase-activators,TA-65 / Telomerase Activators (Cycloastragenol),Supplement,G7,Emerging / Contested,https://longevityfrontier.co/interventions/ta-65-telomerase-activators
+epitalon-epithalon,Epitalon (Epithalon),Emerging Therapy,G7,Preclinical only / poor-quality human evidence,https://longevityfrontier.co/interventions/epitalon-epithalon
+caloric-restriction,Caloric Restriction (CR),Diet,G2,Moderate human (surrogate endpoints); strong preclinical for lifespan,https://longevityfrontier.co/interventions/caloric-restriction
+time-restricted-eating,Time-Restricted Eating / Intermittent Fasting,Diet,G2,"Moderate human (metabolic endpoints, short-term); mixed",https://longevityfrontier.co/interventions/time-restricted-eating
+fasting-mimicking-diet,Fasting-Mimicking Diet (FMD),Diet,G2,"Emerging human (small RCTs, surrogate endpoints)",https://longevityfrontier.co/interventions/fasting-mimicking-diet
+mediterranean-diet,Mediterranean Diet,Diet,G1,"Strong human (RCT + large cohorts, hard endpoints)",https://longevityfrontier.co/interventions/mediterranean-diet
+protein-intake-leucine,Protein Intake & Leucine,Diet,G2,Moderate human for muscle/function; contested for optimal longevity dose,https://longevityfrontier.co/interventions/protein-intake-leucine
+resistance-training,Resistance Training,Lifestyle,G1,Strong human (function/strength); strong observational for mortality,https://longevityfrontier.co/interventions/resistance-training
+zone-2-vo2max-cardio,Zone 2 & VO2max Cardio,Lifestyle,G1,Strong human observational for fitness-mortality; moderate RCT for training raising fitness,https://longevityfrontier.co/interventions/zone-2-vo2max-cardio
+sleep-optimization,Sleep Optimization,Lifestyle,G3,Strong human observational (U-shaped mortality); limited RCT for lifespan,https://longevityfrontier.co/interventions/sleep-optimization
+sauna-heat-exposure,Sauna / Heat Exposure,Lifestyle,G3,Moderate human (large cohorts); limited RCT,https://longevityfrontier.co/interventions/sauna-heat-exposure
+cold-exposure,Cold Exposure,Lifestyle,G3,"Emerging human (small studies, surrogate/subjective endpoints)",https://longevityfrontier.co/interventions/cold-exposure
+hyperbaric-oxygen-therapy,Hyperbaric Oxygen Therapy (HBOT),Emerging Therapy,G5,Emerging human (small single-arm/uncontrolled); FDA-approved only for other indications,https://longevityfrontier.co/interventions/hyperbaric-oxygen-therapy
+blue-zones-practices,Blue Zones Practices,Lifestyle,G3,"Contested / weak (observational, data-quality concerns)",https://longevityfrontier.co/interventions/blue-zones-practices
+social-connection,Social Connection,Lifestyle,G3,Strong human observational; effect size rivals classic risk factors,https://longevityfrontier.co/interventions/social-connection
+stress-reduction-meditation,Stress Reduction & Meditation,Lifestyle,G2,"Emerging/moderate human (surrogate endpoints; small trials, publication-bias concerns)",https://longevityfrontier.co/interventions/stress-reduction-meditation
+epigenetic-clocks,"Epigenetic Clocks (Horvath, GrimAge, DunedinPACE)",Diagnostic,G3,Moderate human (strong prediction; unvalidated as intervention endpoints),https://longevityfrontier.co/interventions/epigenetic-clocks
+vo2max-testing,VO2max Testing,Diagnostic,G3,Strong human (one of the most powerful mortality predictors),https://longevityfrontier.co/interventions/vo2max-testing
+grip-strength,Grip Strength,Diagnostic,G3,Strong human observational (large multinational cohorts),https://longevityfrontier.co/interventions/grip-strength
+glucose-cgm,Glucose Monitoring / CGM,Diagnostic,G3,Strong for glycemic control outcomes; weak/emerging for CGM in non-diabetics,https://longevityfrontier.co/interventions/glucose-cgm
+apob,ApoB (Apolipoprotein B),Diagnostic,G1,Strong human (Mendelian randomization + trials establish causality),https://longevityfrontier.co/interventions/apob
+hscrp-inflammation,Inflammatory Markers (hsCRP),Diagnostic,G2,Strong human (hsCRP predicts CVD; IL-6 causal signals),https://longevityfrontier.co/interventions/hscrp-inflammation
+frailty-index,Frailty Index,Diagnostic,G3,Strong human observational (well-validated across settings),https://longevityfrontier.co/interventions/frailty-index
+biological-age-blood-tests,Composite Biological Age Blood Tests (PhenoAge),Diagnostic,G3,Moderate human (validated prediction; not validated as an intervention target),https://longevityfrontier.co/interventions/biological-age-blood-tests
+partial-reprogramming,Partial Reprogramming (Yamanaka Factors),Emerging Therapy,G5,Preclinical only (no human data),https://longevityfrontier.co/interventions/partial-reprogramming
+plasma-dilution-young-plasma,Plasma Dilution / Young Plasma,Emerging Therapy,G7,Preclinical for mechanism; young-plasma infusions unproven and warned against in humans,https://longevityfrontier.co/interventions/plasma-dilution-young-plasma
+stem-cell-therapies,Stem Cell Therapies,Emerging Therapy,G7,Emerging for specific diseases; no evidence for systemic anti-aging,https://longevityfrontier.co/interventions/stem-cell-therapies
+gene-therapy-follistatin-telomerase,"Gene Therapy (Follistatin, Telomerase/TERT)",Emerging Therapy,G7,"Preclinical for aging; human use is unregulated self-experimentation, not validated",https://longevityfrontier.co/interventions/gene-therapy-follistatin-telomerase
+thymus-regeneration-triim,Thymus Regeneration (TRIIM),Emerging Therapy,G5,Emerging human (very small uncontrolled pilot),https://longevityfrontier.co/interventions/thymus-regeneration-triim
+mitochondrial-transfer,Mitochondrial Transfer / Transplantation,Emerging Therapy,G5,"Preclinical / very early clinical (ischemia niche, not aging)",https://longevityfrontier.co/interventions/mitochondrial-transfer
+exosomes,Exosomes,Emerging Therapy,G7,Preclinical / early; unregulated commercial use is a safety concern,https://longevityfrontier.co/interventions/exosomes

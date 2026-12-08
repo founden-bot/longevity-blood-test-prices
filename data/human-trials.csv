@@ -1,0 +1,355 @@
+intervention_slug,trial_name,year,design,participants_n,primary_outcome,reference
+rapamycin-sirolimus,"Mannick 2014 (everolimus, flu vaccine)",2014,"RCT, double-blind, placebo-controlled",218,met,PMID: 25540326
+rapamycin-sirolimus,Kraig 2018,2018,"RCT, double-blind, placebo-controlled pilot",25,safety,PMID: 29408453
+rapamycin-sirolimus,Mannick 2018 (BEZ235 + everolimus),2018,"Phase 2a RCT, placebo-controlled",264,met,PMID: 29997249
+rapamycin-sirolimus,"Chung 2019 (topical rapamycin, skin)",2019,"Randomized, placebo-controlled: one hand treated, the other given placebo",36,met,PMID: 31761958
+rapamycin-sirolimus,RTB101 phase 2b and phase 3 (PROTECTOR 1),2021,"Phase 2b and phase 3 RCTs, double-blind, placebo-controlled",1676,missed,PMID: 33977284
+rapamycin-sirolimus,PEARL,2025,"RCT, double-blind, placebo-controlled, decentralized",114,missed,PMID: 40188830
+rapamycin-sirolimus,RAPA-EX-01 (Stanfield 2026),2026,"RCT, double-blind, placebo-controlled, exploratory",40,missed,PMID: 41985884
+metformin,Luchsinger 2016 (metformin in aMCI),2016,"RCT, placebo-controlled pilot",80,mixed,PMID: 26890736
+metformin,MILES (Kulkarni 2018),2018,"Randomized, double-blind, placebo-controlled crossover",14,met,PMID: 29383869
+metformin,Konopka 2019,2019,"RCT, double-blind, placebo-controlled",53,missed,PMID: 30548390
+metformin,MASTERS (Walton 2019),2019,"RCT, double-blind, placebo-controlled, multicenter",94,missed,PMID: 31557380
+metformin,Diabetes Prevention Program (21-year follow-up),2021,RCT with 21-year follow-up (metformin vs lifestyle vs placebo),3234,missed,PMID: 34697033
+metformin,Diabetes Prevention Program: cognition,2017,Long-term follow-up of a randomized trial (DPP: lifestyle vs metformin vs placebo),2280,missed,PMID: 28500216
+metformin,Diabetes Prevention Program: heart attack and stroke,2022,RCT with 21-year follow-up (metformin vs lifestyle vs placebo),3234,missed,PMID: 35603600
+metformin,MET-PREVENT,2025,"RCT, double-blind, placebo-controlled",72,missed,PMID: 40147475
+metformin,DEMFOS,2026,"RCT, placebo-controlled, three arms",114,missed,PMID: 42532077
+nad-precursors-nmn-nr,Dollerup 2018,2018,"RCT, double-blind, placebo-controlled, parallel",40,missed,PMID: 29992272
+nad-precursors-nmn-nr,Martens 2018,2018,"RCT, double-blind, placebo-controlled, crossover",30,met,PMID: 29599478
+nad-precursors-nmn-nr,Conze 2019,2019,"RCT, double-blind, placebo-controlled, parallel",140,safety,PMID: 31278280
+nad-precursors-nmn-nr,Elhassan 2019,2019,"RCT, double-blind, placebo-controlled, crossover",12,mixed,PMID: 31412242
+nad-precursors-nmn-nr,Dolopikou 2020,2020,"RCT, double-blind, placebo-controlled, crossover",24,mixed,PMID: 30725213
+nad-precursors-nmn-nr,Remie 2020,2020,"RCT, double-blind, placebo-controlled, crossover",13,missed,PMID: 32320006
+nad-precursors-nmn-nr,Liao 2021,2021,"RCT, double-blind, placebo-controlled, four-arm",48,mixed,PMID: 34238308
+nad-precursors-nmn-nr,Yoshino 2021,2021,"RCT, double-blind, placebo-controlled",25,met,PMID: 33888596
+nad-precursors-nmn-nr,Igarashi 2022,2022,"RCT, double-blind, placebo-controlled, parallel",42,mixed,PMID: 35927255
+nad-precursors-nmn-nr,Kim 2022,2022,"RCT, double-blind, placebo-controlled, morning or afternoon dosing",108,mixed,PMID: 35215405
+nad-precursors-nmn-nr,Pencina 2023 (MIB-626 pharmacokinetics),2023,"RCT, double-blind, placebo-controlled",32,safety,PMID: 35182418
+nad-precursors-nmn-nr,Pencina 2023 (MIB-626 physiologic study),2023,"RCT, double-blind, placebo-controlled (2:1)",30,mixed,PMID: 36740954
+nad-precursors-nmn-nr,Yi 2023,2023,"RCT, double-blind, placebo-controlled, dose-ranging",80,met,PMID: 36482258
+nad-precursors-nmn-nr,NICE trial (McDermott 2024),2024,"RCT, double-blind, placebo-controlled",90,met,PMID: 38871717
+nad-precursors-nmn-nr,NMN walking speed trial (Japan 2024),2024,"RCT, double-blind, placebo-controlled",60,mixed,PMID: 38789831
+nad-precursors-nmn-nr,Orr 2024 (MCI pilot),2024,"RCT, double-blind, placebo-controlled pilot",20,safety,PMID: 37994989
+nad-precursors-nmn-nr,NR plus exercise for blood pressure (2025),2025,"RCT, double-blind, placebo-controlled pilot, three arms",54,missed,PMID: 40770531
+nad-precursors-nmn-nr,NMN and retinal thickness (2026),2026,"RCT, double-blind, placebo-controlled",14,mixed,PMID: 42082179
+nad-precursors-nmn-nr,NR in amnestic MCI (2026),2026,"RCT, double-blind, placebo-controlled phase II pilot",42,missed,PMID: 42478598
+nad-precursors-nmn-nr,Three NAD+ boosters compared (2026),2026,"Randomized, open-label, placebo-controlled",65,met,PMID: 41540253
+taurine,Taurine in prehypertension (2016),2016,"RCT, double-blind, placebo-controlled",120,met,PMID: 26781281
+taurine,Maleki 2020,2020,"RCT, double-blind, placebo-controlled",45,mixed,PMID: 32472292
+taurine,Maleki 2021,2021,"RCT, double-blind, placebo-controlled",46,met,PMID: 32861603
+taurine,Taurine plus diet in diabetes (2022),2022,"RCT, double-blind, placebo-controlled",120,mixed,PMID: 35870947
+dasatinib-quercetin-senolytics,Hickson 2019 (diabetic kidney disease),2019,"Open-label phase 1 pilot, single arm",9,met,PMID: 31542391
+dasatinib-quercetin-senolytics,Justice 2019 (IPF open-label),2019,"Open-label pilot, two centers, single arm",14,safety,PMID: 30616998
+dasatinib-quercetin-senolytics,Nambiar 2023 (IPF randomized pilot),2023,"Single-blind, placebo-controlled randomized pilot",12,safety,PMID: 36857968
+dasatinib-quercetin-senolytics,SToMP-AD (Gonzales 2023),2023,"Open-label phase 1 pilot, single arm",5,safety,PMID: 37679434
+dasatinib-quercetin-senolytics,Farr 2024 (postmenopausal bone),2024,Phase 2 randomized controlled trial (D+Q vs untreated control),60,missed,PMID: 38956196
+resveratrol,Timmers 2011,2011,"Randomized, double-blind, placebo-controlled crossover",11,met,PMID: 22055504
+resveratrol,Bhatt 2012,2012,Open-label randomized controlled trial,62,met,PMID: 22901562
+resveratrol,Crandall 2012,2012,"Open-label pilot, single arm",10,met,PMID: 22219517
+resveratrol,Yoshino 2012,2012,"Randomized, double-blind, placebo-controlled (third calorie-restriction arm)",45,missed,PMID: 23102619
+resveratrol,Gliemann 2013,2013,"Randomized, double-blind, placebo-controlled",27,missed,PMID: 23878368
+resveratrol,Poulsen 2013,2013,"Randomized, double-blind, placebo-controlled, parallel",24,missed,PMID: 23193181
+resveratrol,Turner 2015 (Alzheimer's),2015,"Randomized, double-blind, placebo-controlled, multicenter phase 2",119,mixed,PMID: 26362286
+resveratrol,Evans 2017 (postmenopausal cognition),2017,"Randomized, double-blind, placebo-controlled",80,met,PMID: 28054939
+resveratrol,Kjaer 2017 (metabolic syndrome),2017,"Randomized, double-blind, placebo-controlled, parallel",74,missed,PMID: 28182820
+resveratrol,Köbe 2017 (mild cognitive impairment),2017,"Randomized, double-blind, placebo-controlled",40,missed,PMID: 28326010
+resveratrol,Pollack 2017,2017,"Randomized, double-blind, placebo-controlled crossover",30,mixed,PMID: 28329397
+resveratrol,Thaung Zaw 2021 (24-month cognition),2021,"Randomized, double-blind, placebo-controlled crossover",125,met,PMID: 32900519
+resveratrol,Kidney disease and diabetes (2024),2024,"Randomized, double-blind, placebo-controlled crossover",28,met,PMID: 37843843
+spermidine,Wirth 2018 (SmartAge pilot),2018,"RCT, double-blind, placebo-controlled, phase IIa pilot",30,mixed,PMID: 30388439
+spermidine,"Pekar 2021 (dementia, nursing homes)",2021,Multicentre double-blind preliminary trial comparing two spermidine doses,85,mixed,PMID: 33211152
+spermidine,SmartAge (Wirth 2022),2022,"RCT, double-masked, placebo-controlled, phase 2b",100,missed,PMID: 35616942
+spermidine,Absorption crossover (2023),2023,"Randomized, placebo-controlled, triple-blinded crossover",12,safety,PMID: 37111071
+spermidine,High-dose safety trial (2024),2024,"Randomized, double-blind, placebo-controlled, within-subject",37,safety,PMID: 39405978
+spermidine,Vaccine-response pilot (2026),2026,"RCT, double-blind, placebo-controlled pilot",40,mixed,PMID: 42169618
+sglt2-inhibitors,EMPA-REG OUTCOME,2015,"RCT, double-blind, placebo-controlled",7020,met,PMID: 26378978
+sglt2-inhibitors,CANVAS Program,2017,"Two integrated RCTs, double-blind, placebo-controlled",10142,met,PMID: 28605608
+sglt2-inhibitors,CREDENCE,2019,"RCT, double-blind, placebo-controlled, stopped early for efficacy",4401,met,PMID: 30990260
+sglt2-inhibitors,DAPA-HF,2019,"RCT, double-blind, placebo-controlled",4744,met,PMID: 31535829
+sglt2-inhibitors,DECLARE-TIMI 58,2019,"RCT, double-blind, placebo-controlled",17160,mixed,PMID: 30415602
+sglt2-inhibitors,DAPA-CKD,2020,"RCT, double-blind, placebo-controlled, stopped early for efficacy",4304,met,PMID: 32970396
+sglt2-inhibitors,EMPEROR-Reduced,2020,"RCT, double-blind, placebo-controlled",3730,met,PMID: 32865377
+sglt2-inhibitors,EMPEROR-Preserved,2021,"RCT, double-blind, placebo-controlled",5988,met,PMID: 34449189
+sglt2-inhibitors,DELIVER,2022,"RCT, double-blind, placebo-controlled",6263,met,PMID: 36027570
+sglt2-inhibitors,EMPA-KIDNEY,2023,"RCT, double-blind, placebo-controlled",6609,met,PMID: 36331190
+glynac-glycine-nac,Sekhar 2011,2011,"Open-label, older adults compared with younger adults, no placebo",16,met,PMID: 21795440
+glynac-glycine-nac,Kumar 2021 (open-label pilot),2021,"Open-label pilot, single arm with supplementation then withdrawal (no placebo)",16,met,PMID: 33783984
+glynac-glycine-nac,Lizzo 2022 (independent RCT),2022,"RCT, placebo-controlled, three dose arms",114,missed,PMID: 35821844
+glynac-glycine-nac,Kumar 2023 (randomized trial),2023,"RCT, placebo-controlled (isonitrogenous alanine placebo)",24,met,PMID: 35975308
+urolithin-a,Andreux 2019,2019,"Randomized, double-blind, placebo-controlled first-in-human (single and multiple ascending dose)",60,safety,PMID: 32694802
+urolithin-a,Liu 2022,2022,"RCT, double-blind, placebo-controlled",66,mixed,PMID: 35050355
+urolithin-a,Singh 2022 (ATLAS),2022,"RCT, double-blind, placebo-controlled, three arms",88,mixed,PMID: 35584623
+urolithin-a,Heart failure crossover (2024),2024,"Randomized, double-blind, placebo-controlled crossover",10,missed,PMID: 38415449
+urolithin-a,Denk 2025 (immune aging),2025,"RCT, double-blind, placebo-controlled, single center, proof of concept",50,met,PMID: 41174221
+urolithin-a,Blood-vessel trial in obesity (2026),2026,"RCT, double-blind, placebo-controlled",50,missed,PMID: 42853569
+creatine-monohydrate,Chrusch 2001,2001,"RCT, double-blind, placebo-controlled, plus resistance training",30,met,PMID: 11740307
+creatine-monohydrate,Brose 2003,2003,"RCT, double-blind, placebo-controlled, plus resistance training",28,mixed,PMID: 12560406
+creatine-monohydrate,Chilibeck 2005,2005,"RCT, double-blind, placebo-controlled, plus resistance training",29,mixed,PMID: 16222402
+creatine-monohydrate,Alves 2013,2013,"RCT, double-blind, placebo-controlled, 2x2 factorial (creatine and strength training)",56,missed,PMID: 24098469
+creatine-monohydrate,Gualano 2014,2014,"RCT, double-blind, placebo-controlled, 2x2 factorial (creatine and resistance training)",60,mixed,PMID: 24530883
+creatine-monohydrate,Chilibeck 2015,2015,"RCT, double-blind, placebo-controlled, plus resistance training",47,mixed,PMID: 25386713
+creatine-monohydrate,Candow 2019,2019,"RCT, double-blind, placebo-controlled, plus resistance training",39,missed,PMID: 30707938
+creatine-monohydrate,Sales 2020,2020,"RCT, double-blind, placebo-controlled (no exercise program)",200,missed,PMID: 31257405
+creatine-monohydrate,Candow 2021 (bone and muscle scans),2021,"RCT, double-blind, placebo-controlled, plus resistance training",70,mixed,PMID: 34107512
+creatine-monohydrate,Candow 2021 (men 49 to 69),2021,"RCT, double-blind, placebo-controlled, plus resistance training",38,missed,PMID: 33234019
+creatine-monohydrate,Chilibeck 2023,2023,"RCT, double-blind, placebo-controlled, plus resistance training and walking",237,missed,PMID: 37144634
+creatine-monohydrate,Chun 2026,2026,"RCT, double-blind, placebo-controlled (participants chose exercise or no-exercise arm, then randomized)",73,mixed,PMID: 42578920
+coq10-ubiquinol,KiSel-10,2013,"RCT, double-blind, placebo-controlled",443,met,PMID: 22626835
+coq10-ubiquinol,KiSel-10 12-year follow-up,2018,Long-term follow-up of the randomized KiSel-10 trial,443,met,PMID: 29641571
+coq10-ubiquinol,Q-SYMBIO,2014,"RCT, double-blind, placebo-controlled, multicenter",420,mixed,PMID: 25282031
+coq10-ubiquinol,Bagheri 2025,2025,"RCT, double-blind, placebo-controlled, with HIIT training",38,mixed,PMID: 41470903
+coq10-ubiquinol,Nankivell 2026,2026,"RCT, double-blind, placebo-controlled (ubiquinol)",111,missed,PMID: 42510537
+coq10-ubiquinol,Schmücker 2026,2026,"RCT, double-blind, placebo-controlled",40,missed,PMID: 41604113
+vitamin-d,Women's Health Initiative calcium and vitamin D,2006,"RCT, double-blind, placebo-controlled",36282,missed,PMID: 16481635
+vitamin-d,WHI calcium and vitamin D: colorectal cancer,2006,"RCT, double-blind, placebo-controlled",36282,missed,PMID: 16481636
+vitamin-d,WHI calcium and vitamin D: 22-year follow-up,2024,"Post hoc analysis of 22-year follow-up of a randomized, placebo-controlled trial",36282,mixed,PMID: 38467003
+vitamin-d,ViDA,2017,"RCT, double-blind, placebo-controlled",5110,missed,PMID: 28384800
+vitamin-d,VITAL (vitamin D),2019,"RCT, double-blind, placebo-controlled, 2x2 factorial with omega-3",25871,missed,PMID: 30415629
+vitamin-d,VITAL: frailty,2022,"Prespecified ancillary study of a double-blind, placebo-controlled factorial RCT",25871,missed,PMID: 36098968
+vitamin-d,VITAL: physical performance,2024,"Ancillary RCT within VITAL, double-blind, placebo-controlled",1054,missed,PMID: 38488491
+vitamin-d,VITAL: telomeres,2025,"Ancillary RCT within VITAL, double-blind, placebo-controlled",1054,met,PMID: 40409468
+vitamin-d,DO-HEALTH,2020,"RCT, double-blind, placebo-controlled, 2x2x2 factorial (vitamin D, omega-3, home exercise)",2157,missed,PMID: 33170239
+vitamin-d,DO-HEALTH: epigenetic clocks,2025,"Post hoc analysis of a double-blind, placebo-controlled factorial RCT",777,mixed,PMID: 39900648
+vitamin-d,D-Health,2022,"RCT, double-blind, placebo-controlled",21315,missed,PMID: 35026158
+vitamin-d,D-Health: falls,2021,"RCT, double-blind, placebo-controlled (secondary analysis of D-Health)",21315,missed,PMID: 34337905
+vitamin-d,D-Health: telomeres,2023,"RCT, double-blind, placebo-controlled (random subsample of D-Health)",1519,missed,PMID: 37702332
+omega-3-fatty-acids,ASCEND (omega-3),2018,"RCT, double-blind, placebo-controlled, 2x2 factorial with aspirin",15480,missed,PMID: 30146932
+omega-3-fatty-acids,REDUCE-IT,2019,"RCT, double-blind, placebo-controlled",8179,met,PMID: 30415628
+omega-3-fatty-acids,VITAL (omega-3),2019,"RCT, double-blind, placebo-controlled, 2x2 factorial with vitamin D",25871,missed,PMID: 30415637
+omega-3-fatty-acids,VITAL: frailty,2022,"Prespecified ancillary study of a double-blind, placebo-controlled factorial RCT",25871,missed,PMID: 36098968
+omega-3-fatty-acids,VITAL: physical performance,2024,"Ancillary RCT within VITAL, double-blind, placebo-controlled",1054,missed,PMID: 38488491
+omega-3-fatty-acids,VITAL: telomeres,2025,"Ancillary RCT within VITAL, double-blind, placebo-controlled",1054,missed,PMID: 40409468
+omega-3-fatty-acids,DO-HEALTH,2020,"RCT, double-blind, placebo-controlled, 2x2x2 factorial (vitamin D, omega-3, home exercise)",2157,missed,PMID: 33170239
+omega-3-fatty-acids,DO-HEALTH: epigenetic clocks,2025,"Post hoc analysis of a double-blind, placebo-controlled factorial RCT",777,mixed,PMID: 39900648
+omega-3-fatty-acids,STRENGTH,2020,"RCT, double-blind, corn oil comparator",13078,missed,PMID: 33190147
+omega-3-fatty-acids,OMEMI,2021,"RCT, double-blind, placebo-controlled (corn oil)",1027,missed,PMID: 33191772
+aspirin-low-dose,ARRIVE,2018,"RCT, double-blind, placebo-controlled",12546,missed,PMID: 30158069
+aspirin-low-dose,ASCEND (aspirin),2018,"RCT, double-blind, placebo-controlled, 2x2 factorial with omega-3",15480,mixed,PMID: 30146931
+aspirin-low-dose,ASPREE,2018,"RCT, double-blind, placebo-controlled",19114,missed,PMID: 30221596
+aspirin-low-dose,ASPREE: heart disease and bleeding,2018,"RCT, double-blind, placebo-controlled",19114,missed,PMID: 30221597
+aspirin-low-dose,ASPREE: deaths,2018,"RCT, double-blind, placebo-controlled",19114,missed,PMID: 30221595
+aspirin-low-dose,ASPREE: dementia and memory,2020,"RCT, double-blind, placebo-controlled",19114,missed,PMID: 32213642
+aspirin-low-dose,ASPREE: cancer,2021,"RCT, double-blind, placebo-controlled",19114,missed,PMID: 32778876
+glp1-agonists-semaglutide-tirzepatide,SUSTAIN-6,2016,"RCT, double-blind, placebo-controlled",3297,met,PMID: 27633186
+glp1-agonists-semaglutide-tirzepatide,STEP 1,2021,"RCT, double-blind, placebo-controlled",1961,met,PMID: 33567185
+glp1-agonists-semaglutide-tirzepatide,SURMOUNT-1,2022,"RCT, double-blind, placebo-controlled",2539,met,PMID: 35658024
+glp1-agonists-semaglutide-tirzepatide,SELECT,2023,"RCT, double-blind, placebo-controlled, event-driven",17604,met,PMID: 37952131
+glp1-agonists-semaglutide-tirzepatide,STEP-HFpEF,2023,"RCT, double-blind, placebo-controlled",529,met,PMID: 37622681
+glp1-agonists-semaglutide-tirzepatide,FLOW,2024,"RCT, double-blind, placebo-controlled",3533,met,PMID: 38785209
+glp1-agonists-semaglutide-tirzepatide,SOUL,2025,"RCT, double-blind, placebo-controlled, event-driven",9650,met,PMID: 40162642
+glp1-agonists-semaglutide-tirzepatide,SUMMIT,2025,"RCT, double-blind, placebo-controlled",731,met,PMID: 39555826
+glp1-agonists-semaglutide-tirzepatide,SURMOUNT-5,2025,"Randomized, open-label, head-to-head",751,met,PMID: 40353578
+glp1-agonists-semaglutide-tirzepatide,SURPASS-CVOT,2025,"RCT, double-blind, active-comparator (vs dulaglutide), noninferiority",13299,mixed,PMID: 41406444
+glp1-agonists-semaglutide-tirzepatide,evoke and evoke+ (Alzheimer's),2026,"Two RCTs, double-blind, placebo-controlled",3808,missed,PMID: 41865758
+acarbose,STOP-NIDDM,2002,"RCT, double-blind, placebo-controlled",1429,met,PMID: 12086760
+acarbose,STOP-NIDDM: heart disease,2003,"RCT, double-blind, placebo-controlled (secondary analysis of the same trial)",1429,mixed,PMID: 12876091
+acarbose,ACE,2017,"RCT, double-blind, placebo-controlled",6522,missed,PMID: 28917545
+statins-longevity,ALLHAT-LLT,2002,"Randomized, open-label (usual-care control)",10355,missed,PMID: 12479764
+statins-longevity,ALLHAT-LLT: adults 65 and older,2017,Post hoc analysis of an open-label RCT,2867,missed,PMID: 28531241
+statins-longevity,PROSPER,2002,"RCT, double-blind, placebo-controlled",5804,met,PMID: 12457784
+statins-longevity,JUPITER,2008,"RCT, double-blind, placebo-controlled",17802,met,PMID: 18997196
+statins-longevity,HOPE-3,2016,"RCT, double-blind, placebo-controlled (statin arm of a 2x2 factorial)",12705,met,PMID: 27040132
+statins-longevity,SAGA/SITE,2026,"Randomized, open-label, pragmatic, noninferiority (discontinuation trial)",1180,met,PMID: 42580354
+statins-longevity,STAREE,2026,"RCT, double-blind, placebo-controlled",9971,mixed,PMID: 42670961
+mediterranean-diet,Lyon Diet Heart Study,1994,"RCT, single-blind, secondary prevention",605,met,PMID: 7911176
+mediterranean-diet,Lyon Diet Heart Study: final report,1999,"RCT, single-blind, secondary prevention (extended follow-up of the 1994 trial)",605,met,PMID: 9989963
+mediterranean-diet,MedLey (Davis 2017),2017,"RCT, parallel groups, assignment by minimization",166,met,PMID: 28424187
+mediterranean-diet,PREDIMED,2018,"RCT, multicentre, three arms (originally published 2013 and withdrawn)",7447,met,PMID: 29897866
+mediterranean-diet,"PREDIMED: memory, Navarra (2013)",2013,"Randomized sub-study of the PREDIMED trial, blinded assessors",522,met,PMID: 23670794
+mediterranean-diet,"PREDIMED: memory, Barcelona (2015)",2015,"RCT sub-study of PREDIMED, parallel groups",447,mixed,PMID: 25961184
+mediterranean-diet,NU-AGE,2019,"RCT, parallel groups (NU-AGE)",1294,mixed,PMID: 30636547
+mediterranean-diet,NU-AGE: frailty and gut microbes,2020,"RCT sub-study (NU-AGE), before and after analysis",612,mixed,PMID: 32066625
+mediterranean-diet,CORDIOPREV (Delgado-Lista 2022),2022,"RCT, single centre, clinician-blinded",1002,met,PMID: 35525255
+mediterranean-diet,DIRECT-PLUS: brain aging (2022),2022,"RCT, three arms, MRI sub-study",284,mixed,PMID: 35021194
+mediterranean-diet,MIND diet trial (Barnes 2023),2023,"RCT, two sites, parallel groups",604,missed,PMID: 37466280
+mediterranean-diet,MeMeMe (Bo 2025),2025,"RCT, 2x2 factorial, placebo-controlled for metformin",1442,mixed,PMID: 39641916
+mediterranean-diet,PREDIMED-Plus: diabetes (2025),2025,"RCT, single-blind, prespecified secondary outcome analysis",4746,met,PMID: 40854218
+caloric-restriction,CALERIE 1 (Heilbronn 2006),2006,"RCT, four arms, pilot",48,met,PMID: 16595757
+caloric-restriction,CALERIE 2,2015,"RCT, parallel groups, 2:1 allocation",218,mixed,PMID: 26187233
+caloric-restriction,CALERIE 2: mood and quality of life,2016,"RCT, parallel groups, 2:1 allocation",220,met,PMID: 27136347
+caloric-restriction,CALERIE 2: biological age (2017),2017,RCT secondary analysis (public biobank data),220,met,PMID: 28531269
+caloric-restriction,CALERIE 2: fitness and strength,2017,RCT secondary analysis,218,mixed,PMID: 29045325
+caloric-restriction,CALERIE 2: metabolic slowing,2018,"RCT sub-study, whole-room calorimetry",53,met,PMID: 29576535
+caloric-restriction,CALERIE 2: heart and metabolic risk,2019,"RCT, multicentre, exploratory outcomes",218,met,PMID: 31303390
+caloric-restriction,CALERIE 2: pace of aging (2023),2023,"RCT, post hoc secondary analysis",220,mixed,PMID: 37118425
+caloric-restriction,CALERIE 2: organ ages (2026),2026,"RCT, secondary analysis",185,mixed,PMID: 41895150
+time-restricted-eating,Sutton 2018,2018,"Randomized crossover, supervised controlled feeding",12,met,PMID: 29754952
+time-restricted-eating,Chow 2020,2020,"RCT, small feasibility study",20,mixed,PMID: 32270927
+time-restricted-eating,Cienfuegos 2020,2020,"RCT, parallel groups",58,met,PMID: 32673591
+time-restricted-eating,Lowe 2020 (TREAT),2020,"RCT, parallel groups, mostly remote",116,missed,PMID: 32986097
+time-restricted-eating,"Healthy Heroes (firefighters, 2022)",2022,"RCT, feasibility and cardiometabolic outcomes",137,safety,PMID: 36198291
+time-restricted-eating,Jamshed 2022,2022,"RCT, parallel groups",90,mixed,PMID: 35939311
+time-restricted-eating,Liu 2022 (TREATY-Weight),2022,"RCT, parallel groups",139,missed,PMID: 35443107
+time-restricted-eating,Nature Communications 2022 (early vs mid-day TRF),2022,"RCT, three arms, participants not blinded",90,met,PMID: 35194047
+time-restricted-eating,Lin 2023,2023,"RCT, three arms",90,mixed,PMID: 37364268
+time-restricted-eating,"Nature Medicine 2023 (iTRE, Australia and UK)",2023,"RCT, three arms, open label",209,mixed,PMID: 37024596
+time-restricted-eating,Pavlou 2023 (type 2 diabetes),2023,"RCT, three arms",75,met,PMID: 37889487
+time-restricted-eating,TREATY-FLD 2023,2023,RCT,88,missed,PMID: 36930148
+time-restricted-eating,Annals of Internal Medicine 2024 (isocaloric TRE),2024,"Randomized, isocaloric feeding study",41,missed,PMID: 38639542
+time-restricted-eating,Manoogian 2024 (TIMET),2024,RCT,108,met,PMID: 39348690
+time-restricted-eating,"RESET (Denmark, 2024)",2024,"RCT, open label, parallel groups",100,missed,PMID: 38588687
+time-restricted-eating,"BMC Medicine 2025 (ketogenic, TRE, alternate-day)",2025,"RCT, five arms",160,mixed,PMID: 40598397
+time-restricted-eating,Journal of Hepatology 2025 (MASLD),2025,"RCT, three arms",337,met,PMID: 40543603
+time-restricted-eating,"Nature Medicine 2025 (early, late, self-selected TRE)",2025,"RCT, four arms",197,missed,PMID: 39775037
+time-restricted-eating,Obesity 2025 (TRE vs calorie restriction vs unrestricted),2025,"RCT, three arms",88,missed,PMID: 39973006
+time-restricted-eating,Science Translational Medicine 2025 (early vs late TRE),2025,Randomized crossover,31,missed,PMID: 41160666
+time-restricted-eating,Diabetes Care 2026 (type 1 diabetes),2026,"RCT, three arms",32,mixed,PMID: 42606524
+time-restricted-eating,Diabetologia 2026 (Australia),2026,"RCT, non-inferiority, two arms",247,met,PMID: 42251202
+time-restricted-eating,Nature Medicine 2026 (PCOS),2026,"RCT, three arms",76,met,PMID: 41896647
+time-restricted-eating,TEMPUS (Nature Communications 2026),2026,"RCT, four arms",187,missed,PMID: 43015316
+time-restricted-eating,"TREAD (Obesity, 2026)",2026,"RCT, single centre",61,met,PMID: 42229885
+lithium-low-dose,Hampel 2009,2009,"RCT, single-blind, placebo-controlled, multicenter",71,missed,PMID: 19573486
+lithium-low-dose,Forlenza 2011,2011,"RCT, double-blind, placebo-controlled",45,met,PMID: 21525519
+lithium-low-dose,Forlenza 2019,2019,"RCT, double-blind then single-blind follow-up, placebo-controlled",61,met,PMID: 30947755
+lithium-low-dose,Forlenza trial: 13-year follow-up,2023,Single-blind cross-sectional re-evaluation of a randomized trial,61,mixed,PMID: 36049127
+lithium-low-dose,LATTICE (2026),2026,"RCT, double-blind, placebo-controlled pilot feasibility trial",83,missed,PMID: 41770546
+hyperbaric-oxygen-therapy,Hachmo 2020 (telomeres),2020,"Single-arm prospective trial, no control group",35,met,PMID: 33206062
+hyperbaric-oxygen-therapy,Hadanny 2020 (cognition),2020,Randomized controlled trial (no sham),63,met,PMID: 32589613
+ta-65-telomerase-activators,Harley 2013,2013,"Open-label, no control group, alongside other supplements",107,mixed,PMID: 23808324
+ta-65-telomerase-activators,Macular degeneration pilot (2016),2016,"RCT, double-blind, placebo-controlled pilot",38,met,PMID: 26869760
+ta-65-telomerase-activators,Salvador 2016,2016,"RCT, double-blind, placebo-controlled, three arms",117,mixed,PMID: 26950204
+ta-65-telomerase-activators,Metabolic syndrome crossover (2018),2018,"Randomized, double-blind crossover",40,met,PMID: 29546832
+epitalon-epithalon,Khavinson and Morozov 2003,2003,"Controlled prospective study, 6 to 8 year follow-up (not described as randomized or blinded, no placebo reported)",266,met,PMID: 14523363
+epitalon-epithalon,Korkushko 2011,2011,"Randomized comparative study versus standard care alone (open, no placebo stated)",79,met,PMID: 22451889
+gene-therapy-follistatin-telomerase,Mendell 2015 (Becker muscular dystrophy),2015,"Open-label phase 1/2a, dose-escalation, no control group",6,mixed,PMID: 25322757
+gene-therapy-follistatin-telomerase,Mendell 2017 (inclusion body myositis),2017,"Open-label gene therapy trial compared with an age, sex and baseline matched untreated group",6,met,PMID: 28279643
+stem-cell-therapies,Golpanian 2017 (CRATUS phase 1),2017,"Open-label, non-randomized dose-escalation",15,safety,PMID: 28444181
+stem-cell-therapies,Tompkins 2017 (CRATUS phase 2),2017,"RCT, double-blind, placebo-controlled, dose-finding",30,safety,PMID: 28977399
+stem-cell-therapies,Zhu 2024 (umbilical cord cells),2024,"RCT, double-blind, placebo-controlled (phase 1/2)",30,met,PMID: 38679727
+stem-cell-therapies,Nguyen 2026 (umbilical cord cells),2026,"Randomized, open-label, controlled (phase 2, single centre)",147,met,PMID: 42019090
+stem-cell-therapies,Ruiz 2026 (laromestrocel phase 2b),2026,"RCT, double-blind, placebo-controlled, dose-escalation",148,mixed,PMID: 41747733
+plasma-dilution-young-plasma,PLASMA (Sha 2019),2019,Double-blind crossover RCT plus open-label arm,18,safety,PMID: 30383097
+plasma-dilution-young-plasma,AMBAR (Boada 2020),2020,"RCT, sham-controlled, double-blind",347,mixed,PMID: 32715623
+plasma-dilution-young-plasma,Kim 2022 (old plasma dilution),2022,"Open-label pilot, uncontrolled, with young and old reference groups",8,met,PMID: 35999337
+plasma-dilution-young-plasma,Borsky 2025 (Czech plasmapheresis),2025,Randomized crossover,41,missed,PMID: 40592961
+plasma-dilution-young-plasma,Fuentealba 2025 (plasma exchange),2025,"Single-blinded RCT, placebo-controlled",42,met,PMID: 40424097
+plasma-dilution-young-plasma,Søraas 2026 (young-donor plasma),2026,Open-label pilot,12,safety,PMID: 42489967
+thymus-regeneration-triim,TRIIM (Fahy 2019),2019,"Open-label, single-arm pilot (no control group)",10,mixed,PMID: 31496122
+fasting-mimicking-diet,Wei 2017,2017,"Randomized, controlled, then crossover (open-label)",100,met,PMID: 28202779
+fasting-mimicking-diet,Brandhorst 2024 (biological age),2024,Secondary and exploratory analysis of two randomized trials (Wei 2017 and Mishra 2023),100,met,PMID: 38378685
+fasting-mimicking-diet,Sulaj 2022,2022,"Randomized, open-label, versus Mediterranean diet (proof of concept)",40,missed,PMID: 35661214
+fasting-mimicking-diet,Maloh 2023,2023,"Randomized, controlled",45,met,PMID: 36902498
+fasting-mimicking-diet,Mishra 2023,2023,"Randomized, open-label, versus Mediterranean diet",84,mixed,PMID: 40604264
+fasting-mimicking-diet,van den Burg 2024 (FIT),2024,"Randomized, controlled, assessor-blinded",100,met,PMID: 38546821
+fasting-mimicking-diet,FIT: heart fat (2025),2025,Secondary analysis of the FIT randomized trial,100,met,PMID: 39934050
+fasting-mimicking-diet,FIT: liver fat (2025),2025,"Secondary analysis of the FIT randomized trial, MRI substudy",89,met,PMID: 40020647
+fasting-mimicking-diet,FIT: heart function (2026),2026,"Secondary analysis of the FIT randomized trial, cardiac MRI substudy",82,mixed,PMID: 42530457
+fasting-mimicking-diet,van der Velden 2024,2024,"Randomized, placebo-controlled, 3 arms",56,missed,PMID: 38600065
+fasting-mimicking-diet,Burns 2025,2025,"Randomized, parallel group, no-intervention comparator",46,met,PMID: 40816210
+fasting-mimicking-diet,Micarelli 2025,2025,Randomized crossover,102,met,PMID: 39970875
+fasting-mimicking-diet,Espinoza 2026,2026,"Pilot randomized, controlled",30,mixed,PMID: 41372565
+protein-intake-leucine,"Tieland 2012a (frail, with exercise)",2012,"RCT, double-blind, placebo-controlled, plus resistance training",62,mixed,PMID: 22770932
+protein-intake-leucine,"Tieland 2012b (frail, no exercise)",2012,"RCT, double-blind, placebo-controlled",65,mixed,PMID: 22889730
+protein-intake-leucine,Chale 2013,2013,"RCT, isocaloric-controlled, plus resistance training",80,missed,PMID: 23114462
+protein-intake-leucine,Leenders 2013,2013,"RCT, placebo-controlled, plus resistance training",60,missed,PMID: 22968306
+protein-intake-leucine,PROVIDE (Bauer 2015),2015,"RCT, double-blind, placebo-controlled, multicentre",380,mixed,PMID: 26170041
+protein-intake-leucine,Verreijen 2015,2015,"RCT, double-blind, isocaloric-controlled, plus diet and resistance training",80,met,PMID: 25646324
+protein-intake-leucine,Kim 2016 (sarcopenic obesity),2016,"RCT, 4 arms (exercise, nutrition, both, health-education control)",139,mixed,PMID: 27544583
+protein-intake-leucine,Rondanelli 2016,2016,"RCT, double-blind, placebo-controlled, plus controlled physical activity",130,met,PMID: 26864356
+protein-intake-leucine,Kang 2020,2020,"RCT, double-blind, placebo-controlled",120,met,PMID: 32570811
+protein-intake-leucine,van Dongen 2020 (ProMuscle in Practice),2020,"RCT, multicentre, no-intervention control",168,met,PMID: 31948853
+protein-intake-leucine,PROMISS (Reinders 2022),2022,"RCT, multicentre, three arms, no-intervention control",276,mixed,PMID: 34609621
+protein-intake-leucine,Sun 2025,2025,"RCT, multicentre, no placebo (control kept usual habits)",110,met,PMID: 41350709
+protein-intake-leucine,Pang 2026,2026,"RCT, calorie-matched supplement groups",61,missed,PMID: 42884706
+collagen-peptides,Proksch 2014 (skin elasticity),2014,"RCT, double-blind, placebo-controlled",69,met,PMID: 23949208
+collagen-peptides,Proksch 2014 (wrinkles),2014,"RCT, double-blind, placebo-controlled",114,met,PMID: 24401291
+collagen-peptides,Zdzieblik 2015,2015,"RCT, double-blind, placebo-controlled, plus resistance training",53,met,PMID: 26353786
+collagen-peptides,König 2018,2018,"RCT, double-blind, placebo-controlled",131,met,PMID: 29337906
+collagen-peptides,Bolke 2019,2019,"RCT, placebo-controlled, blind",72,met,PMID: 31627309
+collagen-peptides,Miyanaga 2021,2021,"RCT, double-blind, placebo-controlled",99,mixed,PMID: 33774639
+collagen-peptides,Zdzieblik 2021,2021,"RCT, double-blind, placebo-controlled, plus resistance training",97,met,PMID: 33946565
+collagen-peptides,Vleminckx 2024,2024,"RCT, double-blind, placebo-controlled",85,met,PMID: 39143887
+collagen-peptides,Demir-Dora 2025,2025,"RCT, double-blind, placebo-controlled",160,met,PMID: 40507417
+collagen-peptides,Park 2025 (knee OA),2025,"RCT, double-blind, placebo-controlled",80,met,PMID: 40977985
+collagen-peptides,Wang 2025,2025,"RCT, double-blind, placebo-controlled, with 4-week washout",77,mixed,PMID: 41311286
+resistance-training,Fiatarone 1990,1990,"Open-label pilot, no control group",10,met,PMID: 2342214
+resistance-training,Fiatarone 1994 (FICSIT),1994,"RCT, placebo-controlled, 2x2 (exercise, supplement, both, neither)",100,met,PMID: 8190152
+resistance-training,Nelson 1994 (Strong Women),1994,"RCT, untreated control",40,met,PMID: 7990242
+resistance-training,Gill 2002,2002,"RCT, education control",188,met,PMID: 12362007
+resistance-training,Binder 2004,2004,"RCT, home-exercise control",90,met,PMID: 15315998
+resistance-training,Liu-Ambrose 2010,2010,"RCT, single-blind, balance-and-tone control",155,met,PMID: 20101012
+resistance-training,Villareal 2011,2011,"RCT, 4 arms (control, diet, exercise, diet plus exercise)",107,met,PMID: 21449785
+resistance-training,LIFE (Pahor 2014),2014,"RCT, single-blind (assessors), health-education control",1635,met,PMID: 24866862
+resistance-training,SMART (Fiatarone Singh 2014),2014,"RCT, double-blind, double-sham controlled",100,mixed,PMID: 25444575
+resistance-training,Villareal 2017 (LITOE),2017,"RCT, 4 arms (control, diet plus aerobic, diet plus resistance, diet plus combined)",160,met,PMID: 28514618
+resistance-training,LIFTMOR (Watson 2018),2018,"RCT, low-intensity home exercise control",101,met,PMID: 28975661
+resistance-training,DO-HEALTH (Bischoff-Ferrari 2020),2020,"RCT, double-blind placebo-controlled for supplements, 2x2x2 factorial (exercise arm open-label)",2157,missed,PMID: 33170239
+resistance-training,DO-HEALTH: muscle and sarcopenia (2025),2025,"Secondary analysis of RCT, 2x2x2 factorial",2157,missed,PMID: 39565152
+resistance-training,DO-HEALTH: epigenetic clocks (2025),2025,"Post hoc analysis of RCT, 2x2x2 factorial",777,mixed,PMID: 39900648
+resistance-training,SPRINTT (Bernabei 2022),2022,"RCT, evaluator-blinded, education control",1519,met,PMID: 35545258
+resistance-training,INVEST in Bone Health (2025),2025,"RCT, single-blind, 3 arms",150,missed,PMID: 40540267
+resistance-training,STEP-HI (2025),2025,"RCT, double-blind placebo-controlled (testosterone), 3 arms",129,missed,PMID: 40372752
+resistance-training,AGUEDA (2026),2026,"RCT, control group",90,mixed,PMID: 41562376
+zone-2-vo2max-cardio,Lautenschlager 2008,2008,"RCT, assessor-blinded, education and usual-care control",170,met,PMID: 18768414
+zone-2-vo2max-cardio,Erickson 2011,2011,"RCT, stretching and toning control",120,met,PMID: 21282661
+zone-2-vo2max-cardio,Villareal 2011,2011,"RCT, 4 arms (control, diet, exercise, diet plus exercise)",107,met,PMID: 21449785
+zone-2-vo2max-cardio,LIFE (Pahor 2014),2014,"RCT, single-blind (assessors), health-education control",1635,met,PMID: 24866862
+zone-2-vo2max-cardio,LIFE: memory and thinking (2015),2015,"RCT, prespecified secondary analysis, health-education control",1635,missed,PMID: 26305648
+zone-2-vo2max-cardio,Villareal 2017 (LITOE),2017,"RCT, 4 arms (control, diet plus aerobic, diet plus resistance, diet plus combined)",160,met,PMID: 28514618
+zone-2-vo2max-cardio,Generation 100 (Stensvold 2020),2020,"RCT, guideline-advice control",1567,missed,PMID: 33028588
+zone-2-vo2max-cardio,EXERT (Baker 2025),2025,"RCT, active control (stretching, balance and range of motion)",296,missed,PMID: 40271888
+sauna-heat-exposure,Brunt 2016 (hot water immersion),2016,Controlled trial with thermoneutral-water sham group,20,met,PMID: 27270841
+sauna-heat-exposure,"Janssen 2016 (whole-body hyperthermia, depression)",2016,"Randomized, double-blind, sham-controlled",34,met,PMID: 27172277
+sauna-heat-exposure,WAON-CHF (Waon therapy in heart failure),2016,Multicentre prospective randomized trial,149,mixed,PMID: 27001189
+sauna-heat-exposure,Hot water immersion in overweight adults 2018,2018,Controlled intervention with a BMI-matched control group,18,mixed,PMID: 30335579
+sauna-heat-exposure,Heat therapy vs exercise in PAD 2019,2019,"Randomized, controlled, two-arm",22,mixed,PMID: 31002283
+sauna-heat-exposure,Lee 2022 (exercise plus sauna),2022,Multi-arm randomized controlled trial (1:1:1),47,met,PMID: 35785965
+sauna-heat-exposure,Lee 2025 (heart rate variability),2025,Multi-arm randomized controlled trial (1:1:1),38,missed,PMID: 40611569
+sauna-heat-exposure,Debray 2023 (sauna in coronary disease),2023,Randomized controlled trial,41,missed,PMID: 37650138
+sauna-heat-exposure,"Schenaarts 2024 (infrared sauna, diabetes)",2024,"Randomized crossover, controlled",12,missed,PMID: 39209309
+sauna-heat-exposure,Home leg heat therapy pilot 2025,2025,"Pilot, randomized, sham-controlled",24,safety,PMID: 40748694
+sauna-heat-exposure,Post-exercise hot water immersion 2025,2025,"Randomized, thermoneutral-water comparator",24,mixed,PMID: 40719540
+sauna-heat-exposure,SAUNA-HFpEF (Bekfani 2026),2026,Prospective single-arm mechanistic pilot,18,safety,PMID: 41831305
+cold-exposure,Cold exposure and brown fat in men 2014,2014,"Controlled physiological study (non-randomized, groups by brown fat status)",12,mixed,PMID: 25056438
+cold-exposure,Kox 2014 (Wim Hof-style training),2014,"Randomized controlled trial (training vs untrained control, then endotoxin challenge)",24,met,PMID: 24799686
+cold-exposure,Cold acclimation in type 2 diabetes 2015,2015,"Open-label, single-group pilot",8,met,PMID: 26147760
+cold-exposure,Buijze 2016 (Dutch cold-shower trial),2016,"Randomized controlled trial (1:1:1:1), pragmatic",3018,mixed,PMID: 27631616
+cold-exposure,Cold acclimation in obese men 2016,2016,"Open-label, single-group pilot",10,met,PMID: 26718499
+sulforaphane,Broccoli sprouts in type 2 diabetes 2011,2011,"RCT, double-blind, placebo-controlled",81,met,PMID: 21559038
+sulforaphane,"Broccoli sprouts, insulin resistance 2012",2012,"RCT, double-blind, placebo-controlled",81,mixed,PMID: 22537070
+sulforaphane,Qidong broccoli sprout beverage crossover 2012,2012,Randomized crossover,50,met,PMID: 22045030
+sulforaphane,Qidong 12-week broccoli sprout beverage 2014,2014,"Randomized, placebo-controlled",291,mixed,PMID: 24913818
+sulforaphane,"Singh 2014 (autism, young men)",2014,"RCT, double-blind, placebo-controlled",44,met,PMID: 25313065
+sulforaphane,Sulforaphane after prostatectomy 2015,2015,"RCT, double-blind, placebo-controlled, multicentre",78,missed,PMID: 25968598
+sulforaphane,Sulforaphane in COPD 2016,2016,"RCT, double-blind, placebo-controlled, three arms",89,missed,PMID: 27832073
+sulforaphane,Qidong benzene dose-response 2019,2019,"Randomized, placebo-controlled, multi-dose",170,mixed,PMID: 31268126
+sulforaphane,Sulforaphane before prostate biopsy 2020,2020,"RCT, double-blind, placebo-controlled",98,missed,PMID: 31155953
+sulforaphane,Sulforaphane in children with autism 2021,2021,"RCT, double-blind, placebo-controlled, with open-label extension",57,missed,PMID: 34034808
+sulforaphane,"Magner 2023 (autism, young children)",2023,"Prospective RCT, double-blind, placebo-controlled",40,missed,PMID: 36771424
+sulforaphane,Sulforaphane calorie-challenge crossover 2023,2023,"Double-blind, placebo-controlled crossover",12,missed,PMID: 38089924
+sulforaphane,SFX-01 pneumonia 2024,2024,"Double-blind RCT, placebo-controlled (stopped early for futility)",133,missed,PMID: 38469377
+sulforaphane,Broccoli sprout extract in prediabetes 2025,2025,"RCT, double-blind, placebo-controlled",89,missed,PMID: 39929977
+sulforaphane,Sulforaphane in schizophrenia (2025),2025,"RCT, double-blind, placebo-controlled (2:1)",77,met,PMID: 39832347
+sulforaphane,Broccoli sprout extract in CKD and type 2 diabetes (2026),2026,"Multicentre RCT, double-blind, placebo-controlled",99,missed,PMID: 42641715
+sulforaphane,Glucoraphanin and cognitive decline (2026),2026,"Randomized, double-blind, placebo-controlled pilot",26,mixed,PMID: 41669080
+mitochondrial-transfer,Emani 2021,2021,Single-center retrospective comparison with matched-period controls (not randomized),24,met,PMID: 33349443
+mitochondrial-transfer,Mitochondrial augmentation (2022),2022,Compassionate-use open-label case series (no control),6,safety,PMID: 36542693
+sleep-optimization,Morin 1999,1999,"RCT, placebo-controlled",78,met,PMID: 10086433
+sleep-optimization,Haack 2013,2013,"Randomized pilot, parallel groups",22,mixed,PMID: 23171375
+sleep-optimization,Irwin 2014,2014,"RCT, three-arm, active control",123,met,PMID: 25142571
+sleep-optimization,Irwin 2015,2015,"RCT, three-arm, active control (inflammation analysis of the Irwin 2014 trial)",123,met,PMID: 25748580
+sleep-optimization,McCurry 2021,2021,"RCT, blinded assessments, education-only control",327,met,PMID: 33616613
+sleep-optimization,Irwin 2022,2022,"RCT, assessor-blinded, active control",291,met,PMID: 34817561
+sleep-optimization,Tasali 2022,2022,"RCT, single-center",80,met,PMID: 35129580
+sleep-optimization,"CBT-I, memory and amyloid (2026)",2026,RCT,200,missed,PMID: 42298279
+stress-reduction-meditation,Jacobs 2011 (Shamatha Project),2011,"Wait-list controlled, matched groups (allocation not described as randomized in the abstract)",60,met,PMID: 21035949
+stress-reduction-meditation,Creswell 2012,2012,"Small RCT, wait-list control",40,mixed,PMID: 22820409
+stress-reduction-meditation,Lavretsky 2013,2013,Randomized pilot,39,met,PMID: 22407663
+stress-reduction-meditation,Black 2015,2015,"RCT, two arms, active control",49,met,PMID: 25686304
+stress-reduction-meditation,Epel 2016,2016,RCT (novice meditators vs vacation) plus a non-randomized group of regular meditators,94,mixed,PMID: 27576169
+stress-reduction-meditation,MAP in MCI 2020,2020,"Pilot RCT, assessor-blinded, active control",55,mixed,PMID: 32066726
+stress-reduction-meditation,SCD-Well 2021,2021,"RCT, multicenter, observer-blinded",147,missed,PMID: 33873195
+stress-reduction-meditation,Age-Well 2022 (brain volume),2022,"RCT, three-arm, blinded endpoints",137,missed,PMID: 36215061
+stress-reduction-meditation,Age-Well 2023 (cognition),2023,Secondary analysis of a three-arm RCT,137,missed,PMID: 37450303
+stress-reduction-meditation,Age-Well 2025 (telomeres),2025,Secondary analysis of a three-arm RCT,137,missed,PMID: 39582797
+stress-reduction-meditation,Lenze 2022 (MBSR and exercise),2022,"RCT, 2 x 2 factorial, health education control",585,missed,PMID: 36511926
+stress-reduction-meditation,Creswell 2024,2024,"RCT, active control",190,mixed,PMID: 37982547
+social-connection,Carlson 2009 (Experience Corps pilot),2009,"Non-randomized, matched wait-list controlled pilot with fMRI",17,met,PMID: 19692672
+social-connection,Experience Corps trial: brain volume (2015),2015,RCT (Brain Health Study nested in the Baltimore Experience Corps Trial),111,mixed,PMID: 25835516
+social-connection,Experience Corps trial: walking (2016),2016,"RCT, sex-stratified (nested in the Baltimore Experience Corps Trial)",123,mixed,PMID: 26340864
+social-connection,"HEAL-HOA (telephone support, 2024)",2024,"RCT, three-arm, assessor-blinded",1151,mixed,PMID: 38888923
+social-connection,HEAL-HOA: 6-month follow-up,2025,Follow-up of the HEAL-HOA RCT,1151,mixed,PMID: 40748314
+social-connection,I-CONECT 2024,2024,"RCT, multisite, control group with weekly check-in calls",186,met,PMID: 37935416
+social-connection,HEAL-HOA volunteering 2025,2025,"RCT, assessor-masked",375,mixed,PMID: 39855242
+social-connection,Befriending in aged care 2026,2026,Pragmatic RCT vs usual care,345,mixed,PMID: 41161295

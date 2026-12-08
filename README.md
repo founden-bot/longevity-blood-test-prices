@@ -5,7 +5,7 @@
 
 Open, citation-ready longevity dataset published by **[Longevity Review](https://longevityfrontier.co)** under **CC BY 4.0**. Includes:
 
-- **0 evidence-graded longevity interventions** (G1 proven in people through G7 claim outruns evidence) backed by **354 completed human clinical trials** ([data/interventions.csv](data/interventions.csv), [data/human-trials-summary.json](data/human-trials-summary.json)).
+- **55 evidence-graded longevity interventions** (G1 proven in people through G7 claim outruns evidence) backed by **354 completed human clinical trials** ([data/interventions.csv](data/interventions.csv), [data/human-trials.csv](data/human-trials.csv), [data/human-trials-summary.json](data/human-trials-summary.json)).
 - **Verified December 2026 US self-order blood-test & longevity telehealth prices** across Quest Diagnostics and Labcorp brokers ([data/longevity-prices.json](data/longevity-prices.json), [data/longevity-prices.md](data/longevity-prices.md), live index at [longevityfrontier.co/labs/price-index](https://longevityfrontier.co/labs/price-index)).
 - **Morgan Levine (2018) / Liu (2019) PhenoAge biological-age reference math** ([data/phenoage-reference.json](data/phenoage-reference.json)).
 - **Free, No-Auth Remote MCP Server** for AI assistants (`https://longevityfrontier.co/api/mcp`).
