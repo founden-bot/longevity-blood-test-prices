@@ -1,0 +1,28 @@
+slug,biomarker,category,lowest_net_price_usd,lowest_list_price_usd,lowest_seller,verified_promo_code,fasting,url,price_checked
+apob,Apolipoprotein B (ApoB),Heart & Lipids,31.41,36.95,Ulta Lab Tests,LONGEVITY15,Optional (fast if adding lipids),https://longevityfrontier.co/labs/tests/apob,2026-12-08
+lpa,Lipoprotein(a) [Lp(a)],Heart & Lipids,33.11,38.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/lpa,2026-12-08
+hs-crp,High-Sensitivity CRP (hs-CRP),Metabolic & Aging,31.41,36.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/hs-crp,2026-12-08
+hba1c,Hemoglobin A1c (HbA1c),Metabolic & Aging,19.51,22.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/hba1c,2026-12-08
+fasting-insulin,Fasting Insulin (HOMA-IR),Metabolic & Aging,23.76,27.95,Ulta Lab Tests,LONGEVITY15,Fast 8 to 12 hours (water only),https://longevityfrontier.co/labs/tests/fasting-insulin,2026-12-08
+free-total-testosterone,Free & Total Testosterone (LC/MS/MS),Hormones & Thyroid,46.71,54.95,Ulta Lab Tests,LONGEVITY15,"Morning draw (7 to 10 a.m.), fasted",https://longevityfrontier.co/labs/tests/free-total-testosterone,2026-12-08
+total-testosterone,Total Testosterone (Male Baseline),Hormones & Thyroid,25.46,29.95,Ulta Lab Tests,LONGEVITY15,"Morning draw (7 to 10 a.m.), fasted",https://longevityfrontier.co/labs/tests/total-testosterone,2026-12-08
+ferritin,Ferritin (Iron Stores),"Organ, Iron & Vitamins",19.51,22.95,Ulta Lab Tests,LONGEVITY15,No fasting needed for ferritin alone,https://longevityfrontier.co/labs/tests/ferritin,2026-12-08
+iron-tibc-panel,"Iron, TIBC & Ferritin Panel","Organ, Iron & Vitamins",35.66,41.95,Ulta Lab Tests,LONGEVITY15,Morning fasting draw (8 to 12 hours),https://longevityfrontier.co/labs/tests/iron-tibc-panel,2026-12-08
+vitamin-d,25-Hydroxy Vitamin D,"Organ, Iron & Vitamins",39.91,46.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/vitamin-d,2026-12-08
+tsh-thyroid,TSH (Thyroid-Stimulating Hormone),Hormones & Thyroid,19.51,22.95,Ulta Lab Tests,LONGEVITY15,No fasting needed (stop biotin 48h prior),https://longevityfrontier.co/labs/tests/tsh-thyroid,2026-12-08
+full-thyroid-panel,"Full Thyroid Panel (TSH, Free T4, Free T3 & TPO)",Hormones & Thyroid,68,80,Private MD Labs,JUSTIN774,No fasting needed (stop biotin 48h prior),https://longevityfrontier.co/labs/tests/full-thyroid-panel,2026-12-08
+omega-3-index,Omega-3 & Omega-6 Fatty Acids,Heart & Lipids,50.96,59.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/omega-3-index,2026-12-08
+cystatin-c,Cystatin C with eGFR (Kidney Function),"Organ, Iron & Vitamins",57.76,67.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/cystatin-c,2026-12-08
+uacr-kidney-urine,Urine Albumin-to-Creatinine Ratio (uACR),"Organ, Iron & Vitamins",38.21,44.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/uacr-kidney-urine,2026-12-08
+cmp,Comprehensive Metabolic Panel (CMP-14),Metabolic & Aging,19.51,22.95,Ulta Lab Tests,LONGEVITY15,Fast 8 to 12 hours (water only),https://longevityfrontier.co/labs/tests/cmp,2026-12-08
+cbc-with-differential,Complete Blood Count (CBC) with Differential,Metabolic & Aging,19.51,22.95,Ulta Lab Tests,LONGEVITY15,No fasting needed (fast if pairing with CMP),https://longevityfrontier.co/labs/tests/cbc-with-differential,2026-12-08
+cbc-cmp-combo,Combined CBC + CMP Blood Panel,Metabolic & Aging,48.45,57,Private MD Labs,JUSTIN774,Fast 8 to 12 hours (water only),https://longevityfrontier.co/labs/tests/cbc-cmp-combo,2026-12-08
+lipid-panel,Standard Lipid Panel (Cholesterol & Triglycerides),Heart & Lipids,19.51,22.95,Ulta Lab Tests,LONGEVITY15,Optional (fast 9 to 12h if high triglycerides),https://longevityfrontier.co/labs/tests/lipid-panel,2026-12-08
+vitamin-b12,Vitamin B12 (Cobalamin),"Organ, Iron & Vitamins",24.61,28.95,Ulta Lab Tests,LONGEVITY15,No fasting needed,https://longevityfrontier.co/labs/tests/vitamin-b12,2026-12-08
+psa-total,Total PSA (Prostate-Specific Antigen),Hormones & Thyroid,24.61,28.95,Ulta Lab Tests,LONGEVITY15,No fasting (avoid ejaculation/cycling 48h),https://longevityfrontier.co/labs/tests/psa-total,2026-12-08
+psa-free-total,Free & Total PSA Follow-Up Panel,Hormones & Thyroid,24.61,28.95,Ulta Lab Tests,LONGEVITY15,No fasting (avoid ejaculation/cycling 48h),https://longevityfrontier.co/labs/tests/psa-free-total,2026-12-08
+hepatic-liver-panel,Hepatic Function Panel (Liver Enzymes),"Organ, Iron & Vitamins",17.81,20.95,Ulta Lab Tests,LONGEVITY15,No fasting (avoid alcohol/hard exercise 48h),https://longevityfrontier.co/labs/tests/hepatic-liver-panel,2026-12-08
+ggt,GGT (Gamma-Glutamyl Transferase),"Organ, Iron & Vitamins",17.81,20.95,Ulta Lab Tests,LONGEVITY15,No fasting (avoid alcohol 48h),https://longevityfrontier.co/labs/tests/ggt,2026-12-08
+phenoage-panel,Levine PhenoAge 3-Test Blood Panel (9 Markers),One-Click Bundles,48.45,57,Private MD Labs,JUSTIN774,Fast 8 to 12 hours (water only),https://longevityfrontier.co/labs/tests/phenoage-panel,2026-12-08
+longevity-baseline-panel,5-Test Core Longevity Baseline Panel (57 Markers),One-Click Bundles,97.07,114.2,Ulta Lab Tests,LONGEVITY15,Fast 8 to 12 hours (water only),https://longevityfrontier.co/labs/tests/longevity-baseline-panel,2026-12-08
+cardiometabolic-apob-panel,Cardiometabolic & ApoB + Lp(a) 5-Test Panel,One-Click Bundles,50,50,Everlywell,,Fast 9 to 12 hours (water only),https://longevityfrontier.co/labs/tests/cardiometabolic-apob-panel,2026-12-08
