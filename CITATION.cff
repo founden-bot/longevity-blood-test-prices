@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this US cash-pay longevity blood test and telehealth price index, please cite it as below."
+title: "Longevity Review: Open US Cash-Pay Longevity Blood Test & Telehealth Price Index (2027)"
+version: "2027.1"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24819271"
+url: "https://longevityfrontier.co/labs/price-index"
+repository-code: "https://github.com/founden-bot/longevity-blood-test-prices"
+authors:
+  - name: "Longevity Review"
+    website: "https://longevityfrontier.co"
+keywords:
+  - longevity
+  - blood-tests
+  - biomarkers
+  - phenoage
+  - apob
+  - healthcare-pricing
+  - mcp-server
+abstract: "Verified US self-order cash-pay blood biomarker prices across 27 clinical tests (ApoB, Lp(a), hs-CRP, HbA1c, Fasting Insulin, Cystatin C, Omega-3 Index, Levine PhenoAge panels) and 12-month effective US longevity, GLP-1, NAD+, and TRT telehealth pricing, updated daily and queryable via a free no-auth MCP server at https://longevityfrontier.co/api/mcp."
