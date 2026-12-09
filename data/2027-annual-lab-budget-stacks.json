@@ -1,0 +1,144 @@
+{
+  "dataset": "2027 Annual Longevity Bloodwork Budget Stacks ($150, $350, $750 US Cash-Pay)",
+  "publisher": "Longevity Review (longevityfrontier.co)",
+  "tool_url": "https://longevityfrontier.co/tools/lab-budget-planner",
+  "license": "CC-BY-4.0",
+  "verified_date": "2026-12-09",
+  "ny_nj_ri_restricted_states": [
+    "NY",
+    "NJ",
+    "RI"
+  ],
+  "benchmarks": {
+    "function_health_annual_usd": 365,
+    "insidetracker_ultimate_usd": 489
+  },
+  "stacks": [
+    {
+      "budget_usd": 150,
+      "goal": "cardiovascular",
+      "net_total_usd": 120.9,
+      "savings_vs_function_usd": 244.1,
+      "sellers": [
+        "Ulta Lab Tests (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 350,
+      "goal": "cardiovascular",
+      "net_total_usd": 312.7,
+      "savings_vs_function_usd": 52.3,
+      "sellers": [
+        "Vitals Vault",
+        "OmegaQuant",
+        "Private MD Labs (JUSTIN774)",
+        "Walk-In Lab"
+      ]
+    },
+    {
+      "budget_usd": 750,
+      "goal": "cardiovascular",
+      "net_total_usd": 708.92,
+      "savings_vs_function_usd": 0,
+      "sellers": [
+        "Vitals Vault Max 160+",
+        "OmegaQuant Complete (2x)",
+        "Ulta Lab Tests (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 150,
+      "goal": "metabolic",
+      "net_total_usd": 135.52,
+      "savings_vs_function_usd": 229.48,
+      "sellers": [
+        "Ulta Lab Tests (LONGEVITY15)",
+        "Private MD Labs (JUSTIN774)"
+      ]
+    },
+    {
+      "budget_usd": 350,
+      "goal": "metabolic",
+      "net_total_usd": 331.65,
+      "savings_vs_function_usd": 33.35,
+      "sellers": [
+        "Vitals Vault Advanced 140+",
+        "myLab Box At-Home HbA1c",
+        "Private MD Labs (JUSTIN774)"
+      ]
+    },
+    {
+      "budget_usd": 750,
+      "goal": "metabolic",
+      "net_total_usd": 686.08,
+      "savings_vs_function_usd": 0,
+      "sellers": [
+        "Vitals Vault Max 160+",
+        "myLab Box HbA1c (2x)",
+        "Ulta Lab Tests (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 150,
+      "goal": "hormones",
+      "net_total_usd": 132.8,
+      "savings_vs_function_usd": 232.2,
+      "sellers": [
+        "Private MD Labs (JUSTIN774)",
+        "Ulta Lab Tests (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 350,
+      "goal": "hormones",
+      "net_total_usd": 300.15,
+      "savings_vs_function_usd": 64.85,
+      "sellers": [
+        "Vitals Vault Advanced 140+",
+        "Private MD Labs (JUSTIN774)"
+      ]
+    },
+    {
+      "budget_usd": 750,
+      "goal": "hormones",
+      "net_total_usd": 720.3,
+      "savings_vs_function_usd": 0,
+      "sellers": [
+        "Vitals Vault Max 160+",
+        "myLab Box Thyroid Kit",
+        "Private MD Labs (JUSTIN774)"
+      ]
+    },
+    {
+      "budget_usd": 150,
+      "goal": "biological-age",
+      "net_total_usd": 138.58,
+      "savings_vs_function_usd": 226.42,
+      "sellers": [
+        "Ulta Lab Tests PhenoAge 2x (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 350,
+      "goal": "biological-age",
+      "net_total_usd": 347.89,
+      "savings_vs_function_usd": 17.11,
+      "sellers": [
+        "Vitals Vault Advanced 140+",
+        "OmegaQuant",
+        "Ulta Lab Tests (LONGEVITY15)"
+      ]
+    },
+    {
+      "budget_usd": 750,
+      "goal": "biological-age",
+      "net_total_usd": 716.33,
+      "savings_vs_function_usd": 0,
+      "sellers": [
+        "Vitals Vault Max 160+",
+        "Ulta Lab Tests (LONGEVITY15)",
+        "OmegaQuant Complete"
+      ]
+    }
+  ]
+}
