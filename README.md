@@ -141,3 +141,12 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 - [Function Health vs InsideTracker vs Direct Labs 2027](https://longevityfrontier.co/labs/compare/function-health-vs-insidetracker-vs-direct-labs-2027)
 - [Walk-In Lab vs Ulta Lab Tests vs Private MD Labs 2027](https://longevityfrontier.co/labs/compare/walk-in-lab-vs-ulta-lab-tests-vs-private-md-labs-2027)
 - [At-Home Blood Test Kits vs Labcorp & Quest Cost 2027](https://longevityfrontier.co/labs/compare/at-home-blood-test-kits-vs-labcorp-quest-cost-2027)
+
+### Canonical 2027 Datasets & Interactive Consumer Tools (Updated Dec 2026)
+
+| File / Tool | Coverage | Direct Link |
+|---|---|---|
+| `data/2027-us-longevity-lab-prices.csv` | 34 verified 2027 US panels & standalone biomarkers (Ulta `LONGEVITY15`, Private MD Labs `JUSTIN774`, Vitals Vault, Walk-In Lab, myLab Box, OmegaQuant, Everlywell, Function Health, InsideTracker) with NY/NJ/RI gating & all-in draw fees | [CSV](data/2027-us-longevity-lab-prices.csv) |
+| `data/2027-telehealth-pricing.json` | 12 verified 2027 US telehealth protocols across Longevity Rx, GLP-1, NAD+, and TRT (EverPrime, HealthRX, Direct Meds, Nu Image Medical, Strut Health, Effecty, Elevated Health, BiltRx, Gala TRT) | [JSON](data/2027-telehealth-pricing.json) |
+| Custom Longevity Panel Builder | Interactive 5-goal panel builder with 50-state NY/NJ/RI self-order gating & cheapest-lab split optimizer | [longevityfrontier.co/labs/panel-builder](https://longevityfrontier.co/labs/panel-builder) |
+| Optimal Biomarker Targets Lookup | 42 longevity vs standard clinical reference ranges with cheapest lab test & clinician protocol routing | [longevityfrontier.co/labs/biomarker-targets](https://longevityfrontier.co/labs/biomarker-targets) |
