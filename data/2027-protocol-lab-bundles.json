@@ -1,0 +1,95 @@
+{
+  "dataset": "2027 High-Value Multi-Biomarker Longevity Protocol Blood-Panel Bundles",
+  "publisher": "Longevity Review (https://longevityfrontier.co)",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-09",
+  "protocols_hub_url": "https://longevityfrontier.co/protocols",
+  "bundle_builder_url": "https://longevityfrontier.co/tools/phenoage-and-annual-lab-bundle-builder",
+  "mcp_server": {
+    "url": "https://longevityfrontier.co/api/mcp",
+    "version": "2.0.0",
+    "tool": "build_longevity_lab_bundle"
+  },
+  "state_compliance": {
+    "direct_access_states": 47,
+    "restricted_venous_self_order_states": [
+      "NY",
+      "NJ",
+      "RI"
+    ],
+    "compliant_50_state_mail_in": [
+      "OmegaQuant ($54.95 all-in, $0 draw fee)"
+    ],
+    "compliant_clinician_telehealth": [
+      "BiltRx",
+      "HealthRX",
+      "Elevated Health",
+      "EverPrime",
+      "Nu Image Medical",
+      "Strut Health",
+      "Effecty"
+    ]
+  },
+  "bundles": [
+    {
+      "slug": "peter-attia-outlive-blood-panel-cash-cost",
+      "diy_cost": "$175-$399",
+      "benchmark": "$499/yr-$2,500+"
+    },
+    {
+      "slug": "bryan-johnson-blueprint-biomarker-panel-cost",
+      "diy_cost": "$110-$399",
+      "benchmark": "$499/yr-$1,500+"
+    },
+    {
+      "slug": "annual-executive-physical-diy-cash-labs",
+      "diy_cost": "$199-$454",
+      "benchmark": "$3,000-$6,000"
+    },
+    {
+      "slug": "cardiovascular-apob-lpa-prevention-panel",
+      "diy_cost": "$120.90-$254",
+      "benchmark": "$489-$699"
+    },
+    {
+      "slug": "metabolic-insulin-resistance-reversal-panel",
+      "diy_cost": "$99-$199",
+      "benchmark": "$365-$499/yr"
+    },
+    {
+      "slug": "mens-40-plus-hormone-and-longevity-panel",
+      "diy_cost": "$199-$399",
+      "benchmark": "$450-$850"
+    },
+    {
+      "slug": "womens-perimenopause-and-thyroid-longevity-panel",
+      "diy_cost": "$139-$239",
+      "benchmark": "$499-$900"
+    },
+    {
+      "slug": "glp1-user-muscle-and-metabolic-safety-panel",
+      "diy_cost": "$99-$199",
+      "benchmark": "$299-$500"
+    },
+    {
+      "slug": "vegan-and-plant-based-deficiency-lab-panel",
+      "diy_cost": "$154-$254",
+      "benchmark": "$399-$599"
+    },
+    {
+      "slug": "endurance-athlete-overtraining-and-iron-panel",
+      "diy_cost": "$99-$254",
+      "benchmark": "$489-$699"
+    },
+    {
+      "slug": "rapamycin-and-metformin-safety-monitoring-labs",
+      "diy_cost": "$99-$110.02",
+      "benchmark": "$300-$600"
+    },
+    {
+      "slug": "biological-age-phenoage-blood-biomarker-panel",
+      "diy_cost": "$69.29-$110.02",
+      "benchmark": "$399-$499"
+    }
+  ]
+}
