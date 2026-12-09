@@ -1,0 +1,160 @@
+{
+  "dataset": "2027 US Longevity Telehealth, GLP-1, NAD+, and TRT 12-Month All-In Pricing",
+  "publisher": "Longevity Review (longevityfrontier.co)",
+  "license": "CC-BY-4.0",
+  "verified_date": "2026-12-09",
+  "currency": "USD",
+  "canonical_tools": {
+    "spend_optimizer": "https://longevityfrontier.co/labs/spend-optimizer",
+    "panel_builder": "https://longevityfrontier.co/labs/panel-builder",
+    "biomarker_targets": "https://longevityfrontier.co/labs/biomarker-targets",
+    "cost_calculators": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx"
+  },
+  "fda_notice": "Compounded medications (including compounded semaglutide, tirzepatide, NAD+ injections, and sermorelin) are not FDA-approved and are not reviewed by the FDA for safety, effectiveness, or quality. Licensed clinician evaluation is required for all prescription protocols.",
+  "protocols": [
+    {
+      "category": "Longevity Rx",
+      "clinic": "EverPrime",
+      "protocol": "Rosuvastatin / Metformin / B12 / NAD+ (12-mo all-in estimate)",
+      "monthly_effective_usd": 56.65,
+      "annual_12mo_usd": 679.8,
+      "membership_model": "optional_49_mo_discount_or_standalone",
+      "state_coverage": "Most US states (clinician-ordered)",
+      "compounded": true,
+      "notes": "Entry Rosuvastatin & Metformin from $49/mo; NAD+ injection $99-$161/mo depending on tier.",
+      "source_url": "https://longevityfrontier.co/labs/spend-optimizer"
+    },
+    {
+      "category": "Longevity Rx",
+      "clinic": "HealthRX",
+      "protocol": "Metformin / Rapamycin / NAD+ (12-mo plan)",
+      "monthly_effective_usd": 107.0,
+      "annual_12mo_usd": 1284.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Includes clinician consult and medication fulfillment on 12-month schedule.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx"
+    },
+    {
+      "category": "Longevity Rx",
+      "clinic": "Direct Meds",
+      "protocol": "NAD+ Injection (12-mo plan)",
+      "monthly_effective_usd": 149.0,
+      "annual_12mo_usd": 1788.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Flat monthly injectable NAD+ supply; compounded formulation not FDA-approved.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/nad"
+    },
+    {
+      "category": "Longevity Rx",
+      "clinic": "Nu Image Medical",
+      "protocol": "NAD+ / Sermorelin / Longevity Peptides",
+      "monthly_effective_usd": 199.0,
+      "annual_12mo_usd": 2388.0,
+      "membership_model": "per_protocol",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Clinician-prescribed compounded longevity therapies; varies by dose.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/nad"
+    },
+    {
+      "category": "GLP-1",
+      "clinic": "HealthRX",
+      "protocol": "Compounded Semaglutide (12-mo plan)",
+      "monthly_effective_usd": 105.0,
+      "annual_12mo_usd": 1194.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Compounded GLP-1 is not FDA-approved. All-in 12-month pricing including consult.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/glp1"
+    },
+    {
+      "category": "GLP-1",
+      "clinic": "Strut Health",
+      "protocol": "Compounded Semaglutide (flat across doses)",
+      "monthly_effective_usd": 149.0,
+      "annual_12mo_usd": 1788.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Compounded GLP-1 is not FDA-approved. No dose-escalation surcharge.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/glp1"
+    },
+    {
+      "category": "GLP-1",
+      "clinic": "EverPrime",
+      "protocol": "3-Month Compounded Semaglutide Bundle",
+      "monthly_effective_usd": 188.0,
+      "annual_12mo_usd": 2256.0,
+      "membership_model": "included_in_bundle",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Compounded GLP-1 is not FDA-approved. Includes telehealth clinician oversight.",
+      "source_url": "https://longevityfrontier.co/labs/spend-optimizer"
+    },
+    {
+      "category": "GLP-1",
+      "clinic": "Effecty",
+      "protocol": "Compounded Semaglutide / Tirzepatide",
+      "monthly_effective_usd": 199.0,
+      "annual_12mo_usd": 2388.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Compounded GLP-1 is not FDA-approved.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/glp1"
+    },
+    {
+      "category": "GLP-1",
+      "clinic": "Elevated Health",
+      "protocol": "Compounded Semaglutide (50-state telehealth)",
+      "monthly_effective_usd": 287.67,
+      "annual_12mo_usd": 3452.0,
+      "membership_model": "no_membership_fee",
+      "state_coverage": "All 50 US states (incl. NY, NJ, RI)",
+      "compounded": true,
+      "notes": "Compounded GLP-1 is not FDA-approved. Serves all 50 states including NY/NJ/RI.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/glp1"
+    },
+    {
+      "category": "TRT",
+      "clinic": "BiltRx",
+      "protocol": "Testosterone Cypionate (50-state telehealth)",
+      "monthly_effective_usd": 91.67,
+      "annual_12mo_usd": 1100.0,
+      "membership_model": "no_membership_fee",
+      "state_coverage": "All 50 US states",
+      "compounded": false,
+      "notes": "Licensed US clinician prescription; $130 baseline lab panel when needed.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/trt"
+    },
+    {
+      "category": "TRT",
+      "clinic": "Strut Health",
+      "protocol": "Enclomiphene / Testosterone Telehealth",
+      "monthly_effective_usd": 129.0,
+      "annual_12mo_usd": 1548.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": true,
+      "notes": "Licensed US clinician Rx; compounded enclomiphene is not FDA-approved.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/trt"
+    },
+    {
+      "category": "TRT",
+      "clinic": "Gala TRT",
+      "protocol": "Injectable / Gel / Enclomiphene (12-mo plan + labs)",
+      "monthly_effective_usd": 133.08,
+      "annual_12mo_usd": 1597.0,
+      "membership_model": "included",
+      "state_coverage": "US telehealth",
+      "compounded": false,
+      "notes": "Includes clinician visits and $50 initial lab panel.",
+      "source_url": "https://longevityfrontier.co/labs/cost-calculator/trt"
+    }
+  ]
+}
