@@ -153,3 +153,9 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 | Annual Lab Budget Optimizer ($150/$350/$750) | Interactive 3-budget x 4-goal stack planner with NY/NJ/RI gating, JSON dataset (`data/2027-annual-lab-budget-stacks.json`), and printable 2027 protocol | [longevityfrontier.co/tools/lab-budget-planner](https://longevityfrontier.co/tools/lab-budget-planner) |
 | 2027 Provider, Biomarker & Blood-Panel Cost Guides (24 Guides) | Bottom-funnel 2027 US cash-pay comparisons (`/vs`, `/biomarkers`, `/panels`) with verified promo codes and retest reminders | [longevityfrontier.co/panels](https://longevityfrontier.co/panels) |
 | `data/2027-us-cash-pay-biomarker-benchmark.json` | Canonical 2027 US cash-pay biomarker benchmark, Stack-Cost Overlap Calculator (`/tools/stack-cost-calculator`), & 12 US metro hubs (`/labs/cities`) | [JSON](data/2027-us-cash-pay-biomarker-benchmark.json) |
+## 2027 Cash-Pay Analyses & Interactive 50-State Matcher (Dec 2026 / 2027 Update)
+
+- **4-Step 50-State Longevity Blood Panel Finder:** [https://longevityfrontier.co/tools/panel-finder](https://longevityfrontier.co/tools/panel-finder) (automatic NY/NJ/RI compliance routing + confirmed codes `LONGEVITY15` & `JUSTIN774`)
+- **Membership vs Cash-Pay Biomarker Analysis:** [`docs/2027-membership-vs-cash-lab-analysis.md`](./docs/2027-membership-vs-cash-lab-analysis.md) (Function Health, InsideTracker, Superpower, Mito Health, Lifeforce, AgelessRx, Hone Health vs DIY Quest/Labcorp cash-pay)
+- **12-Metro US Cash-Pay & NY/NJ/RI Compliance Report:** [`docs/2027-us-metro-cash-lab-analysis.md`](./docs/2027-us-metro-cash-lab-analysis.md)
+- **Remote MCP Server v1.3.0 (8 free tools incl. `recommend_longevity_lab_panel` & `plan_annual_lab_budget`):** `https://longevityfrontier.co/api/mcp`
