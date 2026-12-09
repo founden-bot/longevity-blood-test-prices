@@ -118,3 +118,8 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 | **HealthRX** | Rapamycin, Metformin, NAD+, GLP-1 | $105 to $107/mo | $1,260 to $1,284/yr | [Longevity clinic comparisons](https://longevityfrontier.co/labs/compare) |
 
 *Note: All self-order blood lab and telehealth prices are audited from public US cash-pay listings. Walk-In Lab orders operate across 47 US states (excluding NY, NJ, RI).*
+
+### Machine-Readable 2027 Benchmark CSV Tables (CC BY 4.0)
+
+- [`data/2027-us-blood-panel-prices.csv`](./data/2027-us-blood-panel-prices.csv) - Verified US self-order cash-pay blood panel & single-biomarker net prices (Ulta Lab Tests with `LONGEVITY15`, Private MD Labs with `JUSTIN774`, Vitals Vault, Everlywell, OmegaQuant, myLab Box, Walk-In Lab, Function Health)
+- [`data/2027-us-longevity-telehealth-12mo-costs.csv`](./data/2027-us-longevity-telehealth-12mo-costs.csv) - Verified 12-month effective US longevity, GLP-1, NAD+, and TRT telehealth pricing (EverPrime, HealthRX, Direct Meds, Strut Health, Elevated Health, BiltRx, Gala TRT)
