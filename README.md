@@ -123,3 +123,9 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 
 - [`data/2027-us-blood-panel-prices.csv`](./data/2027-us-blood-panel-prices.csv) - Verified US self-order cash-pay blood panel & single-biomarker net prices (Ulta Lab Tests with `LONGEVITY15`, Private MD Labs with `JUSTIN774`, Vitals Vault, Everlywell, OmegaQuant, myLab Box, Walk-In Lab, Function Health)
 - [`data/2027-us-longevity-telehealth-12mo-costs.csv`](./data/2027-us-longevity-telehealth-12mo-costs.csv) - Verified 12-month effective US longevity, GLP-1, NAD+, and TRT telehealth pricing (EverPrime, HealthRX, Direct Meds, Strut Health, Elevated Health, BiltRx, Gala TRT)
+
+### 2027 Commercial Buyer Guides on Longevity Review
+
+- [Full Longevity Blood Panel Cost Comparison 2027](https://longevityfrontier.co/labs/compare/full-longevity-blood-panel-cost-comparison-2027) - 7 US cash-pay self-order lab sellers vs $499/yr memberships
+- [ApoB, Lp(a) & hs-CRP Direct-to-Consumer Lab Prices 2027](https://longevityfrontier.co/labs/compare/apob-lpa-hscrp-direct-to-consumer-lab-prices-2027) - Standalone & bundled cardiovascular biomarker pricing
+- [Biological Age (PhenoAge) & NAD+ Lab Testing Cost Guide 2027](https://longevityfrontier.co/labs/compare/biological-age-and-nad-lab-testing-cost-guide-2027) - $69.29 Levine PhenoAge vs $299-$499 epigenetic clocks + 12-month longevity telehealth math
