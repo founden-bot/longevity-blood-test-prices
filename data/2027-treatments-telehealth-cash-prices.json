@@ -1,0 +1,85 @@
+{
+  "dataset": "2027 US Longevity Telehealth, Peptide & Rx Cash-Price Index",
+  "source": "https://longevityfrontier.co/treatments",
+  "matcher_tool": "https://longevityfrontier.co/tools/lab-vs-telehealth-matcher",
+  "mcp_server": "https://longevityfrontier.co/api/mcp",
+  "mcp_version": "1.6.0",
+  "mcp_tool": "match_lab_vs_telehealth",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "ny_nj_ri_gating": "Automatic 50-state routing to licensed US clinician telehealth and 50-state mail-in kits in NY, NJ, and RI.",
+  "treatments": [
+    {
+      "slug": "rapamycin-lab-monitoring",
+      "title": "Rapamycin Telehealth & Bloodwork Monitoring Cash-Price Guide (2027)",
+      "evidence_grade": "G4 (Strong animal lifespan, early human safety/immune data)",
+      "url": "https://longevityfrontier.co/treatments/rapamycin-lab-monitoring"
+    },
+    {
+      "slug": "nad-plus-telehealth-cost",
+      "title": "NAD+ Telehealth Injections & Nasal Spray Cash-Price Guide (2027)",
+      "evidence_grade": "G2 (Raises blood NAD+ reliably; human aging outcomes unproven)",
+      "url": "https://longevityfrontier.co/treatments/nad-plus-telehealth-cost"
+    },
+    {
+      "slug": "metformin-bloodwork-telehealth",
+      "title": "Metformin Longevity Telehealth & Bloodwork Cash-Price Guide (2027)",
+      "evidence_grade": "G1 for type 2 diabetes; G2 for non-diabetic aging (TAME pending)",
+      "url": "https://longevityfrontier.co/treatments/metformin-bloodwork-telehealth"
+    },
+    {
+      "slug": "glutathione-cash-pricing",
+      "title": "Glutathione Telehealth Injections Cash-Price Guide (2027)",
+      "evidence_grade": "G5 (Biomarker/antioxidant rationale; no human lifespan outcome trials)",
+      "url": "https://longevityfrontier.co/treatments/glutathione-cash-pricing"
+    },
+    {
+      "slug": "sermorelin-peptide-telehealth",
+      "title": "Sermorelin Peptide Telehealth & IGF-1 Lab Cash-Price Guide (2027)",
+      "evidence_grade": "G5 (Raises GH/IGF-1; long-term longevity risk-benefit unproven)",
+      "url": "https://longevityfrontier.co/treatments/sermorelin-peptide-telehealth"
+    },
+    {
+      "slug": "low-dose-naltrexone-cost",
+      "title": "Low-Dose Naltrexone (LDN) Telehealth & Monitoring Cash-Price Guide (2027)",
+      "evidence_grade": "G5 (Small autoimmune/pain RCTs; unproven for general longevity)",
+      "url": "https://longevityfrontier.co/treatments/low-dose-naltrexone-cost"
+    },
+    {
+      "slug": "menopause-hrt-labs-cost",
+      "title": "Menopause & Perimenopause HRT Telehealth + Bloodwork Cash-Price Guide (2027)",
+      "evidence_grade": "G1 for vasomotor/bone protection within window; G3 for cardiometabolic timing",
+      "url": "https://longevityfrontier.co/treatments/menopause-hrt-labs-cost"
+    },
+    {
+      "slug": "trt-baseline-followup-labs",
+      "title": "TRT & Enclomiphene Telehealth + Baseline/Follow-Up Labs Cash-Price Guide (2027)",
+      "evidence_grade": "G1 for confirmed hypogonadism (TRAVERSE safety); G6 for eugonadal anti-aging",
+      "url": "https://longevityfrontier.co/treatments/trt-baseline-followup-labs"
+    },
+    {
+      "slug": "glp1-longevity-telehealth",
+      "title": "GLP-1 Longevity Telehealth (Semaglutide & Tirzepatide) Cash-Price Guide (2027)",
+      "evidence_grade": "G1 for cardiovascular events in overweight/obese adults with CVD (SELECT)",
+      "url": "https://longevityfrontier.co/treatments/glp1-longevity-telehealth"
+    },
+    {
+      "slug": "cgm-metabolic-bloodwork-cost",
+      "title": "CGM & Metabolic Bloodwork Cash-Price Guide (2027)",
+      "evidence_grade": "G1 for HbA1c/ApoB/Fasting Insulin; G6 for CGM in non-diabetics",
+      "url": "https://longevityfrontier.co/treatments/cgm-metabolic-bloodwork-cost"
+    },
+    {
+      "slug": "epigenetic-age-vs-blood-tests",
+      "title": "Epigenetic Age Tests vs Routine Blood Tests (PhenoAge) Cash-Price Guide (2027)",
+      "evidence_grade": "G3 (Levine PhenoAge & GrimAge/DunedinPACE predict mortality; not proven treatment targets)",
+      "url": "https://longevityfrontier.co/treatments/epigenetic-age-vs-blood-tests"
+    },
+    {
+      "slug": "cellular-longevity-panels",
+      "title": "Cellular Longevity Blood Panels & NAD+ Telehealth Cash-Price Guide (2027)",
+      "evidence_grade": "G1-G2 for core blood biomarkers; G2-G5 for cellular Rx add-ons",
+      "url": "https://longevityfrontier.co/treatments/cellular-longevity-panels"
+    }
+  ]
+}
