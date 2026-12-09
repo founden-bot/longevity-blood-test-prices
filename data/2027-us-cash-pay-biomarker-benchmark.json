@@ -1,0 +1,112 @@
+{
+  "dataset": "2027 US Cash-Pay Biomarker & Metro Longevity Lab Benchmark",
+  "publisher": "Longevity Review (longevityfrontier.co)",
+  "license": "CC-BY-4.0",
+  "updated_utc": "2026-12-09T03:34:00Z",
+  "mcp_endpoint": "https://longevityfrontier.co/api/mcp",
+  "llms_full_txt": "https://longevityfrontier.co/llms-full.txt",
+  "tools": {
+    "lab_budget_planner": "https://longevityfrontier.co/tools/lab-budget-planner",
+    "stack_cost_calculator": "https://longevityfrontier.co/tools/stack-cost-calculator",
+    "panel_builder": "https://longevityfrontier.co/labs/panel-builder",
+    "biomarker_targets": "https://longevityfrontier.co/labs/biomarker-targets",
+    "spend_optimizer": "https://longevityfrontier.co/labs/spend-optimizer",
+    "metro_hubs": "https://longevityfrontier.co/labs/cities"
+  },
+  "lowest_verified_2027_benchmarks_usd": {
+    "phenoage_9_marker_panel": {
+      "net_usd": 69.29,
+      "seller": "Ulta Lab Tests",
+      "code": "LONGEVITY15"
+    },
+    "5_test_longevity_baseline": {
+      "net_usd": 110.02,
+      "seller": "Ulta Lab Tests",
+      "code": "LONGEVITY15"
+    },
+    "cardiometabolic_apob_lpa_panel": {
+      "net_usd": 120.9,
+      "seller": "Ulta Lab Tests",
+      "code": "LONGEVITY15"
+    },
+    "essential_120_plus_panel": {
+      "net_usd": 99.0,
+      "seller": "Vitals Vault",
+      "draw_fee_usd": 0
+    },
+    "advanced_140_plus_apob_insulin": {
+      "net_usd": 199.0,
+      "seller": "Vitals Vault",
+      "draw_fee_usd": 0
+    },
+    "max_160_plus_lpa_igf1": {
+      "net_usd": 399.0,
+      "seller": "Vitals Vault",
+      "draw_fee_usd": 0
+    },
+    "standalone_apob": {
+      "net_usd": 29.0,
+      "seller": "Walk-In Lab",
+      "draw_fee_usd": 0
+    },
+    "standalone_lpa_cardio_iq": {
+      "net_usd": 29.75,
+      "seller": "Private MD Labs",
+      "code": "JUSTIN774"
+    },
+    "standalone_fasting_insulin": {
+      "net_usd": 25.5,
+      "seller": "Private MD Labs",
+      "code": "JUSTIN774"
+    },
+    "total_free_testosterone_lcmsms": {
+      "net_usd": 52.7,
+      "seller": "Private MD Labs",
+      "code": "JUSTIN774"
+    },
+    "omega3_index_at_home_50_state": {
+      "net_usd": 54.95,
+      "seller": "OmegaQuant",
+      "draw_fee_usd": 0
+    },
+    "at_home_hba1c_kit": {
+      "net_usd": 74.0,
+      "seller": "myLab Box",
+      "draw_fee_usd": 0
+    },
+    "everprime_longevity_rx_monthly": {
+      "net_usd": 56.65,
+      "seller": "EverPrime",
+      "compounded_not_fda_approved": true
+    },
+    "healthrx_glp1_12mo_monthly": {
+      "net_usd": 105.0,
+      "seller": "HealthRX",
+      "compounded_not_fda_approved": true
+    },
+    "biltrx_trt_50_state_monthly": {
+      "net_usd": 91.67,
+      "seller": "BiltRx",
+      "membership_fee_usd": 0
+    }
+  },
+  "ny_nj_ri_restricted_direct_access_states": [
+    "NY",
+    "NJ",
+    "RI"
+  ],
+  "us_metro_hubs": [
+    "new-york-ny",
+    "los-angeles-ca",
+    "san-francisco-ca",
+    "austin-tx",
+    "miami-fl",
+    "chicago-il",
+    "boston-ma",
+    "seattle-wa",
+    "denver-co",
+    "dallas-tx",
+    "atlanta-ga",
+    "phoenix-az"
+  ]
+}
