@@ -4,7 +4,7 @@
   "publisher": "Longevity Review",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with a link to the source page.",
   "currency": "USD",
-  "last_read": "2026-12-08",
+  "last_read": "2026-12-09",
   "pages": {
     "calculator": "https://longevityfrontier.co/labs/cost-calculator",
     "price_index": "https://longevityfrontier.co/labs/price-index",
@@ -486,6 +486,43 @@
         },
         {
           "rank": 7,
+          "provider": "EverPrime",
+          "route": "Compounded semaglutide (3-month bundle)",
+          "format": "Online visit, free shipping",
+          "twelve_month_cost_usd": 2324.85,
+          "includes": [
+            {
+              "item": "3-month bundle (medication + $49/mo membership)",
+              "times": 4,
+              "each_usd": 564,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-sema-3mo"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Includes EverPrime's $49/mo membership ($564 every 3 months = $188/mo effective), which also unlocks 30% to 40% member discounts on NAD+, Metformin, and Rosuvastatin.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/glp1",
+          "order": "https://longevityfrontier.co/go/clinic/everprime/glp1?at=price_data_glp1-sema-everprime"
+        },
+        {
+          "rank": 8,
           "provider": "Elevated Health",
           "route": "Compounded semaglutide",
           "format": "Online visit, free expedited delivery",
@@ -528,7 +565,7 @@
           "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1-sema-elevated"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "provider": "Direct Meds",
           "route": "Compounded semaglutide injections",
           "format": "Online visit, free shipping",
@@ -810,6 +847,92 @@
       "routes": [
         {
           "rank": 1,
+          "provider": "EverPrime",
+          "route": "Rosuvastatin oral tablet (G1 ApoB)",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 679.8,
+          "includes": [
+            {
+              "item": "Standard 3/6/12-month rate",
+              "times": 12,
+              "each_usd": 49,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-rosuvastatin-std"
+            },
+            {
+              "item": "Blood count (CBC)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Statins hold our top G1 human longevity evidence grade for ApoB lowering. Drops to $35/mo ($420/yr) on EverPrime member plans.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx",
+          "order": "https://longevityfrontier.co/go/clinic/everprime/rosuvastatin?at=price_data_rx-rosuvastatin-everprime"
+        },
+        {
+          "rank": 2,
+          "provider": "EverPrime",
+          "route": "Metformin oral tablet",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 799.8,
+          "includes": [
+            {
+              "item": "Standard 3/6/12-month rate",
+              "times": 12,
+              "each_usd": 59,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-metformin-std"
+            },
+            {
+              "item": "Blood count (CBC)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test"
+            },
+            {
+              "item": "Metabolic panel (CMP)",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp"
+            },
+            {
+              "item": "Lipid panel",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-lipid-panel-test"
+            },
+            {
+              "item": "HbA1c",
+              "times": 1,
+              "each_usd": 22.95,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Drops to $40/mo ($480/yr) if you already hold EverPrime's $49/mo membership for another protocol like NAD+ or GLP-1. EverPrime also offers Rosuvastatin at $49/mo standard ($35/mo member).",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/longevity-rx",
+          "order": "https://longevityfrontier.co/go/clinic/everprime/metformin?at=price_data_rx-metformin-everprime"
+        },
+        {
+          "rank": 3,
           "provider": "HealthRX",
           "route": "Metformin ER 500 mg",
           "format": "Online visit, free shipping",
@@ -852,7 +975,7 @@
           "order": "https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-metformin-healthrx"
         },
         {
-          "rank": 2,
+          "rank": 4,
           "provider": "HealthRX",
           "route": "Rapamycin (sirolimus) 1 mg",
           "format": "Online visit, free shipping",
@@ -948,6 +1071,50 @@
         },
         {
           "rank": 3,
+          "provider": "EverPrime",
+          "route": "NAD+ subcutaneous injection",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 1776,
+          "includes": [
+            {
+              "item": "12-month member medication rate",
+              "times": 12,
+              "each_usd": 99,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-12mo-mem"
+            },
+            {
+              "item": "EverPrime optional membership ($49/mo)",
+              "times": 12,
+              "each_usd": 49,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-club-fee-nad"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "With EverPrime's $49/mo club, 12-month NAD+ totals $148/mo ($1,776/yr), beating the $161/mo standard tier ($1,932/yr) and unlocking member discounts on Metformin, Rosuvastatin, and Glutathione.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/everprime/nad?at=price_data_nad-everprime-injection"
+        },
+        {
+          "rank": 4,
+          "provider": "EverPrime",
+          "route": "NAD+ intranasal spray (needle-free)",
+          "format": "Online visit, home delivery",
+          "twelve_month_cost_usd": 1824,
+          "includes": [
+            {
+              "item": "12-month standard rate (no club)",
+              "times": 12,
+              "each_usd": 152,
+              "price_ref": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-spray-12mo-std"
+            }
+          ],
+          "states": "Not stated by the provider; confirm at checkout.",
+          "note": "Needle-free intranasal NAD+ spray; drops to $105/mo if paired with another protocol under EverPrime's $49/mo membership.",
+          "page": "https://longevityfrontier.co/labs/cost-calculator/nad",
+          "order": "https://longevityfrontier.co/go/clinic/everprime/nad-spray?at=price_data_nad-everprime-spray"
+        },
+        {
+          "rank": 5,
           "provider": "Direct Meds",
           "route": "NAD+ injections, 500 mg",
           "format": "Online visit, 2-day shipping",
@@ -972,7 +1139,7 @@
           "order": "https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad-directmeds"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "provider": "Strut Health",
           "route": "NAD+ injection, 1,000 mg vial",
           "format": "Online visit, free shipping",
@@ -1293,6 +1460,54 @@
       "read": "2026-12-08",
       "page": "https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-3mo",
       "order": "https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1_glp1-tirz-elevated"
+    },
+    {
+      "ref": "clinic-everprime-club-fee",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Microdosing tirzepatide (compounded): everPrime optional membership ($49/mo)",
+      "price_usd": 49,
+      "providers_words": "MEMBERSHIP $49/MO: Members save up to 40% on every other product",
+      "read_on": "https://joineverprime.com/products/microdosing",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-club-fee",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/microdosing?at=price_data_glp1_glp1-tirz-everprime-micro"
+    },
+    {
+      "ref": "clinic-everprime-micro-12mo-mem",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Microdosing tirzepatide (compounded): 12-month member medication rate",
+      "price_usd": 119,
+      "providers_words": "Microdosing Tirzepatide 12 months $119/mo member ($169/mo standard)",
+      "read_on": "https://joineverprime.com/products/microdosing",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-micro-12mo-mem",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/microdosing?at=price_data_glp1_glp1-tirz-everprime-micro"
+    },
+    {
+      "ref": "clinic-everprime-micro-3mo",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Microdosing tirzepatide (compounded): standard 3-month rate",
+      "price_usd": 189,
+      "providers_words": "Microdosing Tirzepatide 3 months $189/mo standard ($129/mo member)",
+      "read_on": "https://joineverprime.com/products/microdosing",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-micro-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/microdosing?at=price_data_glp1_glp1-tirz-everprime-micro"
+    },
+    {
+      "ref": "clinic-everprime-sema-3mo",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Compounded semaglutide (3-month bundle): 3-month bundle (medication + $49/mo membership)",
+      "price_usd": 564,
+      "providers_words": "Semaglutide, member price 3 months $417 + Membership 3 months $147 = $564 (works out to $188/mo)",
+      "read_on": "https://joineverprime.com/products/nad-injection",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-sema-3mo",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/glp1?at=price_data_glp1_glp1-sema-everprime"
     },
     {
       "ref": "clinic-healthrx-sema-12mo-first",
@@ -1835,6 +2050,30 @@
       "order": "https://longevityfrontier.co/go/lab/ulta/testosterone-total-male-test-adult-only?at=price_data_trt_trt-strut-enclomiphene_labs"
     },
     {
+      "ref": "clinic-everprime-rosuvastatin-std",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Rosuvastatin oral tablet (G1 ApoB): standard 3/6/12-month rate",
+      "price_usd": 49,
+      "providers_words": "Rosuvastatin Oral tablet $49/mo standard ($35/mo member)",
+      "read_on": "https://joineverprime.com/products/rosuvastatin",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-rosuvastatin-std",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/rosuvastatin?at=price_data_longevity-rx_rx-rosuvastatin-everprime"
+    },
+    {
+      "ref": "clinic-everprime-metformin-std",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "Metformin oral tablet: standard 3/6/12-month rate",
+      "price_usd": 59,
+      "providers_words": "Metformin Oral tablet $59/mo standard ($40/mo member)",
+      "read_on": "https://joineverprime.com/products/metformin",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-metformin-std",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/metformin?at=price_data_longevity-rx_rx-metformin-everprime"
+    },
+    {
       "ref": "clinic-healthrx-metformin-12mo",
       "kind": "clinic",
       "provider": "HealthRX",
@@ -1905,6 +2144,66 @@
       "read": "2026-12-08",
       "page": "https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-month",
       "order": "https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad_nad-directmeds"
+    },
+    {
+      "ref": "clinic-everprime-club-fee-nad",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "NAD+ subcutaneous injection: everPrime optional membership ($49/mo)",
+      "price_usd": 49,
+      "providers_words": "MEMBERSHIP $49/MO: Members save up to 40% on every other product",
+      "read_on": "https://joineverprime.com/products/nad-injection",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-club-fee-nad",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/nad?at=price_data_nad_nad-everprime-injection"
+    },
+    {
+      "ref": "clinic-everprime-nad-12mo-mem",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "NAD+ subcutaneous injection: 12-month member medication rate",
+      "price_usd": 99,
+      "providers_words": "NAD+ Injection 12 months $99/mo member ($161/mo standard)",
+      "read_on": "https://joineverprime.com/products/nad-injection",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-12mo-mem",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/nad?at=price_data_nad_nad-everprime-injection"
+    },
+    {
+      "ref": "clinic-everprime-nad-spray-12mo-std",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "NAD+ intranasal spray (needle-free): 12-month standard rate (no club)",
+      "price_usd": 152,
+      "providers_words": "NAD+ Nasal Spray 12 months $152/mo standard ($105/mo member)",
+      "read_on": "https://joineverprime.com/products/nad-nasal-spray",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-spray-12mo-std",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/nad-spray?at=price_data_nad_nad-everprime-spray"
+    },
+    {
+      "ref": "clinic-everprime-nad-spray-1mo",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "NAD+ intranasal spray (needle-free): 1-month standard rate",
+      "price_usd": 179,
+      "providers_words": "NAD+ Nasal Spray 1 month $179/mo standard ($119/mo member)",
+      "read_on": "https://joineverprime.com/products/nad-nasal-spray",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-spray-1mo",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/nad-spray?at=price_data_nad_nad-everprime-spray"
+    },
+    {
+      "ref": "clinic-everprime-nad-1mo",
+      "kind": "clinic",
+      "provider": "EverPrime",
+      "what": "NAD+ subcutaneous injection: 1-month standard rate",
+      "price_usd": 189,
+      "providers_words": "NAD+ Injection 1 month $189/mo standard ($115/mo member)",
+      "read_on": "https://joineverprime.com/products/nad-injection",
+      "read": "2026-12-09",
+      "page": "https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-1mo",
+      "order": "https://longevityfrontier.co/go/clinic/everprime/nad?at=price_data_nad_nad-everprime-injection"
     },
     {
       "ref": "clinic-healthrx-nad-first",
