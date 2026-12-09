@@ -1,0 +1,96 @@
+{
+  "dataset": "2027 US Longevity Bloodwork Membership vs Pay-Per-Panel Cash-Lab Showdowns",
+  "publisher": "Longevity Review (https://longevityfrontier.co)",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-09",
+  "calculator_url": "https://longevityfrontier.co/tools/membership-vs-cash-lab-calculator",
+  "mcp_server": {
+    "url": "https://longevityfrontier.co/api/mcp",
+    "version": "1.8.0",
+    "tool": "compare_membership_vs_cash_lab"
+  },
+  "state_compliance": {
+    "direct_access_states": 47,
+    "restricted_venous_self_order_states": [
+      "NY",
+      "NJ",
+      "RI"
+    ],
+    "compliant_50_state_mail_in": [
+      "OmegaQuant ($54.95, $0 draw fee)"
+    ],
+    "compliant_clinician_telehealth": [
+      "BiltRx",
+      "HealthRX",
+      "Elevated Health",
+      "Nu Image Medical"
+    ]
+  },
+  "verified_promo_codes": {
+    "Ulta Lab Tests": "LONGEVITY15 (15% off partner panels & Quest draws, 47 states)",
+    "Private MD Labs": "JUSTIN774 (15% off Quest/Labcorp, $0 draw fee, 47 states)",
+    "Effecty": "SAVEMORE (verified telehealth discount)"
+  },
+  "showdowns": [
+    {
+      "slug": "function-health-alternative-cash-cost",
+      "url": "https://longevityfrontier.co/compare/function-health-alternative-cash-cost",
+      "annual_savings": "Save $299-$400/yr vs $499/yr membership"
+    },
+    {
+      "slug": "insidetracker-vs-ulta-lab-tests",
+      "url": "https://longevityfrontier.co/compare/insidetracker-vs-ulta-lab-tests",
+      "annual_savings": "Save $379-$479/draw vs $489-$589 Ultimate"
+    },
+    {
+      "slug": "superpower-vs-private-md-labs",
+      "url": "https://longevityfrontier.co/compare/superpower-vs-private-md-labs",
+      "annual_savings": "Save $100-$240/yr with $0 draw fee"
+    },
+    {
+      "slug": "questdirect-vs-walk-in-lab-labcorp",
+      "url": "https://longevityfrontier.co/compare/questdirect-vs-walk-in-lab-labcorp",
+      "annual_savings": "Save 40-60% per biomarker ($29 ApoB Labcorp direct)"
+    },
+    {
+      "slug": "labcorp-ondemand-vs-vitals-vault",
+      "url": "https://longevityfrontier.co/compare/labcorp-ondemand-vs-vitals-vault",
+      "annual_savings": "Save $300-$600 vs piecemeal retail draws"
+    },
+    {
+      "slug": "ulta-lab-tests-vs-private-md-labs",
+      "url": "https://longevityfrontier.co/compare/ulta-lab-tests-vs-private-md-labs",
+      "annual_savings": "15% off both (LONGEVITY15 vs JUSTIN774)"
+    },
+    {
+      "slug": "omegaquant-vs-standard-lipid-panel",
+      "url": "https://longevityfrontier.co/compare/omegaquant-vs-standard-lipid-panel",
+      "annual_savings": "$54.95 all-50-state CLIA Omega-3 Index"
+    },
+    {
+      "slug": "elevated-health-vs-agelessrx-nad-peptides",
+      "url": "https://longevityfrontier.co/compare/elevated-health-vs-agelessrx-nad-peptides",
+      "annual_savings": "Compare cash-pay NAD+, TRT & GLP-1 protocols"
+    },
+    {
+      "slug": "nu-image-medical-vs-hims-ro-cash-cost",
+      "url": "https://longevityfrontier.co/compare/nu-image-medical-vs-hims-ro-cash-cost",
+      "annual_savings": "Transparent 12-month cash telehealth math"
+    },
+    {
+      "slug": "effecty-vs-local-longevity-clinic",
+      "url": "https://longevityfrontier.co/compare/effecty-vs-local-longevity-clinic",
+      "annual_savings": "Save $1,800-$4,200/yr vs concierge clinic retainers"
+    },
+    {
+      "slug": "at-home-finger-prick-vs-venous-draw-cost",
+      "url": "https://longevityfrontier.co/compare/at-home-finger-prick-vs-venous-draw-cost",
+      "annual_savings": "Match CLIA mail-in kits vs $69-$199 venous bundles"
+    },
+    {
+      "slug": "annual-lab-memberships-vs-pay-per-panel-savings",
+      "url": "https://longevityfrontier.co/compare/annual-lab-memberships-vs-pay-per-panel-savings",
+      "annual_savings": "3-year cash math: $330-$690 vs $1,095-$1,497"
+    }
+  ]
+}
