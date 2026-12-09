@@ -104,3 +104,17 @@ Longevity Review hosts a public, read-only Streamable HTTP **Model Context Proto
 > Longevity Review (2026-2027). *Evidence-Graded Longevity Interventions, Human Trials, Clinical Calculator Reference Tables, and Open US Biomarker Price Index*. Zenodo DOI: [10.5281/zenodo.24819271](https://zenodo.org/records/24819271). Live calculators and price index at `https://longevityfrontier.co/labs/price-index`.
 
 Educational only, not medical advice. Licensed under [CC BY 4.0](LICENSE).
+
+## 2027 Annual Lab & Longevity Clinic Spend Optimizer (MCP v1.1.0)
+
+In addition to single-biomarker cash-pay prices, Longevity Review publishes an interactive **Annual Lab & Clinic Spend Optimizer** ([longevityfrontier.co/labs/spend-optimizer](https://longevityfrontier.co/labs/spend-optimizer)) and exposes the same deterministic engine via the `optimize_annual_longevity_spend` tool on our public Streamable HTTP MCP server (`https://longevityfrontier.co/api/mcp`).
+
+### 2027 Verified Longevity Telehealth Benchmark (12-Month All-In Cost)
+
+| Clinic / Program | Focus | Verified Listed Monthly Range | 12-Month Modeled Cost | Breakdown |
+| :--- | :--- | :--- | :--- | :--- |
+| **EverPrime** | NAD+ injections/spray, Sermorelin, Glutathione, Vitamin B12, Microdosing GLP-1 | $35 to $189/mo | **$679.80/yr** (longevity-rx) | [EverPrime pricing & code audit](https://longevityfrontier.co/codes/everprime) |
+| **Nu Image Medical** | NAD+, Sermorelin, GLP-1, TRT | $89 to $199/mo | $1,068 to $1,188/yr | [12-month cost calculator](https://longevityfrontier.co/labs/cost-calculator) |
+| **HealthRX** | Rapamycin, Metformin, NAD+, GLP-1 | $105 to $107/mo | $1,260 to $1,284/yr | [Longevity clinic comparisons](https://longevityfrontier.co/labs/compare) |
+
+*Note: All self-order blood lab and telehealth prices are audited from public US cash-pay listings. Walk-In Lab orders operate across 47 US states (excluding NY, NJ, RI).*
