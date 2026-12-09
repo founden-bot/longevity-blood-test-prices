@@ -158,4 +158,7 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 - **4-Step 50-State Longevity Blood Panel Finder:** [https://longevityfrontier.co/tools/panel-finder](https://longevityfrontier.co/tools/panel-finder) (automatic NY/NJ/RI compliance routing + confirmed codes `LONGEVITY15` & `JUSTIN774`)
 - **Membership vs Cash-Pay Biomarker Analysis:** [`docs/2027-membership-vs-cash-lab-analysis.md`](./docs/2027-membership-vs-cash-lab-analysis.md) (Function Health, InsideTracker, Superpower, Mito Health, Lifeforce, AgelessRx, Hone Health vs DIY Quest/Labcorp cash-pay)
 - **12-Metro US Cash-Pay & NY/NJ/RI Compliance Report:** [`docs/2027-us-metro-cash-lab-analysis.md`](./docs/2027-us-metro-cash-lab-analysis.md)
-- **Remote MCP Server v1.3.0 (8 free tools incl. `recommend_longevity_lab_panel` & `plan_annual_lab_budget`):** `https://longevityfrontier.co/api/mcp`
+- **Remote MCP Server v1.5.0 (10 free tools incl. `recommend_longevity_lab_panel`, `optimize_biomarker_cart`, `plan_phenoage_retest_cadence` & `plan_annual_lab_budget`):** `https://longevityfrontier.co/api/mcp`
+- **Custom 3-to-12 Biomarker Bundle Builder:** [https://longevityfrontier.co/tools/biomarker-bundle-builder](https://longevityfrontier.co/tools/biomarker-bundle-builder)
+- **12-Month PhenoAge & Longevity Lab Retest Cadence Planner:** [https://longevityfrontier.co/tools/phenoage-retest-planner](https://longevityfrontier.co/tools/phenoage-retest-planner)
+- **12 Goal & Age-Bracket Blood-Panel Protocol Hubs:** [https://longevityfrontier.co/protocols](https://longevityfrontier.co/protocols)
