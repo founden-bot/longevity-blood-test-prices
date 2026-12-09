@@ -2,7 +2,7 @@
 
 > US list prices for self-order longevity blood tests and telehealth programs (GLP-1, testosterone, rapamycin, metformin, NAD+), each read from the provider's own page, and the full 12-month cost of each goal at each provider, ranked lowest first.
 
-Last read: 2026-12-08. Currency: USD. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with a link to the source page.
+Last read: 2026-12-09. Currency: USD. License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with a link to the source page.
 
 Interactive calculator (by state and budget): https://longevityfrontier.co/labs/cost-calculator
 Every price with the provider's own words: https://longevityfrontier.co/labs/price-index
@@ -50,8 +50,9 @@ Page: https://longevityfrontier.co/labs/cost-calculator/glp1
 | 4 | Measured | Compounded semaglutide | $1,496.85 |  | https://longevityfrontier.co/go/clinic/measured/glp1?at=price_data_glp1-sema-measured |
 | 5 | Strut Health | Compounded semaglutide | $1,856.85 |  | https://longevityfrontier.co/go/clinic/strut-health/glp1?at=price_data_glp1-sema-strut |
 | 6 | HeliMeds | Compounded semaglutide | $2,183.85 |  | https://longevityfrontier.co/go/clinic/helimeds/glp1?at=price_data_glp1-sema-helimeds |
-| 7 | Elevated Health | Compounded semaglutide | $3,520.85 |  | https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1-sema-elevated |
-| 8 | Direct Meds | Compounded semaglutide injections | $3,632.85 |  | https://longevityfrontier.co/go/clinic/direct-meds/glp1?at=price_data_glp1-sema-directmeds |
+| 7 | EverPrime | Compounded semaglutide (3-month bundle) | $2,324.85 |  | https://longevityfrontier.co/go/clinic/everprime/glp1?at=price_data_glp1-sema-everprime |
+| 8 | Elevated Health | Compounded semaglutide | $3,520.85 |  | https://longevityfrontier.co/go/clinic/elevated-health/glp1?at=price_data_glp1-sema-elevated |
+| 9 | Direct Meds | Compounded semaglutide injections | $3,632.85 |  | https://longevityfrontier.co/go/clinic/direct-meds/glp1?at=price_data_glp1-sema-directmeds |
 
 ## Testosterone (TRT, enclomiphene): what a year costs
 
@@ -76,8 +77,10 @@ Page: https://longevityfrontier.co/labs/cost-calculator/longevity-rx
 
 | Rank | Provider | Route | 12-month cost | Code | Order |
 | --- | --- | --- | --- | --- | --- |
-| 1 | HealthRX | Metformin ER 500 mg | $1,375.80 |  | https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-metformin-healthrx |
-| 2 | HealthRX | Rapamycin (sirolimus) 1 mg | $1,555.80 |  | https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-rapamycin-healthrx |
+| 1 | EverPrime | Rosuvastatin oral tablet (G1 ApoB) | $679.80 |  | https://longevityfrontier.co/go/clinic/everprime/rosuvastatin?at=price_data_rx-rosuvastatin-everprime |
+| 2 | EverPrime | Metformin oral tablet | $799.80 |  | https://longevityfrontier.co/go/clinic/everprime/metformin?at=price_data_rx-metformin-everprime |
+| 3 | HealthRX | Metformin ER 500 mg | $1,375.80 |  | https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-metformin-healthrx |
+| 4 | HealthRX | Rapamycin (sirolimus) 1 mg | $1,555.80 |  | https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_rx-rapamycin-healthrx |
 
 ## NAD+: what a year costs
 
@@ -89,8 +92,10 @@ Page: https://longevityfrontier.co/labs/cost-calculator/nad
 | --- | --- | --- | --- | --- | --- |
 | 1 | Nu Image Medical | NAD+ injection | $1,203 |  | https://longevityfrontier.co/go/clinic/nu-image-medical/nad?at=price_data_nad-nuimage |
 | 2 | HealthRX | NAD+ injection, 1,000 mg a month | $1,548 |  | https://longevityfrontier.co/go/clinic/healthrx/longevity?at=price_data_nad-healthrx |
-| 3 | Direct Meds | NAD+ injections, 500 mg | $2,288 |  | https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad-directmeds |
-| 4 | Strut Health | NAD+ injection, 1,000 mg vial | $2,388 |  | https://longevityfrontier.co/go/clinic/strut-health/nad?at=price_data_nad-strut |
+| 3 | EverPrime | NAD+ subcutaneous injection | $1,776 |  | https://longevityfrontier.co/go/clinic/everprime/nad?at=price_data_nad-everprime-injection |
+| 4 | EverPrime | NAD+ intranasal spray (needle-free) | $1,824 |  | https://longevityfrontier.co/go/clinic/everprime/nad-spray?at=price_data_nad-everprime-spray |
+| 5 | Direct Meds | NAD+ injections, 500 mg | $2,288 |  | https://longevityfrontier.co/go/clinic/direct-meds/nad?at=price_data_nad-directmeds |
+| 6 | Strut Health | NAD+ injection, 1,000 mg vial | $2,388 |  | https://longevityfrontier.co/go/clinic/strut-health/nad?at=price_data_nad-strut |
 
 ## Every price
 
@@ -121,6 +126,10 @@ Page: https://longevityfrontier.co/labs/cost-calculator/nad
 | Elevated Health | Compounded tirzepatide: each month after | $359 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-month |
 | Elevated Health | Compounded tirzepatide: 3-month plan, first 3 months | $810 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-3mo-first |
 | Elevated Health | Compounded tirzepatide: 3-month plan, each 3 months after | $910 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-elevated-tirz-3mo |
+| EverPrime | Microdosing tirzepatide (compounded): everPrime optional membership ($49/mo) | $49 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-club-fee |
+| EverPrime | Microdosing tirzepatide (compounded): 12-month member medication rate | $119 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-micro-12mo-mem |
+| EverPrime | Microdosing tirzepatide (compounded): standard 3-month rate | $189 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-micro-3mo |
+| EverPrime | Compounded semaglutide (3-month bundle): 3-month bundle (medication + $49/mo membership) | $564 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-sema-3mo |
 | HealthRX | Compounded semaglutide: 12-month plan, first month | $39 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo-first |
 | HealthRX | Compounded tirzepatide: 12-month plan, first month | $39 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-tirz-12mo-first |
 | HealthRX | Compounded semaglutide: 12-month plan, each month after | $105 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-sema-12mo |
@@ -166,12 +175,19 @@ Page: https://longevityfrontier.co/labs/cost-calculator/nad
 | Ulta Lab Tests | Blood count (before and on treatment) | $22.95 | 2026-12-06 | https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test |
 | Ulta Lab Tests | PSA | $28.95 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#lab-ulta-psa-total-test |
 | Ulta Lab Tests | Morning testosterone (2 before, 1 on treatment) | $29.95 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#lab-ulta-testosterone-total-male-test-adult-only |
+| EverPrime | Rosuvastatin oral tablet (G1 ApoB): standard 3/6/12-month rate | $49 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-rosuvastatin-std |
+| EverPrime | Metformin oral tablet: standard 3/6/12-month rate | $59 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-metformin-std |
 | HealthRX | Metformin ER 500 mg: 12-month plan | $107 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-metformin-12mo |
 | HealthRX | Rapamycin (sirolimus) 1 mg: 12-month plan | $122 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-rapamycin-12mo |
 | HealthRX | Metformin ER 500 mg: 1-month plan | $134 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-metformin-month |
 | HealthRX | Rapamycin (sirolimus) 1 mg: 1-month plan | $152 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-rapamycin-month |
 | Direct Meds | NAD+ injections, 500 mg: first month | $99 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-first |
 | Direct Meds | NAD+ injections, 500 mg: each month after | $199 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-directmeds-nad-month |
+| EverPrime | NAD+ subcutaneous injection: everPrime optional membership ($49/mo) | $49 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-club-fee-nad |
+| EverPrime | NAD+ subcutaneous injection: 12-month member medication rate | $99 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-12mo-mem |
+| EverPrime | NAD+ intranasal spray (needle-free): 12-month standard rate (no club) | $152 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-spray-12mo-std |
+| EverPrime | NAD+ intranasal spray (needle-free): 1-month standard rate | $179 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-spray-1mo |
+| EverPrime | NAD+ subcutaneous injection: 1-month standard rate | $189 | 2026-12-09 | https://longevityfrontier.co/labs/price-index#clinic-everprime-nad-1mo |
 | HealthRX | NAD+ injection, 1,000 mg a month: first month | $99 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-first |
 | HealthRX | NAD+ injection, 1,000 mg a month: 12-month plan | $129 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-12mo |
 | HealthRX | NAD+ injection, 1,000 mg a month: each month after | $161 | 2026-12-08 | https://longevityfrontier.co/labs/price-index#clinic-healthrx-nad-month |
