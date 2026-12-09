@@ -1,0 +1,101 @@
+{
+  "dataset": "2027 US 50-State Direct-Access Cash Bloodwork & Longevity Telehealth Rules",
+  "source": "https://longevityfrontier.co/states",
+  "checker_tool": "https://longevityfrontier.co/tools/state-lab-access-checker",
+  "mcp_server": "https://longevityfrontier.co/api/mcp",
+  "mcp_version": "1.7.0",
+  "mcp_tool": "check_state_lab_access",
+  "updated": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "restricted_direct_access_states": [
+    "NY",
+    "NJ",
+    "RI"
+  ],
+  "state_hubs": [
+    {
+      "slug": "california",
+      "code": "CA",
+      "name": "California",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/california"
+    },
+    {
+      "slug": "texas",
+      "code": "TX",
+      "name": "Texas",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/texas"
+    },
+    {
+      "slug": "florida",
+      "code": "FL",
+      "name": "Florida",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/florida"
+    },
+    {
+      "slug": "new-york",
+      "code": "NY",
+      "name": "New York",
+      "direct_access_allowed": false,
+      "url": "https://longevityfrontier.co/states/new-york"
+    },
+    {
+      "slug": "new-jersey",
+      "code": "NJ",
+      "name": "New Jersey",
+      "direct_access_allowed": false,
+      "url": "https://longevityfrontier.co/states/new-jersey"
+    },
+    {
+      "slug": "rhode-island",
+      "code": "RI",
+      "name": "Rhode Island",
+      "direct_access_allowed": false,
+      "url": "https://longevityfrontier.co/states/rhode-island"
+    },
+    {
+      "slug": "illinois",
+      "code": "IL",
+      "name": "Illinois",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/illinois"
+    },
+    {
+      "slug": "pennsylvania",
+      "code": "PA",
+      "name": "Pennsylvania",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/pennsylvania"
+    },
+    {
+      "slug": "ohio",
+      "code": "OH",
+      "name": "Ohio",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/ohio"
+    },
+    {
+      "slug": "georgia",
+      "code": "GA",
+      "name": "Georgia",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/georgia"
+    },
+    {
+      "slug": "north-carolina",
+      "code": "NC",
+      "name": "North Carolina",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/north-carolina"
+    },
+    {
+      "slug": "washington",
+      "code": "WA",
+      "name": "Washington",
+      "direct_access_allowed": true,
+      "url": "https://longevityfrontier.co/states/washington"
+    }
+  ]
+}
