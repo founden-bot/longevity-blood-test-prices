@@ -1,0 +1,117 @@
+{
+  "dataset": "2027 Optimal Longevity Biomarker Target Ranges & US Cash-Pay Retest Index",
+  "publisher": "Longevity Review (https://longevityfrontier.co)",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-09",
+  "ranges_hub_url": "https://longevityfrontier.co/ranges",
+  "gap_checker_url": "https://longevityfrontier.co/tools/optimal-biomarker-gap-checker",
+  "mcp_server": {
+    "url": "https://longevityfrontier.co/api/mcp",
+    "version": "1.9.0",
+    "tool": "optimal_biomarker_gap_checker"
+  },
+  "state_compliance": {
+    "direct_access_states": 47,
+    "restricted_venous_self_order_states": [
+      "NY",
+      "NJ",
+      "RI"
+    ],
+    "compliant_50_state_mail_in": [
+      "OmegaQuant ($54.95 all-in, $0 draw fee)"
+    ],
+    "compliant_clinician_telehealth": [
+      "EverPrime",
+      "BiltRx",
+      "HealthRX",
+      "Elevated Health",
+      "Nu Image Medical"
+    ]
+  },
+  "biomarkers": [
+    {
+      "slug": "optimal-apob-target-cash-lab",
+      "name": "ApoB",
+      "standard": "<90-100 mg/dL",
+      "optimal": "<60-80 mg/dL (<50 high risk)",
+      "cheapest_cash": "$25.46 net (Ulta LONGEVITY15) / $29 Labcorp (Walk-In Lab)"
+    },
+    {
+      "slug": "lpa-once-in-a-lifetime-test",
+      "name": "Lipoprotein(a) [Lp(a)]",
+      "standard": "<75 nmol/L",
+      "optimal": "<75 nmol/L (1x lifetime)",
+      "cheapest_cash": "$40.80 net (Private MD Labs JUSTIN774)"
+    },
+    {
+      "slug": "hs-crp-inflammation-cash-panel",
+      "name": "hs-CRP",
+      "standard": "<3.0 mg/L",
+      "optimal": "<0.5-1.0 mg/L",
+      "cheapest_cash": "$24.61 net (Ulta LONGEVITY15) / $69.29 PhenoAge Bundle"
+    },
+    {
+      "slug": "fasting-insulin-homa-ir-cost",
+      "name": "Fasting Insulin & HOMA-IR",
+      "standard": "2.6-24.9 uIU/mL",
+      "optimal": "2.0-5.0 uIU/mL (HOMA-IR <1.0)",
+      "cheapest_cash": "$99 flat Vitals Vault Essential (120+)"
+    },
+    {
+      "slug": "hba1c-longevity-range",
+      "name": "HbA1c",
+      "standard": "<5.7%",
+      "optimal": "4.8-5.2%",
+      "cheapest_cash": "$21.21 net (Ulta LONGEVITY15) / $49 Everlywell at-home"
+    },
+    {
+      "slug": "free-vs-total-testosterone-shbg",
+      "name": "Free & Total Testosterone + SHBG",
+      "standard": "Men Total 250-1100 ng/dL",
+      "optimal": "Men Total 550-900, Free 12-22 ng/dL | SHBG 20-45 nmol/L",
+      "cheapest_cash": "$199 flat Vitals Vault Advanced (140+)"
+    },
+    {
+      "slug": "full-thyroid-tsh-free-t3-t4",
+      "name": "Full Thyroid (TSH, Free T3/T4, TPO)",
+      "standard": "TSH 0.45-4.50 mIU/L",
+      "optimal": "TSH 0.5-2.0 mIU/L | Free T3 3.0-4.2 pg/mL | TPO <9 IU/mL",
+      "cheapest_cash": "$99 Vitals Vault Essential / $139 myLab Box at-home"
+    },
+    {
+      "slug": "omega-3-index-omegaquant-test",
+      "name": "Omega-3 Index",
+      "standard": "4.0-8.0% (US avg ~4.5%)",
+      "optimal": "8.0-12.0% RBC EPA+DHA",
+      "cheapest_cash": "$54.95 all-in OmegaQuant (all 50 states incl. NY/NJ/RI)"
+    },
+    {
+      "slug": "homocysteine-methylation-b12-folate",
+      "name": "Homocysteine & Methylation",
+      "standard": "<15.0 umol/L",
+      "optimal": "6.0-9.0 umol/L",
+      "cheapest_cash": "$199 Vitals Vault Advanced / Private MD Labs JUSTIN774"
+    },
+    {
+      "slug": "cystatin-c-kidney-longevity-marker",
+      "name": "Cystatin C",
+      "standard": "0.55-1.00 mg/L",
+      "optimal": "<0.75-0.85 mg/L (eGFR-CysC >95)",
+      "cheapest_cash": "Private MD Labs JUSTIN774 / $199 Vitals Vault Advanced"
+    },
+    {
+      "slug": "ferritin-iron-overload-panel",
+      "name": "Ferritin & Iron/TIBC",
+      "standard": "Men 30-400 | Women 15-150 ng/mL",
+      "optimal": "50-100 ng/mL (Transferrin Sat 25-40%)",
+      "cheapest_cash": "$99 flat Vitals Vault Essential (120+)"
+    },
+    {
+      "slug": "vitamin-d-25-oh-optimal-target",
+      "name": "Vitamin D (25-OH)",
+      "standard": "30-100 ng/mL",
+      "optimal": "40-60 ng/mL",
+      "cheapest_cash": "15% off Ulta LONGEVITY15 / Private MD Labs JUSTIN774"
+    }
+  ]
+}
