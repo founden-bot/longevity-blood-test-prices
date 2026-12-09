@@ -1,0 +1,11 @@
+category,clinic,protocol,monthly_effective_usd,annual_12mo_usd,membership_included,fda_compounded_note,verified_date,source_url
+Longevity Rx,EverPrime,Rosuvastatin / Metformin / NAD+ (12-mo standard),56.65,679.80,optional_49_mo_discount,Compounded formulations are not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/spend-optimizer
+Longevity Rx,HealthRX,Metformin / Rapamycin / NAD+ (12-mo plan),107.00,1284.00,yes,Compounded formulations are not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/longevity-rx
+Longevity Rx,Direct Meds,NAD+ Injection (12-mo plan),149.00,1788.00,yes,Compounded formulations are not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/nad
+GLP-1,HealthRX,Compounded Semaglutide (12-mo plan),105.00,1194.00,yes,Compounded GLP-1 is not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/glp1
+GLP-1,Strut Health,Compounded Semaglutide (flat all doses),149.00,1788.00,yes,Compounded GLP-1 is not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/glp1
+GLP-1,EverPrime,3-Month Semaglutide Bundle (incl. membership),188.00,2256.00,yes,Compounded GLP-1 is not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/spend-optimizer
+GLP-1,Elevated Health,Compounded Semaglutide (all 50 states),287.67,3452.00,no_fee,Compounded GLP-1 is not FDA-approved,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/glp1
+TRT,BiltRx,Testosterone Cypionate (50-state telehealth),91.67,1100.00,no_fee,Licensed US clinician Rx + $130 baseline labs,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/trt
+TRT,Gala TRT,Injectable / Gel / Enclomiphene (12-mo plan + labs),133.08,1597.00,yes,Licensed US clinician Rx + $50 initial lab panel,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/trt
+TRT,Strut Health,Enclomiphene / Testosterone Telehealth,129.00,1548.00,yes,Licensed US clinician Rx,2026-12-09,https://longevityfrontier.co/labs/cost-calculator/trt
