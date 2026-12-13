@@ -1,0 +1,129 @@
+{
+  "report_code": "LR-2027-11",
+  "slug": "2027-ny-nj-ri-direct-access-blood-testing-50-state-matrix",
+  "title": "2027 NY, NJ & RI Direct-Access Blood Testing & 50-State Telehealth Access Matrix",
+  "subtitle": "State-by-state legality rules for self-ordered US blood panels, legal physician-requisition routes for New York, New Jersey, and Rhode Island residents, and verified 50-state telehealth coverage.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/labs/order-blood-tests-without-a-doctor",
+  "kpis": [
+    {
+      "label": "Direct-Access States",
+      "value": "47 States",
+      "note": "Instant online Quest/Labcorp order"
+    },
+    {
+      "label": "Restricted States",
+      "value": "3 (NY, NJ, RI)",
+      "note": "Require MD consult / NY-cleared path"
+    },
+    {
+      "label": "NY/NJ/RI MD Lab Path",
+      "value": "$49-$99 + Labs",
+      "note": "Telehealth MD requisition (Sesame)"
+    },
+    {
+      "label": "50-State Clinics",
+      "value": "Kora, HealthRX",
+      "note": "Plus Sesame, ProvnRx, Goprolean"
+    }
+  ],
+  "executive_summary": "Forty-seven US states allow adults to purchase cash-pay blood tests directly online through physician-network resellers (Ulta Lab Tests, Vitals Vault, Private MD Labs, Walk-In Lab) and walk into any local Quest or Labcorp draw center. Residents of New York, New Jersey, and Rhode Island cannot use standard direct-access checkouts, but have two completely legal, low-cost workarounds in 2027: booking a $49-$79 cash telehealth physician requisition (e.g., Sesame Care) or using nationwide 50-state longevity telehealth clinics.",
+  "tables": [
+    {
+      "title": "1. 2027 US State Direct-Access Blood Testing Rules & Legal Workarounds",
+      "headers": [
+        "Jurisdiction",
+        "Regulatory Rule",
+        "Legal Cash-Pay Path",
+        "Verified 2027 Providers"
+      ],
+      "rows": [
+        [
+          "New York (NY)",
+          "Direct consumer self-order blood draws banned by NY Dept. of Health",
+          "Physician-ordered telehealth lab requisition or out-of-state Quest/Labcorp (CT/PA)",
+          "Sesame Care MD lab visit, Everlywell (NY-cleared kits), Kora MD, HealthRX, ProvnRx"
+        ],
+        [
+          "New Jersey (NJ)",
+          "Direct-access lab resellers restricted from issuing standing orders in NJ",
+          "Telehealth physician requisition or nearby PA/DE Quest/Labcorp draw site",
+          "Sesame Care physician lab order, Everlywell 360, Kora MD, Arbor Health, Collective"
+        ],
+        [
+          "Rhode Island (RI)",
+          "Direct-access self-order lab panels restricted under state clinical lab law",
+          "Telehealth physician requisition or nearby MA/CT Quest/Labcorp draw site",
+          "Sesame Care MD visit + lab order, Everlywell, Kora MD, HealthRX, ProvnRx"
+        ],
+        [
+          "47 Direct-Access States",
+          "Self-order cash labs legal via reseller physician network",
+          "Direct online order -> Quest Diagnostics or Labcorp walk-in draw",
+          "Ulta Lab Tests ($69 PhenoAge), Vitals Vault ($199 140+), Private MD Labs, Walk-In Lab"
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 Telehealth & Lab Providers Confirmed Open in NY, NJ & RI",
+      "headers": [
+        "Provider",
+        "Category",
+        "Starting Cash Price",
+        "NY/NJ/RI Compliance Mechanism"
+      ],
+      "rows": [
+        [
+          "Sesame Care Labs & MD",
+          "MD Consult + Lab Orders",
+          "$39-$79 consult",
+          "Licensed NY/NJ/RI physician issues individual requisition to Quest/Labcorp"
+        ],
+        [
+          "Kora MD",
+          "GLP-1, Menopause, NAD+",
+          "from $79/mo",
+          "1-on-1 state-licensed clinician across all 50 states"
+        ],
+        [
+          "HealthRX",
+          "Rapamycin, GLP-1, Sermorelin",
+          "$122-$152/mo",
+          "50-state telehealth clinician review and compounding pharmacy fulfillment"
+        ],
+        [
+          "Goprolean",
+          "Metformin & GLP-1",
+          "$25/mo metformin",
+          "All 50 states US MD review with free shipping; HSA/FSA eligible"
+        ],
+        [
+          "ProvnRx",
+          "NAD+, Sermorelin, LDN",
+          "$76-$129/mo",
+          "US telehealth clinician evaluation & shipping including NY/NJ/RI"
+        ],
+        [
+          "OmegaQuant",
+          "Dried Blood Spot (Omega-3)",
+          "$49.95-$99.95",
+          "At-home dried blood spot wellness assay shipped nationwide"
+        ],
+        [
+          "Ulta / Vitals Vault / Private MD",
+          "47-State Direct Bloodwork",
+          "$28-$199",
+          "Direct draw in 47 states (NY/NJ/RI residents may legally draw in CT/PA/DE/MA)"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Do not enter a false billing address on a 47-state direct-access lab reseller: draw centers verify photo ID against the requisition and will refuse specimens drawn inside NY, NJ, or RI.",
+    "Border-metro residents (NYC commuting to CT/PA, NJ commuting to PA/DE, RI commuting to MA) can legally order a 47-state requisition and complete the blood draw across the state line.",
+    "Inside NY, NJ, and RI, a single $49-$69 Sesame Care telehealth visit can order ApoB, Lp(a), CMP, CBC w/ diff, hs-CRP, HbA1c, and fasting insulin on one Quest/Labcorp requisition."
+  ]
+}

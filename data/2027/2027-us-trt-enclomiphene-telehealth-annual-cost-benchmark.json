@@ -1,0 +1,156 @@
+{
+  "report_code": "LR-2027-06",
+  "slug": "2027-us-trt-enclomiphene-telehealth-annual-cost-benchmark",
+  "title": "2027 US TRT & Enclomiphene Telehealth Annual Cost & Lab Benchmark",
+  "subtitle": "All-in 12-month cost analysis of testosterone replacement and enclomiphene clinics (PeterMD, BiltRx, DudeMeds, Gala, Strut, Nu Image, Hone, Maximus) plus mandatory hematocrit/estradiol monitoring.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/trt-baseline-followup-labs",
+  "kpis": [
+    {
+      "label": "Evidence Grade",
+      "value": "G1 / G6",
+      "note": "G1 hypogonadism; G6 anti-aging"
+    },
+    {
+      "label": "Lowest Monthly TRT",
+      "value": "$99/mo",
+      "note": "PeterMD prepay / BiltRx $149"
+    },
+    {
+      "label": "Required Lab Cadence",
+      "value": "3x Year 1",
+      "note": "Baseline, 8-12 wk, 6-12 mo"
+    },
+    {
+      "label": "Critical Safety Markers",
+      "value": "HCT & PSA",
+      "note": "Plus Total/Free T, E2, LH/FSH"
+    }
+  ],
+  "executive_summary": "Online TRT and enclomiphene clinics advertise monthly prices between $89 and $249, but actual 12-month spending diverges sharply depending on whether baseline and follow-up hormone blood panels are bundled or billed out-of-pocket ($120 to $250 per draw). For confirmed hypogonadism, the TRAVERSE trial established cardiovascular non-inferiority (Grade G1); for eugonadal men seeking anti-aging, lifespan benefit remains unproven (Grade G6).",
+  "tables": [
+    {
+      "title": "1. Verified 2027 US TRT & Enclomiphene Telehealth Pricing",
+      "headers": [
+        "Clinic / Lab Option",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "PeterMD Men's TRT",
+          "$99-$139/mo",
+          "Testosterone, consults & supplies (labs extra)",
+          "US telehealth | $99/mo prepay",
+          "47 states"
+        ],
+        [
+          "DudeMeds Injectable TRT",
+          "~$98 / 4 wks",
+          "LegitScript US clinician TRT + supplies",
+          "US telehealth | Lab options",
+          "47 states"
+        ],
+        [
+          "Strut Health Enclomiphene",
+          "$79-$119/mo",
+          "6.25-25 mg, fertility-preserving",
+          "US telehealth | 6-mo T check",
+          "Yes"
+        ],
+        [
+          "BiltRx Injectable TRT",
+          "~$92/mo eff.",
+          "Cypionate + consult + ship",
+          "All 50 states | $130 init lab",
+          "Yes"
+        ],
+        [
+          "Gala TRT (Inj / Gel / Enclo)",
+          "$129/mo",
+          "Meds, video visit, free ship",
+          "49 states (ex-LA) | $50 lab",
+          "Yes"
+        ],
+        [
+          "Nu Image Medical TRT",
+          "$139/mo",
+          "Brand cypionate on 12-mo plan",
+          "All 50 states | Own labs ok",
+          "Yes"
+        ],
+        [
+          "Elevated Health Injectable TRT",
+          "$169/mo all-in",
+          "Meds + follow-up labs + kit",
+          "Clinician draw | $39 credited",
+          "Yes"
+        ],
+        [
+          "Ulta Free & Total Testosterone",
+          "$59.66 net",
+          "Baseline or 12-wk recheck",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ]
+      ]
+    },
+    {
+      "title": "2. Mandatory TRT Monitoring Biomarkers & Annual Cash Lab Cost",
+      "headers": [
+        "Lab Panel / Marker",
+        "Why Clinicians Require It",
+        "Cadence",
+        "2027 Cash Range"
+      ],
+      "rows": [
+        [
+          "Total & Free Testosterone (LC/MS-MS)",
+          "Confirm two morning draws <300 ng/dL before initiating therapy",
+          "Baseline + 8-12 wk + 6 mo",
+          "$45-$85"
+        ],
+        [
+          "CBC with Hematocrit (HCT)",
+          "Detect TRT-induced erythrocytosis (HCT >52-54% requires dose change)",
+          "Every 3-6 months",
+          "$18-$32"
+        ],
+        [
+          "Estradiol (Sensitive LC/MS-MS)",
+          "Evaluate aromatization symptoms without over-suppressing bone density",
+          "Baseline + 8-12 wk",
+          "$39-$65"
+        ],
+        [
+          "LH & FSH (Pre-TRT Only)",
+          "Distinguish primary vs secondary hypogonadism; required for enclomiphene",
+          "Baseline (and enclomiphene F/U)",
+          "$38-$64"
+        ],
+        [
+          "PSA (Men 40+)",
+          "Prostate safety monitoring per Endocrine Society guidelines",
+          "Baseline + 3-6 mo + annual",
+          "$29-$48"
+        ],
+        [
+          "Lipids + ApoB + CMP",
+          "Monitor HDL suppression and liver/kidney safety",
+          "Baseline + annual",
+          "$45-$79"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Never start TRT without two morning (7-10 AM) fasting Total and Free Testosterone draws plus LH/FSH, CBC/hematocrit, estradiol, and PSA.",
+    "Men who wish to preserve fertility should evaluate enclomiphene citrate (SERM preserving endogenous LH/FSH) rather than exogenous testosterone, which suppresses spermatogenesis.",
+    "Clinics that let patients bring external Quest or Labcorp cash-pay labs ($99-$199 at Ulta or Vitals Vault) often save $300 to $500 per year over proprietary clinic lab markups."
+  ]
+}

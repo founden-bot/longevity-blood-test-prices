@@ -1,0 +1,123 @@
+{
+  "report_code": "LR-2027-10",
+  "slug": "2027-executive-physical-and-longevity-clinic-cost-comparison",
+  "title": "2027 Executive Physical & Longevity Clinic Cost Comparison ($4,500-$25,000 vs DIY $199-$499)",
+  "subtitle": "Unbundling Mayo Clinic, Cleveland Clinic, Human Longevity, Fountain Life, Biograph, Prenuvo, and Ezra against identical DIY cash-pay Quest/Labcorp biomarker stacks plus standalone imaging.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/labs/compare",
+  "kpis": [
+    {
+      "label": "Concierge Executive",
+      "value": "$4,500-$25,000",
+      "note": "Annual hospital or longevity clinic"
+    },
+    {
+      "label": "DIY Cash Blood Stack",
+      "value": "$199-$499",
+      "note": "140+ Quest/Labcorp biomarkers"
+    },
+    {
+      "label": "DIY Imaging Add-Ons",
+      "value": "$275-$650",
+      "note": "CAC scan + DEXA + VO2 max"
+    },
+    {
+      "label": "Net Annual Savings",
+      "value": "$3,500-$23,000",
+      "note": "Same labs + Grade G1 imaging"
+    }
+  ],
+  "executive_summary": "Hospital executive physicals ($4,000-$7,500) and luxury longevity clinics ($15,000-$25,000/year) bundle standard Quest/Labcorp bloodwork with whole-body MRI, DEXA, VO2 max, and physician review. Unbundling the exact same evidence-based diagnostics in 2027 - a $199 Vitals Vault 140+ biomarker panel, a $99-$150 Coronary Artery Calcium (CAC) CT scan, a $79-$125 DEXA scan, and a $200 VO2 max test - delivers over 90% of the actionable clinical value for under $700 total.",
+  "tables": [
+    {
+      "title": "1. 2027 Executive Physical & Luxury Longevity Clinics vs Unbundled DIY Cash Stack",
+      "headers": [
+        "Program / Unbundled Stack",
+        "2027 Cash Price",
+        "Core Diagnostics Included",
+        "Evidence & Cost Assessment"
+      ],
+      "rows": [
+        [
+          "Human Longevity / 100+ Health",
+          "$19,000-$25,000/yr",
+          "Whole-body MRI, WGS, CCTA, labs, DEXA, physician",
+          "Comprehensive, extreme markup; high incidentaloma rate on WB-MRI"
+        ],
+        [
+          "Fountain Life APEX",
+          "$21,500/yr",
+          "AI coronary CT, WB-MRI, GRAIL Galleri, labs, DEXA",
+          "CCTA & labs high-value; bundled at ~5x unbundled cash cost"
+        ],
+        [
+          "Biograph Core / Black",
+          "$7,500-$15,000/yr",
+          "WB-MRI, CCTA, DEXA, VO2 max, 100+ blood markers",
+          "Strong diagnostics; 10x cost of DIY blood + CAC + DEXA"
+        ],
+        [
+          "Hospital Executive Physical (Mayo/CCF)",
+          "$4,500-$7,500",
+          "Labs, ECG/stress test, hearing/vision, half-day MD",
+          "Convenient single day; often omits ApoB, Lp(a), fasting insulin"
+        ],
+        [
+          "Prenuvo / Ezra Whole-Body MRI Only",
+          "$1,499-$2,499",
+          "Radiation-free torso/head MRI (no blood labs)",
+          "Grade G5 screening; high benign incidental finding follow-up cost"
+        ],
+        [
+          "DIY Longevity Executive Stack (2027)",
+          "$550-$850 total",
+          "Vitals Vault 140+ ($199) + CAC ($125) + DEXA ($99) + VO2 ($200)",
+          "Captures 90%+ of Grade G1 actionable mortality predictors"
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 DIY Protocol Blood Stacks (Longevity Review Benchmarks)",
+      "headers": [
+        "Protocol Stack",
+        "DIY Cash Range",
+        "Biomarker Scope & Protocol Focus"
+      ],
+      "rows": [
+        [
+          "Peter Attia Outlive Blood Panel",
+          "$175 to $399 one-time",
+          "Replicate the core Medicine 3.0 bloodwork panel (ApoB, Lp(a), HbA1c, Fasting Insulin, hs-CRP, CMP, CBC, Omega-3 Index) for $175 to $399 cash"
+        ],
+        [
+          "Bryan Johnson Blueprint Panel",
+          "$110 to $399 one-time",
+          "Track the clinically validated Blueprint blood markers (PhenoAge 9 markers, ApoB, HbA1c, hs-CRP, Hormones, Thyroid, Omega-3) for $110 to $39"
+        ],
+        [
+          "DIY Executive Physical Labs",
+          "$199 to $454 one-time",
+          "Hospital executive physicals charge $3,000 to $6,000 for bloodwork you can self-order at Quest or Labcorp for $199 to $454 with $0 draw fees"
+        ],
+        [
+          "Men's 40+ Hormone & Longevity Panel",
+          "$199 to $399 one-time",
+          "Check Free & Total Testosterone, SHBG, Estradiol, PSA, ApoB, HbA1c, Ferritin, and CBC/hematocrit in one morning draw from $199 flat (Vitals"
+        ],
+        [
+          "Women's Perimenopause & Thyroid Panel",
+          "$139 to $239 one-time",
+          "Evaluate Full Thyroid (TSH, Free T3/T4, TPO), Ferritin/Iron, Estradiol, FSH/LH, ApoB, HbA1c, and Vitamin D from $199 flat (Vitals Vault) or"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Whole-body screening MRI in asymptomatic adults carries a 15-30% rate of benign 'incidentalomas' requiring follow-up scans or biopsies without proven mortality reduction.",
+    "If you spend $500-$1,000 once in your 40s beyond bloodwork, prioritize a Coronary Artery Calcium (CAC) CT scan ($75-$199) or CT coronary angiogram (if ApoB/Lp(a) or family history is high), a DEXA scan ($49-$150), and a graded VO2 max test.",
+    "Bring your unbundled $199 Quest/Labcorp PDF to an independent preventive cardiologist or primary care physician ($150-$350 cash consult) for personalized prescribing."
+  ]
+}

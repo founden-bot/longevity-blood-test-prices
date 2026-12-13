@@ -1,0 +1,161 @@
+{
+  "report_code": "LR-2027-13",
+  "slug": "2027-cgm-metabolic-insulin-resistance-homa-ir-cost-benchmark",
+  "title": "2027 Continuous Glucose Monitor (CGM) vs HOMA-IR & HbA1c Blood Test Benchmark",
+  "subtitle": "Annual cost and human clinical evidence comparison of OTC/subscription CGMs ($1,068-$2,400/yr) against $45-$78 fasting insulin, HbA1c, and HOMA-IR clinical blood testing.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/cgm-metabolic-bloodwork-cost",
+  "kpis": [
+    {
+      "label": "Blood Panel Grade",
+      "value": "G1",
+      "note": "HbA1c & fasting insulin proven"
+    },
+    {
+      "label": "Non-Diabetic CGM",
+      "value": "G6",
+      "note": "No long-term outcome trials yet"
+    },
+    {
+      "label": "HOMA-IR Cash Lab",
+      "value": "$45-$78",
+      "note": "Fasting insulin + glucose + HbA1c"
+    },
+    {
+      "label": "Annual CGM Cost",
+      "value": "$1,068-$2,400",
+      "note": "Stelo/Lingo $89/mo vs coaching apps"
+    }
+  ],
+  "executive_summary": "Continuous glucose monitors marketed to healthy non-diabetics cost $89 to $200+ per month ($1,068 to $2,400/year), yet glucose levels alone miss early hyperinsulinemia by 5 to 10 years while the pancreas compensates. A $45-$78 fasting insulin + fasting glucose + HbA1c blood draw computes HOMA-IR directly, catching insulin resistance years before HbA1c rises into prediabetes, at less than 7% of the annual cost of continuous CGM wear.",
+  "tables": [
+    {
+      "title": "1. 2027 HOMA-IR Clinical Thresholds & Insulin Resistance Reference",
+      "headers": [
+        "Metabolic Zone",
+        "HOMA-IR Range",
+        "Fasting Insulin",
+        "Clinical Interpretation & Action"
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "Fasting glucose and insulin sit in the most insulin-sensitive clinical band."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Within standard non-diabetic reference ranges; watch upward drift over time with annual fasting insulin and HbA1c."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Signals early hyperinsulinemia that routine fasting glucose alone often misses. Pair with HbA1c and ApoB."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Strongly associated with progressive metabolic dysfunction and elevated cardiometabolic risk. Confirm with repeat fasting labs and clinical follow-up."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Corresponds closely to HOMA-IR < 1.0 and strong clamp-measured insulin sensitivity."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Standard non-diabetic metabolic sensitivity range."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Consistent with insulin resistance and impaired glucose disposal."
+        ],
+        [
+          "",
+          "",
+          "",
+          "Low probability of small dense LDL predominance and hepatic insulin resistance."
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 Metabolic Bloodwork vs CGM Pricing Comparison",
+      "headers": [
+        "Option",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Private MD Labs Fasting Insulin",
+          "$39.10 net",
+          "Quest/Labcorp fasting insulin",
+          "47 states | JUSTIN774",
+          "47 states"
+        ],
+        [
+          "Ulta Cardiometabolic Bundle",
+          "$120.90 net",
+          "ApoB, Lp(a), Lipids, HbA1c, hs-CRP",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "Everlywell At-Home HbA1c",
+          "$49.00 flat",
+          "Finger-prick kit + return mail",
+          "At-home | $0 draw fee",
+          "Yes"
+        ],
+        [
+          "Walk-In Lab Direct Labcorp",
+          "from $28 flat",
+          "Direct Labcorp HbA1c / Glucose",
+          "47 states | $0 draw fee",
+          "47 states"
+        ],
+        [
+          "EverPrime Metformin Telehealth",
+          "$40-$59/mo",
+          "Clinician eval + metformin Rx",
+          "US telehealth (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "OTC CGM (Dexcom Stelo / Abbott Lingo)",
+          "$89/mo ($1,068/yr)",
+          "2x 15-day interstitial glucose sensors/mo",
+          "No Rx needed; useful for 1-month food audit",
+          "All 50"
+        ],
+        [
+          "CGM Coaching Subscriptions (Levels/Nutrisense)",
+          "$199-$299/mo",
+          "Sensors + app scoring + dietitian chat",
+          "$2,388-$3,588/yr; poor value after month 1",
+          "All 50"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Best value metabolic strategy in 2027: run a $45-$78 fasting insulin + glucose + HbA1c blood panel twice per year, and optionally wear ONE 15-day OTC CGM sensor ($49-$89 one-time) to map personal meal spikes.",
+    "HOMA-IR formula: (Fasting Glucose mg/dL x Fasting Insulin uIU/mL) / 405. Longevity clinicians generally target HOMA-IR < 1.5 and fasting insulin < 6 uIU/mL.",
+    "Always fast 10 to 12 hours (water only) and avoid strenuous exercise for 24 hours prior to a fasting insulin draw to prevent acute exercise-induced insulin sensitivity shifts."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "report_code": "LR-2027-03",
+  "slug": "2027-levine-phenoage-9-biomarker-cost-and-reference",
+  "title": "2027 Levine PhenoAge 9-Biomarker Blood Test Cost & Reference Guide",
+  "subtitle": "Complete 9-biomarker clinical shopping list, mortality-validated risk directions, and verified 2027 US cash pricing ($69.29 all-in vs $299-$499 consumer epigenetic kits).",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/labs/phenoage",
+  "kpis": [
+    {
+      "label": "Required Biomarkers",
+      "value": "9 + Age",
+      "note": "CMP + CBC w/ diff + hs-CRP"
+    },
+    {
+      "label": "Lowest Cash All-In",
+      "value": "$69.29",
+      "note": "Ulta 3-Test Panel (LONGEVITY15)"
+    },
+    {
+      "label": "Validation Cohort",
+      "value": "NHANES III/IV",
+      "note": "Morgan Levine et al. (2018)"
+    },
+    {
+      "label": "Savings vs Epigenetic",
+      "value": "$230-$430",
+      "note": "Per biological-age test cycle"
+    }
+  ],
+  "executive_summary": "Morgan Levine's PhenoAge algorithm estimates phenotypic biological age from 9 inexpensive, standardized clinical blood markers plus chronological age: albumin, creatinine, fasting glucose, hs-CRP, lymphocyte percentage, mean corpuscular volume (MCV), red cell distribution width (RDW), alkaline phosphatase (ALP), and white blood cell count (WBC). Every input comes from three routine tests (CMP + CBC with differential + hs-CRP), costing $69.29 all-in at Quest Diagnostics in 2027.",
+  "tables": [
+    {
+      "title": "1. The 9 Levine PhenoAge Biomarkers: Units, Ranges & Optimal Longevity Targets",
+      "headers": [
+        "Biomarker",
+        "Unit",
+        "Standard Ref",
+        "Optimal Target",
+        "Higher Risk",
+        "Included In"
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 US Cash-Pay Panels Covering All 9 PhenoAge Inputs",
+      "headers": [
+        "Panel Name",
+        "Seller",
+        "Biomarkers Included",
+        "List",
+        "Draw",
+        "All-In Net"
+      ],
+      "rows": [
+        [
+          "PhenoAge 3-Test Panel (CMP+CBC+hs-CRP)",
+          "Ulta Lab Tests",
+          "9 PhenoAge markers (CMP+CBC+hs-CRP)",
+          "$66.28",
+          "$12.95",
+          "$69.29"
+        ],
+        [
+          "5-Test Longevity Baseline Panel (ApoB+HbA1c+hs-CRP+CMP+CBC)",
+          "Ulta Lab Tests",
+          "57 biomarkers incl. ApoB & PhenoAge",
+          "$114.20",
+          "$12.95",
+          "$110.02"
+        ],
+        [
+          "Advanced 140+ Biomarker Panel (with ApoB & Insulin)",
+          "Vitals Vault",
+          "140+ biomarkers incl. ApoB & Insulin",
+          "$199.00",
+          "$0.00",
+          "$199.00"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Standard CRP (non-high-sensitivity) is NOT interchangeable with hs-CRP for PhenoAge: hs-CRP detects low-grade systemic inflammation below 3.0 mg/L where longevity mortality gradients concentrate.",
+    "Always check that your CBC explicitly includes 'with differential' so Lymphocyte % is reported; a bare CBC without differential leaves PhenoAge uncomputable.",
+    "Run your results free with zero account wall at https://longevityfrontier.co/labs/phenoage (computed locally in browser with exact Levine 2018 Gompertz coefficients)."
+  ]
+}

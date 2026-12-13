@@ -1,0 +1,142 @@
+{
+  "report_code": "LR-2027-04",
+  "slug": "2027-epigenetic-biological-age-clocks-vs-blood-panels-benchmark",
+  "title": "2027 Epigenetic Biological-Age Clocks vs Routine Blood Panels Benchmark",
+  "subtitle": "Evidence audit and annual cost comparison across TruDiagnostic TruAge, Tally Health, GlycanAge, Elysium Index, Novos Age, and $69.29 Levine PhenoAge clinical blood panels.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/epigenetic-age-vs-blood-tests",
+  "kpis": [
+    {
+      "label": "Evidence Grade",
+      "value": "G3",
+      "note": "Mortality risk predictor, unproven target"
+    },
+    {
+      "label": "Epigenetic Kit Cost",
+      "value": "$229-$499",
+      "note": "Per single saliva/blood-spot test"
+    },
+    {
+      "label": "PhenoAge Blood Cost",
+      "value": "$69.29",
+      "note": "9 actionable clinical markers"
+    },
+    {
+      "label": "Actionability Gap",
+      "value": "High",
+      "note": "Blood panels directly guide Rx/lifestyle"
+    }
+  ],
+  "executive_summary": "Consumer DNA-methylation and glycan biological-age kits cost $229 to $499 per test and return a composite age number or pace-of-aging score (such as DunedinPACE or GrimAge v2). While second- and third-generation epigenetic clocks predict all-cause mortality in large cohorts (Grade G3), no randomized human trial yet proves that lowering a methylation clock score reduces hard clinical events. Routine blood panels deliver both PhenoAge and directly actionable cardiovascular/metabolic biomarkers at one-fifth the cost.",
+  "tables": [
+    {
+      "title": "1. 2027 Consumer Biological-Age Kits vs Clinical Blood Panels",
+      "headers": [
+        "Provider / Test",
+        "2027 Price",
+        "Sample Type",
+        "Age Metric",
+        "Independent Editorial Verdict"
+      ],
+      "rows": [
+        [
+          "Function Health",
+          "$365 a year",
+          "Quest lab draw",
+          "A biological age 'derived from lab tests', tested twice a year.",
+          "At $365 a year Function Health is fair value for a reader who will use both yearly draws and act on the results: every marker our"
+        ],
+        [
+          "Ulta Lab Tests",
+          "From $22.95 a test",
+          "Quest lab draw",
+          "",
+          "Ulta Lab Tests is a long-running reseller: you order online, a physician order is included, and the sample is taken and run by Que"
+        ],
+        [
+          "Tally Health",
+          "Membership",
+          "Cheek swab",
+          "",
+          "Tally makes epigenetic testing as easy as it gets, a cheek swab, but its clock has been validated only by its own scientists, and"
+        ],
+        [
+          "NOVOS Age",
+          "$349 a kit",
+          "Finger-prick blood",
+          "",
+          "NOVOS Age reports DunedinPACE, the best-validated pace-of-aging clock, for $349, or $299 a kit for two or more, which makes it the"
+        ],
+        [
+          "Elysium Index",
+          "$299 a kit",
+          "Saliva",
+          "",
+          "Index gives a tidy report of nine system ages from saliva, but we found no published study showing its scores predict death or dis"
+        ],
+        [
+          "Vitals Vault",
+          "$99 to $399 once",
+          "Quest lab draw",
+          "",
+          "120 to 160+ biomarkers (US)"
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified Order Paths & Annual Retest Costs (2027)",
+      "headers": [
+        "Option",
+        "Net Cost",
+        "Includes",
+        "Availability / Code",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Ulta PhenoAge 3-Test Bundle",
+          "$69.29 net",
+          "CMP + CBC w/ diff + hs-CRP",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "Vitals Vault Essential (120+)",
+          "$99.00 flat",
+          "120+ Quest tests + PhenoAge inputs",
+          "47 states | $0 draw fee",
+          "47 states"
+        ],
+        [
+          "Ulta 5-Test Longevity Baseline",
+          "$110.02 net",
+          "PhenoAge + ApoB + HbA1c",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "OmegaQuant Omega-3 Index",
+          "from $54.95",
+          "CLIA at-home dried blood spot",
+          "All 50 states | $0 fee",
+          "Yes"
+        ],
+        [
+          "Commercial Epigenetic Clock",
+          "$399-$499",
+          "Methylation score, no clinical Rx",
+          "Benchmark (no clinical markers)",
+          "Yes"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "If your annual longevity testing budget is under $300, allocate 100% of it to clinical blood biomarkers (ApoB, Lp(a), HbA1c, fasting insulin, CMP, CBC w/ diff, hs-CRP) before buying a consumer methylation kit.",
+    "When testing epigenetic pace of aging, choose assays validated in peer-reviewed outside cohorts (GrimAge v2 / DunedinPACE via TruDiagnostic) rather than proprietary black-box scores.",
+    "Avoid retesting methylation clocks more often than every 6 to 12 months: technical assay noise of 1 to 2 years exceeds true short-term biological change over 60 to 90 days."
+  ]
+}

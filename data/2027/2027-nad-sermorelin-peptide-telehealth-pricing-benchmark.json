@@ -1,0 +1,191 @@
+{
+  "report_code": "LR-2027-07",
+  "slug": "2027-nad-sermorelin-peptide-telehealth-pricing-benchmark",
+  "title": "2027 NAD+ & Sermorelin Peptide Telehealth Pricing Comparison",
+  "subtitle": "Transparent cash-pay clinic comparison for compounded injectable/nasal NAD+ and sermorelin acetate across ProvnRx, Direct Meds, Eden Health, EverPrime, PeterMD, Kora MD, HealthRX, and Embody.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/nad-plus-telehealth-cost",
+  "kpis": [
+    {
+      "label": "NAD+ Evidence Grade",
+      "value": "G2",
+      "note": "Raises blood NAD+; lifespan unproven"
+    },
+    {
+      "label": "Sermorelin Grade",
+      "value": "G5",
+      "note": "Raises IGF-1; longevity risk unproven"
+    },
+    {
+      "label": "NAD+ Cash Floor",
+      "value": "$90-$129/mo",
+      "note": "ProvnRx 12-mo / Direct Meds / EverPrime"
+    },
+    {
+      "label": "Sermorelin Floor",
+      "value": "$90-$149/mo",
+      "note": "ProvnRx, Eden, PeterMD, HealthRX"
+    }
+  ],
+  "executive_summary": "Compounded injectable NAD+ and growth-hormone secretagogues such as sermorelin have become two of the fastest-growing cash-pay longevity telehealth categories. Pricing varies more than 3x across clinics for nearly identical 503A pharmacy vials ($90/month to $350+/month). Readers should weigh the low clinical evidence ceiling (Grade G2 for NAD+ blood elevation; Grade G5 for sermorelin IGF-1 stimulation, where chronically elevated IGF-1 carries theoretical cancer-promotion trade-offs) before committing to multi-month subscriptions.",
+  "tables": [
+    {
+      "title": "1. Verified 2027 US NAD+ Telehealth Pricing Matrix",
+      "headers": [
+        "Clinic / Protocol",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Term Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "ProvnRx NAD+ Injection",
+          "$90-$129/mo",
+          "Compounded NAD+, consult, free ship",
+          "US telehealth | 12-mo $90/mo",
+          "Yes"
+        ],
+        [
+          "Eden Health NAD+ Injection",
+          "From $119 1st mo",
+          "Clinician review + compounded NAD+ vial",
+          "US telehealth | Online intake",
+          "47 states"
+        ],
+        [
+          "PeterMD NAD+ Injections & Capsules",
+          "Check plan",
+          "Clinician Rx NAD+ inj or oral capsules",
+          "US telehealth | Longevity clinic",
+          "47 states"
+        ],
+        [
+          "DudeMeds NAD+ Anti-Aging",
+          "Check intake",
+          "LegitScript US clinician NAD+ options",
+          "US telehealth | Men's longevity",
+          "47 states"
+        ],
+        [
+          "Nu Image Medical NAD+",
+          "$99-$199/mo",
+          "Compounded NAD+, visit, ship",
+          "All 50 states | 12-mo $99/mo",
+          "Yes"
+        ],
+        [
+          "Direct Meds NAD+ 500 mg",
+          "$99 1st / $199",
+          "500 mg vial, supplies, 2-day ship",
+          "49 states (ex-MS) | No sub",
+          "Yes"
+        ],
+        [
+          "HealthRX Longevity NAD+",
+          "$129/mo",
+          "NAD+ injections on 12-mo plan",
+          "US telehealth | Incl. consult",
+          "Yes"
+        ],
+        [
+          "EverPrime NAD+ (Inj / Spray)",
+          "$99-$161/mo",
+          "Injection or nasal spray option",
+          "US telehealth | Club saves 30-40%",
+          "Yes"
+        ],
+        [
+          "Strut Health NAD+ 1,000 mg",
+          "$199/mo",
+          "1,000 mg vial, consult, shipping",
+          "US telehealth | Flat monthly",
+          "Yes"
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 US Sermorelin & Peptide Telehealth Pricing Matrix",
+      "headers": [
+        "Clinic / Protocol",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Term Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "ProvnRx Sermorelin Injection",
+          "$90-$129/mo",
+          "Compounded vial, consult, free ship",
+          "US telehealth | 12-mo $90/mo",
+          "Yes"
+        ],
+        [
+          "Eden Health Sermorelin Injection",
+          "From $126 1st mo",
+          "US clinician Rx + compounded vial",
+          "US telehealth | Multi-month option",
+          "47 states"
+        ],
+        [
+          "PeterMD Sermorelin Protocol",
+          "Check plan",
+          "Clinician visit + sermorelin shipping",
+          "US telehealth | Longevity clinic",
+          "47 states"
+        ],
+        [
+          "Embody Sermorelin Peptide",
+          "Check plan",
+          "US clinician review + free shipping",
+          "US telehealth | No hidden fees",
+          "47 states"
+        ],
+        [
+          "EverPrime Sermorelin",
+          "$129-$179/mo",
+          "Clinician Rx, supplies, ship",
+          "US telehealth | Club lowers cost",
+          "Yes"
+        ],
+        [
+          "Goprolean Sermorelin",
+          "$192-$195/mo",
+          "US MD consult + 503A ship ($575/3-mo)",
+          "All 50 states | HSA/FSA",
+          "Yes"
+        ],
+        [
+          "WeightCare Sermorelin",
+          "$199 plan",
+          "Clinician eval + shipping",
+          "42 states (ex-AL/AR/CA/HI/KS/MI/MN/MS)",
+          "Yes"
+        ],
+        [
+          "Nu Image Medical Sermorelin",
+          "Multi-mo plans",
+          "Provider consult + Rx shipping",
+          "All 50 states (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "Strut Health Oral Sermorelin",
+          "Oral Rx plan",
+          "Needle-free oral sermorelin",
+          "US telehealth | Consult incl.",
+          "Yes"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Always check baseline and 12-week serum IGF-1 ($45-$68 cash) when taking sermorelin; clinicians aim to avoid pushing IGF-1 above the upper reference quartile for age.",
+    "Oral NR or NMN supplements ($40-$75/month) raise whole-blood NAD+ reliably in human RCTs; injectable NAD+ clinics should justify their higher price with verified mg-per-vial concentration.",
+    "Verify pharmacy licensing (US 503A/503B) and inspect whether advertised monthly prices require a 6- or 12-month upfront commitment."
+  ]
+}

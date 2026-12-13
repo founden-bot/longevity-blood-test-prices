@@ -1,0 +1,137 @@
+{
+  "report_code": "LR-2027-14",
+  "slug": "2027-dexa-vo2max-cac-cardiovascular-screening-cost-guide",
+  "title": "2027 DEXA, VO2 Max & Coronary Artery Calcium (CAC) Screening Cost Guide",
+  "subtitle": "US cash-pay pricing, clinical evidence grades (G1), radiation/accuracy specs, and optimal retest intervals for functional longevity imaging and cardiopulmonary testing.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/labs/vo2-max",
+  "kpis": [
+    {
+      "label": "VO2 Max Evidence",
+      "value": "G1",
+      "note": "Strongest mortality predictor (Mandsager)"
+    },
+    {
+      "label": "CAC CT Cash Cost",
+      "value": "$75-$199",
+      "note": "Non-contrast heart plaque score"
+    },
+    {
+      "label": "DEXA Cash Cost",
+      "value": "$49-$150",
+      "note": "Visceral fat, ALMI muscle & BMD"
+    },
+    {
+      "label": "VO2 Max Lab Cost",
+      "value": "$150-$300",
+      "note": "Indirect calorimetry treadmill/bike"
+    }
+  ],
+  "executive_summary": "Blood tests tell only half the longevity story. Cardiorespiratory fitness (VO2 max), appendicular skeletal muscle mass + visceral adipose tissue (DEXA), and subclinical coronary atherosclerosis (Coronary Artery Calcium CT score) are Grade G1 independent predictors of all-cause mortality. Unlike $2,500 whole-body MRI scans, all three high-signal physical tests combined cost $300 to $650 cash across US metro areas in 2027.",
+  "tables": [
+    {
+      "title": "1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark",
+      "headers": [
+        "Diagnostic Test",
+        "Evidence",
+        "2027 Cash Range",
+        "Key Metrics Measured",
+        "Optimal Retest Cadence"
+      ],
+      "rows": [
+        [
+          "Coronary Artery Calcium (CAC) CT",
+          "G1",
+          "$75-$199",
+          "Agatston calcified coronary plaque score (~1 mSv)",
+          "Once at age 40-45; every 5 yr if 0"
+        ],
+        [
+          "CT Coronary Angiogram (CCTA)",
+          "G1",
+          "$600-$1,500",
+          "Calcified + soft non-calcified plaque & stenosis",
+          "Only if high risk / ApoB / Lp(a) / symptoms"
+        ],
+        [
+          "DEXA Body Composition + BMD",
+          "G1",
+          "$49-$150",
+          "Visceral fat (VAT), lean mass (ALMI), bone T-score",
+          "Baseline + every 12 months (or 6 mo on GLP-1)"
+        ],
+        [
+          "Graded VO2 Max (Metabolic Cart)",
+          "G1",
+          "$150-$300",
+          "Peak O2 uptake (mL/kg/min), Zone 2 lactate/VT1",
+          "Baseline + every 12 months"
+        ],
+        [
+          "Handgrip Dynamometer (Own Device)",
+          "G1",
+          "$25-$45 once",
+          "Isometric peak grip force (kg); frailty predictor",
+          "Quarterly at home"
+        ],
+        [
+          "Home Cuff Blood Pressure (Validated)",
+          "G1",
+          "$45-$85 once",
+          "7-day morning/evening average SBP/DBP (<120/80)",
+          "Monthly 3-day check at home"
+        ],
+        [
+          "Whole-Body Screening MRI (Prenuvo)",
+          "G5",
+          "$1,499-$2,499",
+          "Soft-tissue organ survey (high incidentaloma rate)",
+          "Optional only after G1 basics covered"
+        ]
+      ]
+    },
+    {
+      "title": "2. Paired Blood Biomarkers to Combine With Each Functional Test",
+      "headers": [
+        "Functional Test",
+        "Best Paired Cash Blood Panel",
+        "2027 Lab Cost",
+        "Why Pairing Matters"
+      ],
+      "rows": [
+        [
+          "CAC CT Score ($75-$199)",
+          "ApoB + Lp(a) + hs-CRP + HbA1c",
+          "$85-$125",
+          "CAC = 0 does not rule out soft plaque if ApoB > 100 or Lp(a) > 125 nmol/L"
+        ],
+        [
+          "DEXA Scan ($49-$150)",
+          "Fasting Insulin + Total/Free T + Vitamin D",
+          "$95-$145",
+          "Links visceral fat (VAT) and bone density to insulin & endocrine status"
+        ],
+        [
+          "VO2 Max ($150-$300)",
+          "CBC + Ferritin + Iron/TIBC + TSH",
+          "$55-$95",
+          "Low ferritin (<50 ng/mL) silently caps aerobic ceiling in endurance athletes"
+        ],
+        [
+          "Home BP Monitoring",
+          "CMP (eGFR, Potassium, Sodium) + Cystatin C",
+          "$48-$89",
+          "Detects subclinical renal impact of elevated blood pressure early"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "In the 122,007-patient Cleveland Clinic cohort (Mandsager et al., JAMA Network Open), moving from low to above-average VO2 max reduced all-cause mortality risk more than treating smoking, diabetes, or coronary disease.",
+    "A $100 hospital cash-pay CAC scan requires a quick physician order in most states; many cardiology departments bundle a $99-$149 self-referral Heart Scan promotion directly.",
+    "Track DEXA Visceral Adipose Tissue (VAT < 1.0 lb / < 500 g) and Appendicular Lean Mass Index (ALMI) rather than scale BMI alone, especially during GLP-1 weight loss or after age 50."
+  ]
+}

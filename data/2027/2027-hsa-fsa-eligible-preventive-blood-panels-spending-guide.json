@@ -1,0 +1,141 @@
+{
+  "report_code": "LR-2027-12",
+  "slug": "2027-hsa-fsa-eligible-preventive-blood-panels-spending-guide",
+  "title": "2027 HSA & FSA Eligible Preventive Blood Panels & Longevity Spending Guide",
+  "subtitle": "IRS Section 213(d) eligibility rules for direct-to-consumer bloodwork, itemized superbill receipts, Letter of Medical Necessity (LMN) thresholds, and optimal $100 to $1,000 tax-free lab stacks.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/labs/hsa-fsa-blood-tests",
+  "kpis": [
+    {
+      "label": "Tax Savings",
+      "value": "22%-37%",
+      "note": "Pre-tax HSA/FSA effective discount"
+    },
+    {
+      "label": "Direct Lab Status",
+      "value": "Eligible",
+      "note": "Diagnostic bloodwork per IRS Pub 502"
+    },
+    {
+      "label": "LMN Required?",
+      "value": "Not for Labs",
+      "note": "Diagnostic blood tests need receipt only"
+    },
+    {
+      "label": "Best $199 Spend",
+      "value": "140+ Markers",
+      "note": "Vitals Vault flat + Quest draw included"
+    }
+  ],
+  "executive_summary": "Under IRS Publication 502 and Section 213(d), diagnostic laboratory blood tests ordered through a licensed physician network (including Ulta Lab Tests, Vitals Vault, Private MD Labs, Walk-In Lab, and Everlywell) qualify directly as eligible HSA and FSA medical expenses without requiring a separate Letter of Medical Necessity (LMN). Using pre-tax HSA/FSA dollars reduces effective out-of-pocket blood panel costs by 22% to 37%.",
+  "tables": [
+    {
+      "title": "1. 2027 Tax-Advantaged Longevity Budget Stacks ($100 to $1,000 HSA/FSA)",
+      "headers": [
+        "Annual Budget Tier",
+        "Est. Cash Cost",
+        "Biomarkers & Diagnostics Included",
+        "Recommended Cadence / Seller"
+      ],
+      "rows": [
+        [
+          "",
+          "$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "$",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "2. HSA/FSA Eligibility Verification Matrix for Longevity Diagnostics & Clinics",
+      "headers": [
+        "Expense Category",
+        "HSA/FSA Eligible?",
+        "Documentation Needed",
+        "2027 Tax-Free Notes"
+      ],
+      "rows": [
+        [
+          "Self-Order Blood Panels (Quest/Labcorp)",
+          "Yes (Direct)",
+          "Itemized lab receipt + CPT codes",
+          "Qualifies as diagnostic medical care under IRS Pub 502"
+        ],
+        [
+          "At-Home Blood Kits (Everlywell/OmegaQuant)",
+          "Yes (Direct)",
+          "Itemized order invoice",
+          "Direct HSA/FSA card accepted at checkout on most platforms"
+        ],
+        [
+          "Rx Telehealth (GLP-1, TRT, Metformin, HRT)",
+          "Yes (Direct)",
+          "Clinician Rx + itemized receipt",
+          "Prescription medication & MD consult qualify directly"
+        ],
+        [
+          "Coronary Calcium (CAC) CT Scan",
+          "Yes (Direct)",
+          "Imaging center itemized receipt",
+          "Diagnostic cardiovascular imaging qualifies pre-tax"
+        ],
+        [
+          "DEXA Body Composition Scan",
+          "Often w/ LMN",
+          "Letter of Medical Necessity (LMN)",
+          "Bone mineral density qualifies directly; body-fat scan often needs LMN"
+        ],
+        [
+          "OTC CGM (Stelo / Lingo) & Fitness Trackers",
+          "LMN / Plan-Dep.",
+          "LMN for metabolic/preventive use",
+          "Check plan administrator; non-Rx wearables generally require LMN"
+        ],
+        [
+          "General Longevity Supplements (NMN/Creatine)",
+          "No (Unless LMN)",
+          "Generally ineligible",
+          "IRS excludes general wellness supplements absent diagnosed deficiency"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "If an FSA card declines at checkout due to merchant category coding (MCC), pay with a personal card and submit the itemized PDF receipt with CPT codes (e.g., 82172 for ApoB, 80053 for CMP, 85025 for CBC w/ diff) for reimbursement.",
+    "FSA 'use-it-or-lose-it' balances expire December 31 (or March 15 with a grace period): lab requisitions ordered in December typically remain valid at Quest Diagnostics and Labcorp for 6 months.",
+    "Generate a clean itemized HSA/FSA superbill checklist free at https://longevityfrontier.co/labs/hsa-fsa-blood-tests."
+  ]
+}

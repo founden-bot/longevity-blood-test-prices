@@ -1,0 +1,198 @@
+{
+  "report_code": "LR-2027-05",
+  "slug": "2027-us-glp1-longevity-telehealth-annual-cost-index",
+  "title": "2027 US GLP-1 & Metabolic Longevity Telehealth Annual Cost Index",
+  "subtitle": "Line-by-line 12-month cash cost comparison across 17 verified US GLP-1 telehealth clinics and monitoring lab routes, accounting for membership fees, dose titration, and shipping.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/glp1-longevity-telehealth",
+  "kpis": [
+    {
+      "label": "Clinics Audited",
+      "value": "17",
+      "note": "Verified US telehealth & lab routes"
+    },
+    {
+      "label": "Evidence Grade",
+      "value": "G1",
+      "note": "SELECT 20% MACE reduction in CVD"
+    },
+    {
+      "label": "Lowest 12-Mo Cash",
+      "value": "$907/yr",
+      "note": "Collective ($59/mo + $199/yr)"
+    },
+    {
+      "label": "Flat-Dose Leader",
+      "value": "$89-$199/mo",
+      "note": "Arbor $1,068/yr, Goprolean, Kora MD"
+    }
+  ],
+  "executive_summary": "Headline teaser pricing on US GLP-1 telehealth websites routinely hides steep month-2 dose-titration hikes, mandatory $79-$149/month memberships, and separate lab-work fees. This 2027 benchmark normalizes 17 live US telehealth options to transparent monthly and 12-month all-in cash totals, pairing them with the Grade G1 clinical evidence (SELECT cardiovascular outcome trial) and required metabolic safety bloodwork.",
+  "tables": [
+    {
+      "title": "1. Verified 2027 US GLP-1 Telehealth Pricing & State Coverage Matrix",
+      "headers": [
+        "Clinic / Option",
+        "Net Cash Cost",
+        "What Is Included",
+        "State & Pricing Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Collective GLP-1 Program",
+          "$59/mo + $199/yr",
+          "$907/yr sema, $1,027/yr tirz, any dose",
+          "45 states (ex AL/CA/LA/MS/WA) | HSA/FSA",
+          "Yes"
+        ],
+        [
+          "Arbor Health GLP-1 Program",
+          "From $89/mo",
+          "Sema $89/mo, tirz $119/mo, $0 membership",
+          "US telehealth | No dose hikes | HSA/FSA",
+          "47 states"
+        ],
+        [
+          "Embody Flat-Rate GLP-1",
+          "$49-$99/mo promo",
+          "Weekly sema or tirz, free shipping",
+          "US telehealth | Flat dose pricing",
+          "47 states"
+        ],
+        [
+          "Nu Image Medical GLP-1",
+          "$89/mo (12-mo)",
+          "Sema or tirz, inj or tablet",
+          "US telehealth | $299 monthly",
+          "Yes"
+        ],
+        [
+          "Goprolean GLP-1 Program",
+          "$99/mo (12-mo)",
+          "3-mo $133/mo; tirz $149/mo 12-mo",
+          "All 50 states | HSA/FSA",
+          "Yes"
+        ],
+        [
+          "MEDVi GLP-1 Telehealth",
+          "$179 1st mo",
+          "Sema ~$299/mo refill, tirz $249+/mo",
+          "US telehealth | 500k+ patients",
+          "47 states"
+        ],
+        [
+          "Eden Health GLP-1",
+          "Check plan",
+          "Compounded sema/tirz + MD visits",
+          "US telehealth | Cold shipping",
+          "47 states"
+        ],
+        [
+          "HealthRX GLP-1 Program",
+          "$105/mo (12-mo)",
+          "$39 1st mo, tirz $159/mo",
+          "US telehealth | All-in",
+          "Yes"
+        ],
+        [
+          "Effecty GLP-1 Program",
+          "$130/mo annual",
+          "$95 1st mo, tirz $190/mo",
+          "$0 membership fee",
+          "Yes"
+        ],
+        [
+          "ProvnRx GLP-1 Program",
+          "$143/mo (12-mo)",
+          "3-mo $161/mo; tirz $229/mo 3-mo",
+          "Free expedited ship | FSA/HSA",
+          "Yes"
+        ],
+        [
+          "Strut Health GLP-1",
+          "$149/mo flat",
+          "Inj/oral sema; tirz $219/mo",
+          "US telehealth | Flat dose",
+          "Yes"
+        ],
+        [
+          "Found Compounded GLP-1 Plan",
+          "$169 / 28 days",
+          "Medication incl.; $99 with insurance",
+          "Not in all states | HSA/FSA",
+          "47 states"
+        ]
+      ]
+    },
+    {
+      "title": "2. Additional 2027 GLP-1 Clinics & Baseline Monitoring Bloodwork",
+      "headers": [
+        "Clinic / Lab Option",
+        "Net Cash Cost",
+        "What Is Included",
+        "State & Pricing Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Kora MD GLP-1 Program",
+          "from $179/mo",
+          "Same price every dose + clinician",
+          "All 50 states | No insurance",
+          "Yes"
+        ],
+        [
+          "EverPrime GLP-1 / Microdosing",
+          "$188/mo eff.",
+          "3-mo $564; micro-tirz $119+",
+          "US telehealth | Club incl.",
+          "Yes"
+        ],
+        [
+          "Elevated Health GLP-1",
+          "$196 / $296 mo",
+          "Flat all doses; tirz $259/$359",
+          "All 50 states | $0 fee",
+          "Yes"
+        ],
+        [
+          "WeightCare US GLP-1",
+          "$399 / $499 plan",
+          "Doctor + meds + health coaches",
+          "46 states (ex-AK/HI/LA/MS)",
+          "Yes"
+        ],
+        [
+          "Ulta 5-Test GLP-1 Safety Panel",
+          "$110.02 net",
+          "HbA1c, CMP, ApoB, hs-CRP, CBC",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "Baseline GLP-1 Safety Labs (CMP+Lipase+A1c)",
+          "$75-$149",
+          "Liver/kidney CMP, HbA1c, fasting insulin, lipids",
+          "47 states via Ulta / Vitals Vault",
+          "47 states"
+        ],
+        [
+          "DEXA Body Composition (Lean Mass Audit)",
+          "$49-$150/scan",
+          "Tracks fat vs skeletal muscle loss on GLP-1",
+          "Local imaging / DexaFit / BodySpec",
+          "All 50"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Always check whether dose escalation (from 0.25 mg to 2.4 mg semaglutide or 2.5 mg to 15 mg tirzepatide) triggers a hidden price jump in months 2 to 6.",
+    "Clinicians monitoring longevity patients on GLP-1 agonists prioritize preserving skeletal muscle mass: pair resistance training and 1.6 g/kg protein with baseline and 6-month DEXA + CMP + HbA1c labs.",
+    "Verify whether your chosen clinic operates in all 50 states (including NY, NJ, RI, and CA) before paying a non-refundable intake consultation fee."
+  ]
+}

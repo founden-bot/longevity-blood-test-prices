@@ -1,0 +1,142 @@
+{
+  "report_code": "LR-2027-09",
+  "slug": "2027-womens-menopause-hrt-telehealth-and-hormone-lab-cost-guide",
+  "title": "2027 Women's Menopause & Perimenopause HRT Telehealth + Lab Cost Guide",
+  "subtitle": "2027 US cash pricing for bioidentical estradiol/progesterone telehealth (Kora MD from $79/mo, Sesame Care, BiltRx, Strut Health) plus thyroid, ferritin, bone, and cardiometabolic lab panels.",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/menopause-hrt-labs-cost",
+  "kpis": [
+    {
+      "label": "Evidence Grade",
+      "value": "G1 / G3",
+      "note": "G1 vasomotor & bone within window"
+    },
+    {
+      "label": "Telehealth Floor",
+      "value": "from $79/mo",
+      "note": "Kora MD all 50 states incl. NY/NJ/RI"
+    },
+    {
+      "label": "Core Hormone Panel",
+      "value": "$99-$199",
+      "note": "Estradiol, FSH, TSH, Free T3/T4, Ferritin"
+    },
+    {
+      "label": "State Coverage",
+      "value": "All 50 States",
+      "note": "Kora MD & Sesame Care nationwide"
+    }
+  ],
+  "executive_summary": "Modern evidence (WHI long-term follow-up and ELITE timing hypothesis) supports transdermal estradiol plus micronized progesterone for symptomatic women initiated within 10 years of menopause or under age 60 (Grade G1 for vasomotor symptom relief and fracture/bone density protection). In 2027, cash-pay US menopause telehealth starts at $79/month with nationwide 50-state clinician coverage, while targeted thyroid, ferritin, and lipid/ApoB re-checks protect against the post-menopausal rise in ApoB and insulin resistance.",
+  "tables": [
+    {
+      "title": "1. Verified 2027 US Menopause HRT Telehealth & Hormone Lab Options",
+      "headers": [
+        "Clinic / Lab Option",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Kora MD Menopause & HRT",
+          "from $79/mo",
+          "Personal clinician + hormone delivery",
+          "All 50 states (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "Strut Health Menopause & BHRT",
+          "Cash Rx plan",
+          "Clinician consult + BHRT delivery",
+          "US telehealth | Online intake",
+          "Yes"
+        ],
+        [
+          "BiltRx Women's Hormone Care",
+          "from $99/mo",
+          "Estradiol or progesterone; one-time $50-$161 sign-up (consult, labs if needed); $30 shipping",
+          "All 50 states (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "Vitals Vault Advanced (140+)",
+          "$199.00 flat",
+          "Hormones, Thyroid, Ferritin, ApoB",
+          "47 states | $0 draw fee",
+          "47 states"
+        ],
+        [
+          "Ulta Full Thyroid + TPO Panel",
+          "$97.91 net",
+          "TSH, Free T4, Free T3, TPO",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "Private MD Labs Thyroid Panel",
+          "$68.00 net",
+          "TSH, Free T4, Free T3",
+          "47 states | JUSTIN774",
+          "47 states"
+        ]
+      ]
+    },
+    {
+      "title": "2. Essential Perimenopause & Menopause Bloodwork (Why Clinicians Order Each)",
+      "headers": [
+        "Biomarker / Panel",
+        "Primary Clinical Purpose",
+        "Typical Timing",
+        "2027 Cash Range"
+      ],
+      "rows": [
+        [
+          "TSH + Free T4 + Free T3 + TPO Ab",
+          "Rule out hypothyroidism mimicking fatigue, weight gain, and brain fog",
+          "Baseline + annual",
+          "$49-$89"
+        ],
+        [
+          "ApoB + Lp(a) + Lipid Panel",
+          "Estrogen decline elevates ApoB/LDL-C; re-establish cardiovascular baseline",
+          "Baseline + 6-12 mo",
+          "$65-$105"
+        ],
+        [
+          "Ferritin + CBC + Iron/TIBC",
+          "Detect iron deficiency from heavy perimenopausal bleeding",
+          "Baseline + 3-6 mo",
+          "$32-$58"
+        ],
+        [
+          "Estradiol + FSH + Progesterone",
+          "Confirm menopausal transition when clinically ambiguous (symptoms guide dosing)",
+          "As clinically indicated",
+          "$55-$95"
+        ],
+        [
+          "25-OH Vitamin D + Calcium + DEXA",
+          "Baseline skeletal and bone mineral density protection",
+          "Baseline + 1-2 yr",
+          "$39-$150"
+        ],
+        [
+          "HbA1c + Fasting Insulin (HOMA-IR)",
+          "Catch post-menopausal visceral insulin resistance early",
+          "Baseline + annual",
+          "$45-$78"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Perimenopausal estrogen and progesterone fluctuate wildly day-to-day; NAMS guidelines treat vasomotor symptoms clinically rather than chasing a single spot estradiol blood level.",
+    "Prefer transdermal estradiol patches/gels paired with oral micronized progesterone (for women with an intact uterus) over oral synthetic progestins to minimize VTE clotting risk.",
+    "Every woman entering menopause should re-test ApoB and fasting insulin within 12 months of her final menstrual period, as cardiometabolic risk accelerates sharply after estrogen loss."
+  ]
+}

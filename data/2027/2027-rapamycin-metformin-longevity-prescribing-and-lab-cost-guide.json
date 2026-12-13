@@ -1,0 +1,142 @@
+{
+  "report_code": "LR-2027-08",
+  "slug": "2027-rapamycin-metformin-longevity-prescribing-and-lab-cost-guide",
+  "title": "2027 Rapamycin & Metformin Off-Label Longevity Prescribing & Lab Cost Guide",
+  "subtitle": "Annual cost breakdown for off-label sirolimus (rapamycin) and metformin longevity telehealth prescribing plus required quarterly safety bloodwork (lipids, HbA1c, CBC, CMP, B12, sirolimus trough).",
+  "publisher": "Longevity Review",
+  "license": "CC BY 4.0",
+  "published_date": "2027-01-01",
+  "verified_date": "2026-12-13",
+  "canonical_url": "https://longevityfrontier.co/treatments/rapamycin-lab-monitoring",
+  "kpis": [
+    {
+      "label": "Rapamycin Grade",
+      "value": "G4",
+      "note": "Best mammalian lifespan; early human"
+    },
+    {
+      "label": "Metformin Grade",
+      "value": "G3",
+      "note": "Proven T2D; TAME aging trial pending"
+    },
+    {
+      "label": "Metformin Telehealth",
+      "value": "$25-$57/mo",
+      "note": "Goprolean $25/mo, EverPrime, PeterMD"
+    },
+    {
+      "label": "Rapamycin Telehealth",
+      "value": "$122-$152/mo",
+      "note": "HealthRX + quarterly safety labs"
+    }
+  ],
+  "executive_summary": "Rapamycin (sirolimus) remains the highest-performing pharmacologic lifespan intervention in the NIA Interventions Testing Program (mice, +9% to +26% median lifespan, Grade G4 in humans), while metformin is the most widely prescribed off-label longevity drug despite the TAME trial remaining uncompleted (Grade G3 for non-diabetics). Safe off-label use requires budgeting not just for the prescription, but for quarterly safety monitoring labs (fasting lipids/ApoB, HbA1c, CBC, CMP, and vitamin B12 for metformin; optional sirolimus trough level).",
+  "tables": [
+    {
+      "title": "1. Verified 2027 Rapamycin & Off-Label Longevity Prescribing Options",
+      "headers": [
+        "Clinic / Lab Option",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "HealthRX Longevity (Rapamycin)",
+          "$122-$152/mo",
+          "Clinician eval, Rx, shipping",
+          "US telehealth (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "Ulta 5-Test Safety Baseline",
+          "$110.02 net",
+          "ApoB, HbA1c, hs-CRP, CMP, CBC",
+          "47 states | LONGEVITY15",
+          "47 states"
+        ],
+        [
+          "Private MD Labs CBC + CMP",
+          "$47.60 net",
+          "CBC w/ diff + 14-marker CMP",
+          "47 states | JUSTIN774",
+          "47 states"
+        ],
+        [
+          "Walk-In Lab Standalone ApoB",
+          "$29.00 flat",
+          "Labcorp direct ApoB recheck",
+          "47 states | $0 draw fee",
+          "47 states"
+        ],
+        [
+          "Vitals Vault Advanced (140+)",
+          "$199.00 flat",
+          "140+ markers incl. ApoB, lipids",
+          "47 states | $0 draw fee",
+          "47 states"
+        ]
+      ]
+    },
+    {
+      "title": "2. Verified 2027 Metformin Telehealth & Safety Monitoring Panels",
+      "headers": [
+        "Clinic / Lab Option",
+        "Net Cash Cost",
+        "Includes",
+        "Coverage & Notes",
+        "NY/NJ/RI"
+      ],
+      "rows": [
+        [
+          "Goprolean Metformin Rx",
+          "$25/mo ($75/3-mo)",
+          "US MD review, Rx, free ship",
+          "All 50 states | HSA/FSA",
+          "Yes"
+        ],
+        [
+          "EverPrime Metformin Rx",
+          "$40-$59/mo",
+          "Clinician consult, Rx, delivery",
+          "US telehealth (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "HealthRX Metformin ER",
+          "$107-$134/mo",
+          "12-mo plan $107/mo incl. visits",
+          "US telehealth (incl. NY/NJ/RI)",
+          "Yes"
+        ],
+        [
+          "Private MD Labs HbA1c",
+          "$33.15 net",
+          "Quest/Labcorp venous HbA1c",
+          "47 states | JUSTIN774",
+          "47 states"
+        ],
+        [
+          "Private MD Labs CMP (eGFR)",
+          "$33.15 net",
+          "14-marker kidney & liver safety",
+          "47 states | JUSTIN774",
+          "47 states"
+        ],
+        [
+          "Walk-In Lab Direct Labcorp",
+          "from $28 flat",
+          "Direct Labcorp HbA1c / B12",
+          "47 states | $0 draw fee",
+          "47 states"
+        ]
+      ]
+    }
+  ],
+  "key_takeaways": [
+    "Intermittent low-dose rapamycin can elevate ApoB/LDL-C and fasting glucose (pseudo-diabetes) in a subset of users: always draw baseline and 12-week ApoB, HbA1c, CBC (neutrophils), and CMP.",
+    "Long-term metformin reduces vitamin B12 absorption and may blunt aerobic/hypertrophy adaptations around heavy workouts in older adults (MASTERS trial): monitor B12 and homocysteine annually.",
+    "Generic sirolimus at a local US pharmacy with a physician script often costs $40-$90/quarter, so compare total 12-month cost of concierge longevity clinics vs standard telehealth + local pharmacy fill."
+  ]
+}

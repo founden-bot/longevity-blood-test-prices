@@ -1,0 +1,14 @@
+section,Diagnostic Test,Evidence,2027 Cash Range,Key Metrics Measured,Optimal Retest Cadence
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,Coronary Artery Calcium (CAC) CT,G1,$75-$199,Agatston calcified coronary plaque score (~1 mSv),Once at age 40-45; every 5 yr if 0
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,CT Coronary Angiogram (CCTA),G1,"$600-$1,500",Calcified + soft non-calcified plaque & stenosis,Only if high risk / ApoB / Lp(a) / symptoms
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,DEXA Body Composition + BMD,G1,$49-$150,"Visceral fat (VAT), lean mass (ALMI), bone T-score",Baseline + every 12 months (or 6 mo on GLP-1)
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,Graded VO2 Max (Metabolic Cart),G1,$150-$300,"Peak O2 uptake (mL/kg/min), Zone 2 lactate/VT1",Baseline + every 12 months
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,Handgrip Dynamometer (Own Device),G1,$25-$45 once,Isometric peak grip force (kg); frailty predictor,Quarterly at home
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,Home Cuff Blood Pressure (Validated),G1,$45-$85 once,7-day morning/evening average SBP/DBP (<120/80),Monthly 3-day check at home
+1. 2027 US Cash-Pay Functional & Cardiovascular Screening Benchmark,Whole-Body Screening MRI (Prenuvo),G5,"$1,499-$2,499",Soft-tissue organ survey (high incidentaloma rate),Optional only after G1 basics covered
+
+section,Functional Test,Best Paired Cash Blood Panel,2027 Lab Cost,Why Pairing Matters
+2. Paired Blood Biomarkers to Combine With Each Functional Test,CAC CT Score ($75-$199),ApoB + Lp(a) + hs-CRP + HbA1c,$85-$125,CAC = 0 does not rule out soft plaque if ApoB > 100 or Lp(a) > 125 nmol/L
+2. Paired Blood Biomarkers to Combine With Each Functional Test,DEXA Scan ($49-$150),Fasting Insulin + Total/Free T + Vitamin D,$95-$145,Links visceral fat (VAT) and bone density to insulin & endocrine status
+2. Paired Blood Biomarkers to Combine With Each Functional Test,VO2 Max ($150-$300),CBC + Ferritin + Iron/TIBC + TSH,$55-$95,Low ferritin (<50 ng/mL) silently caps aerobic ceiling in endurance athletes
+2. Paired Blood Biomarkers to Combine With Each Functional Test,Home BP Monitoring,"CMP (eGFR, Potassium, Sodium) + Cystatin C",$48-$89,Detects subclinical renal impact of elevated blood pressure early
