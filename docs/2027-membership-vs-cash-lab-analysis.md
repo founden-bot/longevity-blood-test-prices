@@ -15,7 +15,7 @@ Using verified December 2026 / 2027 US cash-pay list prices and confirmed partne
 
 | Option / Stack | 2027 Net Cost | Biomarker Coverage | Draw Fee & Code | Switcher Guide |
 | --- | --- | --- | --- | --- |
-| Ulta 3-Test Levine PhenoAge Bundle | $69.29 net | All 9 Levine PhenoAge inputs (CMP, CBC w/ diff, hs-CRP) | Code `LONGEVITY15` (incl. $12.95 Quest fee) | [/vs/best-biological-age-and-epigenetic-clock-test-2027](https://longevityfrontier.co/vs/best-biological-age-and-epigenetic-clock-test-2027) |
+| Ulta 3-Test Levine PhenoAge Bundle | $69.29 net | All 9 Levine PhenoAge inputs (CMP, CBC w/ diff, hs-CRP) | Code `LONGEVITY15` (incl. $12.95 Quest fee) | [Biological age test cost](https://longevityfrontier.co/labs/biological-age-tests) |
 | Vitals Vault Essential (120+) | $99.00 flat | 120+ Quest markers (no subscription) | $0 draw fee | [/vs/insidetracker-vs-vitals-vault](https://longevityfrontier.co/vs/insidetracker-vs-vitals-vault) |
 | Ulta 5-Test Longevity Baseline | $110.02 net | 57 markers (ApoB, HbA1c, hs-CRP, CMP, CBC) | Code `LONGEVITY15` (incl. $12.95 Quest fee) | [/vs/function-health-vs-ulta-lab-tests](https://longevityfrontier.co/vs/function-health-vs-ulta-lab-tests) |
 | Ulta Cardiometabolic ApoB + Lp(a) | $120.90 net | ApoB, Lp(a), Lipid Panel, HbA1c, hs-CRP | Code `LONGEVITY15` (incl. $12.95 Quest fee) | [/vs/apob-lpa-cash-test-comparison](https://longevityfrontier.co/vs/apob-lpa-cash-test-comparison) |
