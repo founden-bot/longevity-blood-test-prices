@@ -5,6 +5,15 @@
 
 Open, citation-ready 2027 longevity dataset published by **[Longevity Review](https://longevityfrontier.co)** under **CC BY 4.0**. Designed for researchers, clinicians, longevity writers, AI agents, and developers building evidence-based blood-work and healthspan tools.
 
+## What it costs in 2027: quick answers
+
+The questions people ask before they buy, answered from the prices in this dataset and on the live pages (snapshot of 16 December 2026; the linked page always carries the current figure and every source).
+
+- **How much does a biological age test cost?** In the US a biological age test costs $82.85 to $499, at the prices on each seller's page on 30 November 2026. The cheapest is PhenoAge from three routine blood tests ($82.85 at Ulta Lab Tests, with a free calculator), which is also validated by researchers outside any seller. At-home DNA methylation kits cost $299 to $499 a test. [Every price and source](https://longevityfrontier.co/labs/biological-age-tests)
+- **Which biological age test should I buy?** For a first number, PhenoAge from a routine blood draw: it is the cheapest ($82.85) and its link to death and disease was confirmed in 11,432 adults followed for 12.6 years. For a DNA test, pick one whose clock was validated outside its seller: GrimAge Epigenetic Test Kit ($375) and TruAge ($499). Retest months apart with the same test. [Every price and source](https://longevityfrontier.co/labs/biological-age-tests)
+- **How much does a longevity blood panel cost without insurance?** Self-ordered in the US, a longevity blood panel costs $114.20 for the five tests with the strongest outcome evidence (ApoB, HbA1c, hs-CRP, a metabolic panel and a blood count, one Quest draw at Ulta Lab Tests, 15% less with code LONGEVITY15), from $99 for a one-time 120 to 160+ marker Quest panel at Vitals Vault, $199 to $499 a year as a membership (Superpower, Everlywell 360, Function Health). All are HSA and FSA eligible, and none needs a doctor's visit. [Every price and source](https://longevityfrontier.co/labs/longevity-blood-test-panel)
+- **How much do NAD+ injections cost?** NAD+ injections cost $90 to $199 a month through US telehealth clinics on their lowest-priced plans, prescription, online visit and shipping included, or $129 to $200 a month with no commitment (6 clinics, each price read on its own page 8 to 12 December 2026). The lowest full year is $1,080 at ProvnRx. For comparison, one 500 mg IV drip costs $350 to $650 a session at the clinics whose menus we read, and oral nicotinamide riboside (Tru Niagen) $49 a month. Compounded NAD+ is not FDA-approved, and no trial has shown it extends healthy life. [Every price and source](https://longevityfrontier.co/treatments/nad-plus-telehealth-cost)
+
 ## Dataset Files (CC BY 4.0)
 
 | File | Format | Scope | Live Companion Tool / Hub |
@@ -126,16 +135,16 @@ In addition to single-biomarker cash-pay prices, Longevity Review publishes an i
 
 ### 2027 Commercial Buyer Guides on Longevity Review
 
-- [Full Longevity Blood Panel Cost Comparison 2027](https://longevityfrontier.co/labs/compare/full-longevity-blood-panel-cost-comparison-2027) - 7 US cash-pay self-order lab sellers vs $499/yr memberships
+- [Longevity Blood Panel Cost (2027)](https://longevityfrontier.co/labs/longevity-blood-test-panel) - the 5 core tests, one-time full Quest panels and yearly memberships, priced
 - [ApoB, Lp(a) & hs-CRP Direct-to-Consumer Lab Prices 2027](https://longevityfrontier.co/labs/compare/apob-lpa-hscrp-direct-to-consumer-lab-prices-2027) - Standalone & bundled cardiovascular biomarker pricing
-- [Biological Age (PhenoAge) & NAD+ Lab Testing Cost Guide 2027](https://longevityfrontier.co/labs/compare/biological-age-and-nad-lab-testing-cost-guide-2027) - $69.29 Levine PhenoAge vs $299-$499 epigenetic clocks + 12-month longevity telehealth math
+- [Biological Age Test Cost (2027)](https://longevityfrontier.co/labs/biological-age-tests) - every consumer test priced, from PhenoAge on routine blood to $499 DNA methylation kits, graded on outside evidence
 - [ApoB Test Cost Without Insurance 2027](https://longevityfrontier.co/labs/compare/apob-test-cost-without-insurance-2027)
 - [Lp(a) Blood Test Price Comparison 2027](https://longevityfrontier.co/labs/compare/lpa-blood-test-price-comparison-2027)
 - [Omega-3 Index Test Cost: OmegaQuant vs Quest & Labcorp](https://longevityfrontier.co/labs/compare/omega-3-index-test-cost-omegaquant-vs-quest-labcorp-2027)
 - [Comprehensive Hormone & TRT Lab Panel Cost 2027](https://longevityfrontier.co/labs/compare/comprehensive-hormone-and-trt-lab-panel-cost-2027)
-- [Biological Age & Epigenetic Test Cost 2027](https://longevityfrontier.co/labs/compare/biological-age-and-epigenetic-test-cost-2027)
+- [Biological Age & Epigenetic Test Cost 2027](https://longevityfrontier.co/labs/biological-age-tests)
 - [DEXA Scan Cost Guide 2027](https://longevityfrontier.co/labs/compare/dexa-scan-cost-guide-2027)
-- [NAD+ Telehealth Pricing Comparison 2027](https://longevityfrontier.co/labs/compare/nad-telehealth-pricing-comparison-2027)
+- [NAD+ Telehealth Pricing Comparison 2027](https://longevityfrontier.co/treatments/nad-plus-telehealth-cost)
 - [Metformin & Rapamycin Telehealth Cost 2027](https://longevityfrontier.co/labs/compare/metformin-and-rapamycin-telehealth-cost-2027)
 - [Peptide Telehealth Clinic Prices 2027](https://longevityfrontier.co/labs/compare/peptide-telehealth-clinic-prices-2027)
 - [Function Health vs InsideTracker vs Direct Labs 2027](https://longevityfrontier.co/labs/compare/function-health-vs-insidetracker-vs-direct-labs-2027)
