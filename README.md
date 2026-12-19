@@ -1,5 +1,14 @@
 # Longevity Review Open Dataset (2027): US Blood-Test Prices, Optimal Ranges, Protocols & Clinical Calculators
 
+## January 2027 Update (62 Tracked Providers · MCP v2.12.0)
+
+- **[January 2027 Longevity Blood Panel, Biological Age & Telehealth Benchmark](docs/january-2027-longevity-buyer-benchmark.md)** ([JSON](data/january-2027-benchmark.json))
+- **Live Interactive Checklist**: [January 2027 Longevity Blood Test Checklist](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=jan2027-readme) | [Biological Age Tests ($66.28 to $499)](https://longevityfrontier.co/labs/biological-age-tests?utm_source=github&utm_medium=referral&utm_campaign=jan2027-readme) | [2027 Telehealth & Peptide Hub](https://longevityfrontier.co/treatments?utm_source=github&utm_medium=referral&utm_campaign=jan2027-readme)
+- **Zero-Auth Remote MCP Server (v2.12.0, 25 tools)**: `https://longevityfrontier.co/api/mcp` | **Claude Connector (7 read-only tools)**: `https://longevityfrontier.co/api/mcp/claude`
+
+---
+
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24819271-blue.svg)](https://zenodo.org/records/24819271)
 
