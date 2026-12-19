@@ -11,6 +11,8 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24819271-blue.svg)](https://zenodo.org/records/24819271)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-longevity-blood-test-prices-1574c5cf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-longevity-blood-test-prices-1574c5cf)
+
 
 Open, citation-ready 2027 longevity dataset published by **[Longevity Review](https://longevityfrontier.co)** under **CC BY 4.0**. Designed for researchers, clinicians, longevity writers, AI agents, and developers building evidence-based blood-work and healthspan tools.
 
