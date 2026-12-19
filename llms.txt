@@ -23,3 +23,4 @@
 - CERN Zenodo DOI: https://doi.org/10.5281/zenodo.25409271
 - OpenML Dataset #48348: https://www.openml.org/d/48348
 - Internet Archive: https://archive.org/details/longevity-review-january-2027-62-provider-benchmark
+- Hugging Face Dataset: https://huggingface.co/datasets/longevityreview/january-2027-longevity-blood-panel-telehealth-benchmark
