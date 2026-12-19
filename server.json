@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.longevityfrontier/longevity-review",
   "title": "Longevity Review",
-  "description": "2027 US & UK longevity blood-panel, bio-age & clinic price optimizer (62 providers) + PhenoAge & G1-G7 tools.",
+  "description": "2027 longevity blood-panel, bio-age & clinic price optimizer (62 providers) + PhenoAge & G1-G7.",
   "version": "2.12.0",
   "websiteUrl": "https://longevityfrontier.co",
   "repository": {
