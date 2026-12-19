@@ -1,0 +1,25 @@
+# Longevity Review: January 2027 62-Provider Benchmark & Open Data Mirror
+
+> Open CC BY 4.0 benchmark of January 2027 cash-pay US and UK longevity blood panels, biological-age tests, peptides, and telehealth clinics across 62 tracked providers, published by Longevity Review (https://longevityfrontier.co).
+
+## Primary Live Site & Machine Endpoints
+- Live AI Index (llms.txt): https://longevityfrontier.co/llms.txt
+- Full Evidence & Pricing Corpus (llms-full.txt): https://longevityfrontier.co/llms-full.txt
+- Live JSON Price Index: https://longevityfrontier.co/data/longevity-prices.json
+- Live Markdown Price Index: https://longevityfrontier.co/data/longevity-prices.md
+- Remote MCP Server (v2.12.0, 25 tools, zero auth): https://longevityfrontier.co/api/mcp
+- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers/co.longevityfrontier%2Flongevity-review/versions
+- OpenAPI 3.1 Spec: https://longevityfrontier.co/openapi.json
+
+## January 2027 Buyer Shortlists
+- January 2027 Blood Test Checklist: https://longevityfrontier.co/labs/new-year-blood-test-checklist
+- 62-Provider Cash-Pay Blood Test Comparison: https://longevityfrontier.co/labs/compare
+- Biological Age Test Cost & Clinical Validation ($66.28-$499): https://longevityfrontier.co/labs/biological-age-tests
+- 12 Longevity Telehealth, Peptide & Rx Cash-Price Guides: https://longevityfrontier.co/treatments
+- 50-State Lab Access Checker (incl. NY/NJ/RI rules): https://longevityfrontier.co/tools/state-lab-access-checker
+- Free Levine PhenoAge Calculator: https://longevityfrontier.co/labs/phenoage
+
+## Archival Mirrors (CC BY 4.0)
+- CERN Zenodo DOI: https://doi.org/10.5281/zenodo.25409271
+- OpenML Dataset #48348: https://www.openml.org/d/48348
+- Internet Archive: https://archive.org/details/longevity-review-january-2027-62-provider-benchmark
