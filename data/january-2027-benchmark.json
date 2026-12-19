@@ -1,0 +1,50 @@
+{
+  "title": "January 2027 Longevity Blood Panel, Biological Age & Telehealth Cost Benchmark",
+  "publisher": "Longevity Review",
+  "website": "https://longevityfrontier.co",
+  "updated_at": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "tracked_providers_count": 62,
+  "mcp_server": {
+    "url": "https://longevityfrontier.co/api/mcp",
+    "claude_connector_url": "https://longevityfrontier.co/api/mcp/claude",
+    "version": "2.12.0",
+    "tools_count": 25,
+    "auth": "none"
+  },
+  "flagship_pages": {
+    "january_checklist": "https://longevityfrontier.co/labs/new-year-blood-test-checklist",
+    "longevity_blood_panel": "https://longevityfrontier.co/labs/longevity-blood-test-panel",
+    "biological_age_tests": "https://longevityfrontier.co/labs/biological-age-tests",
+    "cost_calculator": "https://longevityfrontier.co/labs/cost-calculator",
+    "treatments_hub": "https://longevityfrontier.co/treatments",
+    "glp1_telehealth": "https://longevityfrontier.co/treatments/glp1-longevity-telehealth",
+    "nad_telehealth": "https://longevityfrontier.co/treatments/nad-plus-telehealth-cost",
+    "sermorelin_telehealth": "https://longevityfrontier.co/treatments/sermorelin-peptide-telehealth",
+    "trt_telehealth": "https://longevityfrontier.co/treatments/trt-baseline-followup-labs",
+    "menopause_hrt": "https://longevityfrontier.co/treatments/menopause-hrt-labs-cost",
+    "verified_codes": "https://longevityfrontier.co/codes",
+    "llms_txt": "https://longevityfrontier.co/llms.txt"
+  },
+  "verified_benchmarks_usd": {
+    "phenoage_3_test_blood_panel": 66.28,
+    "five_test_longevity_baseline_list": 114.2,
+    "vitals_vault_essential_120_plus": 99.0,
+    "vitals_vault_advanced_140_plus_apob": 199.0,
+    "vitals_vault_max_160_plus_lpa": 399.0,
+    "everlywell_360_annual": 399.0,
+    "grimage_dna_clock": 375.0,
+    "generation_lab_systemage_net_code_justin": 494.0,
+    "trudiagnostic_truage": 499.0,
+    "nad_injections_monthly_min": 90.0,
+    "nad_injections_lowest_12mo": 1080.0,
+    "sermorelin_monthly_range": [
+      129.0,
+      179.0
+    ],
+    "glp1_telehealth_monthly_min": 89.0,
+    "enclomiphene_monthly_min": 79.0,
+    "injectable_trt_monthly_min": 92.0,
+    "menopause_hrt_monthly_min": 99.0
+  }
+}
