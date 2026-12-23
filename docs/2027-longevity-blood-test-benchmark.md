@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # 2027 US Longevity Blood Test Price Benchmark (CC BY 4.0)
 
 Published by **[Longevity Review](https://longevityfrontier.co)** | Interactive tool: **[2027 Longevity Blood Panel Builder](https://longevityfrontier.co/labs/panel-builder)** | Free MCP Server **`v1.1.0`**: `https://longevityfrontier.co/api/mcp` (`co.longevityfrontier/longevity-review`).

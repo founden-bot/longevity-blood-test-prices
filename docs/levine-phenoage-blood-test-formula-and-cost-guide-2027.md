@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # Levine PhenoAge Biological Age Calculator: The Exact 9 Routine Blood Markers, Formula & $69.29 Lab Route
 
 *Published by [Longevity Review](https://longevityfrontier.co) | Free calculator: [Levine PhenoAge Calculator](https://longevityfrontier.co/labs/phenoage) | Embeddable widget: [longevityfrontier.co/embed](https://longevityfrontier.co/embed) | MCP server: `https://longevityfrontier.co/api/mcp`*

@@ -1,0 +1,911 @@
+test_id,test,full_name,seller,lab,price_usd,order_fee_usd,total_one_test_usd,smallest_order_usd,not_sold_in,read_on,source,page
+apob,ApoB,Apolipoprotein B,GoodLabs,Quest,12,12,24,,,2026-12-23,https://goodlabs.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,GoodLabs,Labcorp,24,12,36,,,2026-12-23,https://goodlabs.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,GoodLabs,BioReference,26,12,38,,,2026-12-23,https://goodlabs.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Mito Health,Quest,11.34,15,26.34,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/apolipoprotein-b-apo-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Own Your Labs,Labcorp,21.5,6,27.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/053fa95b-6263-4f4c-8780-0ee4ca08a284,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,JustLabs,Quest,16.5,18,34.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,CalaDX,Quest,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/apob,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/apob,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,CalaDX,BioReference,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/apob,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,TestWell,Quest,28.49,6,34.49,,RI,2026-12-23,https://www.test-well.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,TestWell,Labcorp,39.99,6,45.99,,RI,2026-12-23,https://www.test-well.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,TestWell,BioReference,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Ulta Lab Tests,Quest,36.95,12.95,49.9,,NY NJ HI RI,2026-12-22,https://www.ultalabtests.com/test/apolipoprotein-b-test,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Vitals Vault,Quest,32.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/apolipoprotein-b,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Everlywell,Quest,50,15,65,,NY NJ RI,2026-12-23,https://www.everlywell.com/products/apolipoprotein-b-apob/,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/apob-test,https://longevityfrontier.co/labs/tests/apob
+apob,ApoB,Apolipoprotein B,Private MD Labs,Quest,120,0,120,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/apob-test,https://longevityfrontier.co/labs/tests/apob
+lpa,Lp(a),Lipoprotein(a),GoodLabs,Quest,20,12,32,,,2026-12-23,https://goodlabs.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),GoodLabs,Labcorp,16,12,28,,,2026-12-23,https://goodlabs.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),GoodLabs,BioReference,16,12,28,,,2026-12-23,https://goodlabs.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Mito Health,Quest,16.24,15,31.24,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/lipoprotein-a-lp-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Own Your Labs,Labcorp,44,6,50,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/667ec387-dcbf-44f2-971a-1f2a8f6117b1,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),JustLabs,Quest,20.4,18,38.4,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),CalaDX,Quest,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/lpa,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),CalaDX,Labcorp,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/lpa,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),CalaDX,BioReference,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/lpa,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),TestWell,Quest,32.39,6,38.39,,RI,2026-12-23,https://www.test-well.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),TestWell,Labcorp,34.99,6,40.99,,RI,2026-12-23,https://www.test-well.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),TestWell,BioReference,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Ulta Lab Tests,Quest,38.95,12.95,51.9,,NY NJ HI RI,2026-12-04,https://www.ultalabtests.com/test/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Vitals Vault,Quest,34.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Quest Health,Quest,45,6,51,,AZ HI,2026-12-23,https://www.questhealth.com/product/lipoprotein-a-lpa-test/34604M.html,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/lipoprotein-a-test,https://longevityfrontier.co/labs/tests/lpa
+lpa,Lp(a),Lipoprotein(a),Private MD Labs,Quest,61,0,61,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/cardio-iq-lipoprotein-a,https://longevityfrontier.co/labs/tests/lpa
+lipid-panel,Lipid panel,Cholesterol and triglycerides,GoodLabs,Quest,8,12,20,,,2026-12-23,https://goodlabs.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,GoodLabs,Labcorp,15,12,27,,,2026-12-23,https://goodlabs.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,GoodLabs,BioReference,10,12,22,,,2026-12-23,https://goodlabs.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Mito Health,Quest,7.42,15,22.42,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Own Your Labs,Labcorp,12.5,6,18.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/33ffd11e-64ae-44bc-9be1-3b22ebb43474,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,JustLabs,Quest,7.9,18,25.9,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,CalaDX,Quest,23,0,23,,HI RI,2026-12-23,https://caladx.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,CalaDX,Labcorp,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,CalaDX,BioReference,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,TestWell,Quest,19.89,6,25.89,,RI,2026-12-23,https://www.test-well.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,TestWell,Labcorp,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,TestWell,BioReference,27.99,6,33.99,,RI,2026-12-23,https://www.test-well.com/tests/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-22,https://www.ultalabtests.com/test/lipid-panel-test,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Vitals Vault,Quest,19.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/lipid-panel-cardio-iq,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Quest Health,Quest,59,6,65,,AZ HI,2026-12-23,https://www.questhealth.com/product/cholesterol-lipid-panel/94355M.html,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/cholesterol-test-lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+lipid-panel,Lipid panel,Cholesterol and triglycerides,Private MD Labs,Quest,64,0,64,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/lipid-panel,https://longevityfrontier.co/labs/tests/lipid-panel
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,GoodLabs,Quest,9,12,21,,,2026-12-23,https://goodlabs.com/tests/high-sensitivity-c-reactive-protein-hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,GoodLabs,Labcorp,13,12,25,,,2026-12-23,https://goodlabs.com/tests/high-sensitivity-c-reactive-protein-hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,GoodLabs,BioReference,16,12,28,,,2026-12-23,https://goodlabs.com/tests/high-sensitivity-c-reactive-protein-hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Mito Health,Quest,8.32,15,23.32,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/c-reactive-protein-high-sensitivity-hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Own Your Labs,Labcorp,33,6,39,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/9c04444f-bbd1-484c-837c-f951980b03d3,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,JustLabs,Quest,13.5,18,31.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,CalaDX,Quest,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/hscrp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,CalaDX,Labcorp,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/hscrp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,CalaDX,BioReference,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/hscrp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,TestWell,Quest,25.49,6,31.49,,RI,2026-12-23,https://www.test-well.com/tests/hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,TestWell,Labcorp,34.99,6,40.99,,RI,2026-12-23,https://www.test-well.com/tests/hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,TestWell,BioReference,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Ulta Lab Tests,Quest,36.95,12.95,49.9,,NY NJ HI RI,2026-12-22,https://www.ultalabtests.com/test/hs-crp-test,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Vitals Vault,Quest,26.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/hs-crp,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Everlywell,Quest,56,15,71,,NY NJ RI,2026-12-23,https://www.everlywell.com/products/hs-crp/,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Quest Health,Quest,65,6,71,,AZ HI,2026-12-23,https://www.questhealth.com/product/hscrp-test-for-inflammation-marker/10124M.html,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/inflammation-hs-crp-test,https://longevityfrontier.co/labs/tests/hs-crp
+hs-crp,hs-CRP,High-sensitivity C-reactive protein,Private MD Labs,Quest,73,0,73,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/c-reactive-protein-crp-high-sensitivity-cardiac-risk-assessment,https://longevityfrontier.co/labs/tests/hs-crp
+homocysteine,Homocysteine,Homocysteine,GoodLabs,Quest,13,12,25,,,2026-12-23,https://goodlabs.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,GoodLabs,Labcorp,20,12,32,,,2026-12-23,https://goodlabs.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,GoodLabs,BioReference,29,12,41,,,2026-12-23,https://goodlabs.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Mito Health,Quest,12.7,15,27.7,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Own Your Labs,Labcorp,59.5,6,65.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/82b1044d-91fc-42d0-9aee-244b3864d50f,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,JustLabs,Quest,23,18,41,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,CalaDX,Quest,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,CalaDX,Labcorp,34,0,34,,HI RI,2026-12-23,https://caladx.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,CalaDX,BioReference,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,TestWell,Quest,27.99,6,33.99,,RI,2026-12-23,https://www.test-well.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,TestWell,Labcorp,28.99,6,34.99,,RI,2026-12-23,https://www.test-well.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,TestWell,BioReference,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Ulta Lab Tests,Quest,36.95,12.95,49.9,,NY NJ HI RI,2026-12-22,https://www.ultalabtests.com/test/homocysteine-test,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Vitals Vault,Quest,35.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/homocysteine,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Quest Health,Quest,75,6,81,,AZ HI,2026-12-23,https://www.questhealth.com/product/homocysteine-test/31789M.html,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/homocysteine-test,https://longevityfrontier.co/labs/homocysteine-test
+homocysteine,Homocysteine,Homocysteine,Private MD Labs,Quest,80,0,80,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/homocysteine-cardiovascular,https://longevityfrontier.co/labs/homocysteine-test
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,GoodLabs,Quest,19,12,31,,,2026-12-23,https://goodlabs.com/tests/apolipoprotein-a-1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,GoodLabs,Labcorp,25,12,37,,,2026-12-23,https://goodlabs.com/tests/apolipoprotein-a-1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,Mito Health,Quest,18.15,15,33.15,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/apolipoprotein-a-1-apo-a-1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,Own Your Labs,Labcorp,22.8,6,28.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/56a4a773-beff-42ec-8f97-68972038b820,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,CalaDX,Quest,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,CalaDX,BioReference,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,TestWell,Quest,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,TestWell,Labcorp,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,Vitals Vault,Quest,34.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+apolipoprotein-a1,ApoA1,Apolipoprotein A1,Private MD Labs,Quest,113,0,113,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/apolipoprotein-a1,https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,GoodLabs,Quest,36,12,48,,,2026-12-23,https://goodlabs.com/tests/lp-pla2-activity,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,GoodLabs,Labcorp,52,12,64,,,2026-12-23,https://goodlabs.com/tests/lp-pla2-activity,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,Mito Health,Quest,35.7,15,50.7,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/lipoprotein-associated-phospholipase-a2-lp-pla2-activity,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,Own Your Labs,Labcorp,76.4,6,82.4,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/8ac5f3f3-d103-4792-965a-0cad5205ef28,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,CalaDX,Quest,51,0,51,,HI RI,2026-12-23,https://caladx.com/tests/lp-pla2,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,CalaDX,Labcorp,66,0,66,,HI RI,2026-12-23,https://caladx.com/tests/lp-pla2,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,CalaDX,BioReference,36,0,36,,HI RI,2026-12-23,https://caladx.com/tests/lp-pla2,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,TestWell,Quest,54.99,6,60.99,,RI,2026-12-23,https://www.test-well.com/tests/lp-pla2-test,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,TestWell,Labcorp,64.99,6,70.99,,RI,2026-12-23,https://www.test-well.com/tests/lp-pla2-test,https://longevityfrontier.co/labs/tests/lp-pla2
+lp-pla2,Lp-PLA2,Lp-PLA2 activity,Private MD Labs,Quest,153,0,153,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/lp-pla2-activity6,https://longevityfrontier.co/labs/tests/lp-pla2
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),GoodLabs,Quest,42,12,54,,,2026-12-23,https://goodlabs.com/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),GoodLabs,BioReference,60,12,72,,,2026-12-23,https://goodlabs.com/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),Mito Health,Quest,42.34,15,57.34,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/oxidized-ldl-oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),Own Your Labs,Labcorp,70,6,76,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/3bb8076f-0da6-4af1-8b4f-1b7dba5f5867,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),JustLabs,Quest,30,18,48,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),CalaDX,Quest,57,0,57,,HI RI,2026-12-23,https://caladx.com/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),CalaDX,Labcorp,55,0,55,,HI RI,2026-12-23,https://caladx.com/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),CalaDX,BioReference,97,0,97,,HI RI,2026-12-23,https://caladx.com/tests/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),TestWell,Quest,42.99,6,48.99,,RI,2026-12-23,https://www.test-well.com/tests/oxidized-ldl-test,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),TestWell,Labcorp,42.99,6,48.99,,RI,2026-12-23,https://www.test-well.com/tests/oxidized-ldl-test,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),Vitals Vault,Quest,59.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/oxidized-ldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+oxidized-ldl,Oxidized LDL,Oxidized LDL (oxLDL),Private MD Labs,Quest,225,0,225,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/oxldl,https://longevityfrontier.co/labs/tests/oxidized-ldl
+tmao,TMAO,Trimethylamine N-oxide,GoodLabs,Quest,30,12,42,,,2026-12-23,https://goodlabs.com/tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,GoodLabs,Labcorp,32,12,44,,,2026-12-23,https://goodlabs.com/tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,Mito Health,Quest,30.24,15,45.24,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/trimethylamine-n-oxide-tmao,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,CalaDX,Quest,45,0,45,,HI RI,2026-12-23,https://caladx.com/tests/tmao,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,CalaDX,Labcorp,45,0,45,,HI RI,2026-12-23,https://caladx.com/tests/tmao,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,CalaDX,BioReference,85,0,85,,HI RI,2026-12-23,https://caladx.com/tests/tmao,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,TestWell,Quest,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,TestWell,Labcorp,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,TestWell,BioReference,84.99,6,90.99,,RI,2026-12-23,https://www.test-well.com/tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,Vitals Vault,Quest,52.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+tmao,TMAO,Trimethylamine N-oxide,Private MD Labs,Quest,225,0,225,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/tmao-trimethylamine-n-oxide,https://longevityfrontier.co/labs/tests/tmao
+fibrinogen,Fibrinogen,Fibrinogen activity,GoodLabs,Quest,10,12,22,,,2026-12-23,https://goodlabs.com/tests/fibrinogen,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,Mito Health,Quest,9.79,15,24.79,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/fibrinogen-activity,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,JustLabs,Quest,18,18,36,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/fibrinogen,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,CalaDX,Quest,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/fibrinogen,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,CalaDX,Labcorp,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/fibrinogen,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,CalaDX,BioReference,39,0,39,,HI RI,2026-12-23,https://caladx.com/tests/fibrinogen,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,TestWell,Quest,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/fibrinogen-test,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,TestWell,Labcorp,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/fibrinogen-test,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,TestWell,BioReference,30.99,6,36.99,,RI,2026-12-23,https://www.test-well.com/tests/fibrinogen-test,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,Vitals Vault,Quest,27.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/fibrinogen-activity-clauss,https://longevityfrontier.co/labs/tests/fibrinogen
+fibrinogen,Fibrinogen,Fibrinogen activity,Private MD Labs,Quest,55,0,55,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/fibrinogen-activity,https://longevityfrontier.co/labs/tests/fibrinogen
+hba1c,HbA1c,Hemoglobin A1c,GoodLabs,Quest,4,12,16,,,2026-12-23,https://goodlabs.com/tests/hemoglobin-a1c-hba1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,GoodLabs,Labcorp,10,12,22,,,2026-12-23,https://goodlabs.com/tests/hemoglobin-a1c-hba1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,GoodLabs,BioReference,16,12,28,,,2026-12-23,https://goodlabs.com/tests/hemoglobin-a1c-hba1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Mito Health,Quest,4.01,15,19.01,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/hemoglobin-a1c-with-reflex-to-1-5-anhydroglucitol-1-5-ag,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Own Your Labs,Labcorp,11,6,17,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/3a5d7e9e-aa62-4d5a-a8b4-ff60c692e312,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,JustLabs,Quest,6.8,18,24.8,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/hemoglobin-a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,CalaDX,Quest,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,CalaDX,Labcorp,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,CalaDX,BioReference,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,TestWell,Quest,18.79,6,24.79,,RI,2026-12-23,https://www.test-well.com/tests/hemoglobin-a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,TestWell,Labcorp,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/hemoglobin-a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,TestWell,BioReference,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/hemoglobin-a1c,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-06,https://www.ultalabtests.com/test/a1c-test,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Vitals Vault,Quest,19.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/hemoglobin-a1c-with-eag,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Quest Health,Quest,39,6,45,,AZ HI,2026-12-23,https://www.questhealth.com/product/hemoglobin-a1c-hba1c-test/496M.html,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Labcorp OnDemand,Labcorp,39,0,39,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/diabetes-risk-hbA1c-test,https://longevityfrontier.co/labs/tests/hba1c
+hba1c,HbA1c,Hemoglobin A1c,Private MD Labs,Quest,39,0,39,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/hemoglobin-hgb-a1c,https://longevityfrontier.co/labs/tests/hba1c
+fasting-insulin,Insulin,Fasting insulin,GoodLabs,Quest,4,12,16,,,2026-12-23,https://goodlabs.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,GoodLabs,Labcorp,14,12,26,,,2026-12-23,https://goodlabs.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,GoodLabs,BioReference,18,12,30,,,2026-12-23,https://goodlabs.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,Mito Health,Quest,3.41,15,18.41,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,Own Your Labs,Labcorp,18,6,24,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/e4fcb39f-11e4-4575-a0a0-c9344894d14e,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,JustLabs,Quest,10,18,28,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/insulin-fasting,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,CalaDX,Quest,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,CalaDX,Labcorp,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,CalaDX,BioReference,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,TestWell,Quest,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/insulin-fasting,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,TestWell,Labcorp,23.99,6,29.99,,RI,2026-12-23,https://www.test-well.com/tests/insulin-fasting,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,TestWell,BioReference,23.99,6,29.99,,RI,2026-12-23,https://www.test-well.com/tests/insulin-fasting,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,Ulta Lab Tests,Quest,27.95,12.95,40.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/insulin-test,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,Vitals Vault,Quest,24.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/insulin,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-insulin,Insulin,Fasting insulin,Private MD Labs,Quest,58,0,58,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/insulin-fasting,https://longevityfrontier.co/labs/tests/fasting-insulin
+fasting-glucose,Glucose,Fasting glucose,GoodLabs,BioReference,8,12,20,,,2026-12-23,https://goodlabs.com/tests/glucose,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,Mito Health,Quest,2.92,15,17.92,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/glucose,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,JustLabs,Quest,6,18,24,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/glucose-fasting,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,CalaDX,Quest,18,0,18,,HI RI,2026-12-23,https://caladx.com/tests/glucose,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,CalaDX,Labcorp,18,0,18,,HI RI,2026-12-23,https://caladx.com/tests/glucose,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,CalaDX,BioReference,16,0,16,,HI RI,2026-12-23,https://caladx.com/tests/glucose,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,TestWell,Quest,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/glucose-fasting,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,TestWell,BioReference,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/glucose-fasting,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,Labcorp OnDemand,Labcorp,39,0,39,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/fasting-glucose-test,https://longevityfrontier.co/labs/tests/fasting-glucose
+fasting-glucose,Glucose,Fasting glucose,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/glucose-serum,https://longevityfrontier.co/labs/tests/fasting-glucose
+uric-acid,Uric acid,Uric acid,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,GoodLabs,Labcorp,6,12,18,,,2026-12-23,https://goodlabs.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,GoodLabs,BioReference,8,12,20,,,2026-12-23,https://goodlabs.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Mito Health,Quest,4.12,15,19.12,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/uric-acid-serum,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Own Your Labs,Labcorp,10.7,6,16.7,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/f1716a1c-a7f7-4ac8-90c6-29450dbe5fd4,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,JustLabs,Quest,5,18,23,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,CalaDX,Labcorp,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,CalaDX,BioReference,17,0,17,,HI RI,2026-12-23,https://caladx.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,TestWell,Quest,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,TestWell,Labcorp,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,TestWell,BioReference,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Vitals Vault,Quest,14.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/uric-acid,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Quest Health,Quest,42,6,48,,AZ HI,2026-12-23,https://www.questhealth.com/product/gout-uric-acid-test/905M.html,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/uric-acid-test,https://longevityfrontier.co/labs/uric-acid-test
+uric-acid,Uric acid,Uric acid,Private MD Labs,Quest,39,0,39,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/uric-acid-serum-gout-test,https://longevityfrontier.co/labs/uric-acid-test
+c-peptide,C-peptide,C-peptide,GoodLabs,Quest,18,12,30,,,2026-12-23,https://goodlabs.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,GoodLabs,Labcorp,25,12,37,,,2026-12-23,https://goodlabs.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,GoodLabs,BioReference,34,12,46,,,2026-12-23,https://goodlabs.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,Mito Health,Quest,18.15,15,33.15,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,Own Your Labs,Labcorp,59.4,6,65.4,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/fbf07883-9bf1-40c0-8305-7c59b943c4e1,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,JustLabs,Quest,16,18,34,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,CalaDX,Quest,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,CalaDX,BioReference,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,TestWell,Labcorp,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/c-peptide-test,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,TestWell,BioReference,39.99,6,45.99,,RI,2026-12-23,https://www.test-well.com/tests/c-peptide-test,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,Vitals Vault,Quest,47.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/c-peptide,https://longevityfrontier.co/labs/tests/c-peptide
+c-peptide,C-peptide,C-peptide,Private MD Labs,Quest,105,0,105,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/c-peptide-serum,https://longevityfrontier.co/labs/tests/c-peptide
+cmp,CMP,Comprehensive metabolic panel,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/comprehensive-metabolic-panel-cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,GoodLabs,Labcorp,12,12,24,,,2026-12-23,https://goodlabs.com/tests/comprehensive-metabolic-panel-cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,GoodLabs,BioReference,17,12,29,,,2026-12-23,https://goodlabs.com/tests/comprehensive-metabolic-panel-cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Mito Health,Quest,4.99,15,19.99,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/comprehensive-metabolic-panel-cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Own Your Labs,Labcorp,12.5,6,18.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/0ff7bca6-cfbc-49d9-bc93-40f6f7059dec,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,JustLabs,Quest,8.5,18,26.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,CalaDX,Labcorp,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,CalaDX,BioReference,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,TestWell,Quest,20.49,6,26.49,,RI,2026-12-23,https://www.test-well.com/tests/comprehensive-metabolic-panel,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,TestWell,Labcorp,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/comprehensive-metabolic-panel,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,TestWell,BioReference,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/comprehensive-metabolic-panel,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-06,https://www.ultalabtests.com/test/comprehensive-metabolic-panel-test-cmp,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Vitals Vault,Quest,15.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/comprehensive-metabolic-panel,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Quest Health,Quest,49,6,55,,AZ HI,2026-12-23,https://www.questhealth.com/product/comprehensive-metabolic-panel-cmp/10231M.html,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/comprehensive-metabolic-panel,https://longevityfrontier.co/labs/tests/cmp
+cmp,CMP,Comprehensive metabolic panel,Private MD Labs,Quest,49,0,49,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/comprehensive-metabolic-profile-includes-egfr,https://longevityfrontier.co/labs/tests/cmp
+cbc-with-differential,CBC,Complete blood count with differential,GoodLabs,Quest,4,12,16,,,2026-12-23,https://goodlabs.com/tests/complete-blood-count-cbc-with-differential-platelet,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,GoodLabs,Labcorp,9,12,21,,,2026-12-23,https://goodlabs.com/tests/complete-blood-count-cbc-with-differential-platelet,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,GoodLabs,BioReference,6,12,18,,,2026-12-23,https://goodlabs.com/tests/complete-blood-count-cbc-with-differential-platelet,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Mito Health,Quest,3.78,15,18.78,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/complete-blood-count-cbc-with-differential-and-platelet-count,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Own Your Labs,Labcorp,10.5,6,16.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/48d5a0d1-4810-4ae4-b1b9-c5cc93526692,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,JustLabs,Quest,5.7,18,23.7,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/cbc-diff,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,CalaDX,Quest,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/cbc,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,CalaDX,Labcorp,22,0,22,,HI RI,2026-12-23,https://caladx.com/tests/cbc,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,CalaDX,BioReference,15,0,15,,HI RI,2026-12-23,https://caladx.com/tests/cbc,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,TestWell,Quest,17.69,6,23.69,,RI,2026-12-23,https://www.test-well.com/tests/cbc-with-differential,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,TestWell,Labcorp,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/cbc-with-differential,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,TestWell,BioReference,18.99,6,24.99,,RI,2026-12-23,https://www.test-well.com/tests/cbc-with-differential,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-06,https://www.ultalabtests.com/test/complete-blood-count-with-differential-and-platelets-cbc-test,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Vitals Vault,Quest,14.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/cbc-includes-differential-and-platelets,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Quest Health,Quest,29,6,35,,AZ HI,2026-12-23,https://www.questhealth.com/product/complete-blood-count-cbc/6399M.html,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Labcorp OnDemand,Labcorp,29,0,29,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/complete-blood-count,https://longevityfrontier.co/labs/tests/cbc-with-differential
+cbc-with-differential,CBC,Complete blood count with differential,Private MD Labs,Quest,39,0,39,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/complete-blood-count-cbc-includes-differential-and-platelets,https://longevityfrontier.co/labs/tests/cbc-with-differential
+hepatic-liver-panel,Liver panel,Hepatic function panel,GoodLabs,Quest,4,12,16,,,2026-12-23,https://goodlabs.com/tests/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,GoodLabs,BioReference,11,12,23,,,2026-12-23,https://goodlabs.com/tests/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,Mito Health,Quest,3.83,15,18.83,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,Own Your Labs,Labcorp,11.4,6,17.4,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/5b8eba78-7da1-4bb4-9727-03d9efd06211,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,JustLabs,Quest,6.5,18,24.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/hepatic-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,TestWell,Quest,18.49,6,24.49,,RI,2026-12-23,https://www.test-well.com/tests/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,TestWell,Labcorp,20.99,6,26.99,,RI,2026-12-23,https://www.test-well.com/tests/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,TestWell,BioReference,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/hepatic-function-panel,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,Ulta Lab Tests,Quest,20.95,12.95,33.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/hepatic-function-panel-test,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,Vitals Vault,Quest,14.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/hepatic-function-panel-test,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+hepatic-liver-panel,Liver panel,Hepatic function panel,Private MD Labs,Quest,57,0,57,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/liver-function-profile,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+ggt,GGT,Gamma-glutamyl transferase,GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/gamma-glutamyl-transferase-ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,GoodLabs,Labcorp,7,12,19,,,2026-12-23,https://goodlabs.com/tests/gamma-glutamyl-transferase-ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,GoodLabs,BioReference,8,12,20,,,2026-12-23,https://goodlabs.com/tests/gamma-glutamyl-transferase-ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Mito Health,Quest,4.2,15,19.2,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/gamma-glutamyl-transferase-ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Own Your Labs,Labcorp,10.7,6,16.7,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/a8661966-0e0c-461f-b481-ccdd928d00ac,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,JustLabs,Quest,5,18,23,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,CalaDX,Labcorp,22,0,22,,HI RI,2026-12-23,https://caladx.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,CalaDX,BioReference,18,0,18,,HI RI,2026-12-23,https://caladx.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,TestWell,Quest,19.99,6,25.99,,RI,2026-12-23,https://www.test-well.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,TestWell,Labcorp,20.99,6,26.99,,RI,2026-12-23,https://www.test-well.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,TestWell,BioReference,20.99,6,26.99,,RI,2026-12-23,https://www.test-well.com/tests/ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Ulta Lab Tests,Quest,23.95,12.95,36.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/ggt-test,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Vitals Vault,Quest,14.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/gamma-glutamyl-transferase-ggt,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/ggt-test,https://longevityfrontier.co/labs/tests/ggt
+ggt,GGT,Gamma-glutamyl transferase,Private MD Labs,Quest,56,0,56,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/gamma-glutamyl-transpeptidase-ggt,https://longevityfrontier.co/labs/tests/ggt
+cystatin-c,Cystatin C,Cystatin C with eGFR,GoodLabs,Quest,30,12,42,,,2026-12-23,https://goodlabs.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,GoodLabs,Labcorp,21,12,33,,,2026-12-23,https://goodlabs.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,GoodLabs,BioReference,18,12,30,,,2026-12-23,https://goodlabs.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,Mito Health,Quest,21.02,15,36.02,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/cystatin-c-with-estimated-glomerular-filtration-rate-egfr,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,Own Your Labs,Labcorp,60.7,6,66.7,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/22e05755-3ce1-4fdf-9baf-439d8afeb419,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,JustLabs,Quest,35,18,53,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,CalaDX,Quest,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,CalaDX,Labcorp,34,0,34,,HI RI,2026-12-23,https://caladx.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,CalaDX,BioReference,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,TestWell,Quest,36.99,6,42.99,,RI,2026-12-23,https://www.test-well.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,TestWell,Labcorp,36.99,6,42.99,,RI,2026-12-23,https://www.test-well.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,TestWell,BioReference,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,Ulta Lab Tests,Quest,67.95,12.95,80.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/cystatin-c-test-with-egfr,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,Vitals Vault,Quest,63.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/cystatin-c-with-glomerular-filtration-rate-estimated-egfr,https://longevityfrontier.co/labs/tests/cystatin-c
+cystatin-c,Cystatin C,Cystatin C with eGFR,Private MD Labs,Quest,340,0,340,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/cystatin-c,https://longevityfrontier.co/labs/tests/cystatin-c
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,GoodLabs,Quest,11,12,23,,,2026-12-23,https://goodlabs.com/tests/albumin-creatinine-ratio-random-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,GoodLabs,Labcorp,12,12,24,,,2026-12-23,https://goodlabs.com/tests/albumin-creatinine-ratio-random-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,GoodLabs,BioReference,16,12,28,,,2026-12-23,https://goodlabs.com/tests/albumin-creatinine-ratio-random-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Mito Health,Quest,11.51,15,26.51,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/albumin-creatinine-ratio-acr-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Own Your Labs,Labcorp,25,6,31,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/0c4d402e-635e-4bd7-ad8b-606217970e39,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,JustLabs,Quest,18,18,36,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/urine-albumin-creatinine-ratio,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,CalaDX,Quest,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/uacr,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,CalaDX,Labcorp,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/uacr,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,CalaDX,BioReference,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/uacr,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,TestWell,Quest,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/microalbumin-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,TestWell,Labcorp,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/microalbumin-urine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Ulta Lab Tests,Quest,44.95,12.95,57.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/albumin-random-urine-test-with-creatinine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Vitals Vault,Quest,33.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/albumin-random-urine-with-creatinine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/albumin-creatinine-ratio-acr-test,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+uacr-kidney-urine,uACR,Urine albumin-to-creatinine ratio,Private MD Labs,Quest,77,0,77,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/microalbumin-random-urine-with-creatinine,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+creatine-kinase,CK,"Creatine kinase, total",GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/creatine-kinase-ck-total,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",Mito Health,Quest,5.34,15,20.34,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/creatine-kinase-ck-total,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",CalaDX,Quest,21,0,21,,HI RI,2026-12-23,https://caladx.com/tests/creatine-kinase,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",CalaDX,Labcorp,21,0,21,,HI RI,2026-12-23,https://caladx.com/tests/creatine-kinase,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",CalaDX,BioReference,18,0,18,,HI RI,2026-12-23,https://caladx.com/tests/creatine-kinase,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",TestWell,Quest,18.99,6,24.99,,RI,2026-12-23,https://www.test-well.com/tests/creatine-kinase-test,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",TestWell,Labcorp,18.99,6,24.99,,RI,2026-12-23,https://www.test-well.com/tests/creatine-kinase-test,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",TestWell,BioReference,19.99,6,25.99,,RI,2026-12-23,https://www.test-well.com/tests/creatine-kinase-test,https://longevityfrontier.co/labs/tests/creatine-kinase
+creatine-kinase,CK,"Creatine kinase, total",Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/creatine-kinase-ck-total-serum,https://longevityfrontier.co/labs/tests/creatine-kinase
+lipase,Lipase,Lipase,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,GoodLabs,Labcorp,8,12,20,,,2026-12-23,https://goodlabs.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,Mito Health,Quest,4.48,15,19.48,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,Own Your Labs,Labcorp,65.5,6,71.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/a4041c60-bd18-4bb4-8ceb-ebabcf3f788e,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,JustLabs,Quest,8,18,26,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,CalaDX,Quest,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,CalaDX,Labcorp,32,0,32,,HI RI,2026-12-23,https://caladx.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,CalaDX,BioReference,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,TestWell,Quest,19.99,6,25.99,,RI,2026-12-23,https://www.test-well.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,TestWell,Labcorp,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,TestWell,BioReference,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,Vitals Vault,Quest,23.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/lipase,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,Labcorp OnDemand,Labcorp,39,0,39,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/lipase-test,https://longevityfrontier.co/labs/tests/lipase
+lipase,Lipase,Lipase,Private MD Labs,Quest,74,0,74,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/lipase-serum,https://longevityfrontier.co/labs/tests/lipase
+leptin,Leptin,Leptin,GoodLabs,Quest,23,12,35,,,2026-12-23,https://goodlabs.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Mito Health,Quest,19.59,15,34.59,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Own Your Labs,Labcorp,75,6,81,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/4a73c88d-50d4-496d-8864-a0a212de8841,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,JustLabs,Quest,23,18,41,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,CalaDX,Quest,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,CalaDX,Labcorp,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,CalaDX,BioReference,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,TestWell,Quest,34.99,6,40.99,,RI,2026-12-23,https://www.test-well.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,TestWell,Labcorp,36.99,6,42.99,,RI,2026-12-23,https://www.test-well.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,TestWell,BioReference,36.99,6,42.99,,RI,2026-12-23,https://www.test-well.com/tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Vitals Vault,Quest,61.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/leptin,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Quest Health,Quest,69,6,75,,AZ HI,2026-12-23,https://www.questhealth.com/product/leptin-weight-regulation-test/90367M.html,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/leptin-test,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Private MD Labs,Quest,132,0,132,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/leptin-serum,https://longevityfrontier.co/labs/tests/leptin
+ferritin,Ferritin,Ferritin,GoodLabs,Quest,9,12,21,,,2026-12-23,https://goodlabs.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,GoodLabs,Labcorp,15,12,27,,,2026-12-23,https://goodlabs.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,GoodLabs,BioReference,22,12,34,,,2026-12-23,https://goodlabs.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Mito Health,Quest,8.19,15,23.19,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Own Your Labs,Labcorp,18.8,6,24.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/6a71a1c3-db1a-4414-8266-c1daf3361cb5,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,JustLabs,Quest,9.5,18,27.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,CalaDX,Quest,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,CalaDX,Labcorp,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,CalaDX,BioReference,31,0,31,,HI RI,2026-12-23,https://caladx.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,TestWell,Quest,21.49,6,27.49,,RI,2026-12-23,https://www.test-well.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,TestWell,Labcorp,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,TestWell,BioReference,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/ferritin-test,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Vitals Vault,Quest,18.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/ferritin,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/ferritin-test,https://longevityfrontier.co/labs/tests/ferritin
+ferritin,Ferritin,Ferritin,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/iron-storage-test-ferritin,https://longevityfrontier.co/labs/tests/ferritin
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,GoodLabs,Quest,7,12,19,,,2026-12-23,https://goodlabs.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,GoodLabs,Labcorp,17,12,29,,,2026-12-23,https://goodlabs.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,GoodLabs,BioReference,17,12,29,,,2026-12-23,https://goodlabs.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,Mito Health,Quest,6.88,15,21.88,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/iron-total-and-total-iron-binding-capacity,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,Own Your Labs,Labcorp,21.5,6,27.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/28286d23-5281-4d72-ab69-d58fb2c9c73b,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,JustLabs,Quest,9,18,27,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/iron-total-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,TestWell,Quest,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,TestWell,Labcorp,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,TestWell,BioReference,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/iron-and-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+iron-tibc,Iron + TIBC,Serum iron and iron-binding capacity,Private MD Labs,Quest,73,0,73,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/iron-serum-w-tibc,https://longevityfrontier.co/labs/tests/iron-tibc
+vitamin-d,Vitamin D,25-hydroxy vitamin D,GoodLabs,Quest,14,12,26,,,2026-12-23,https://goodlabs.com/tests/vitamin-d-25-hydroxy,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,GoodLabs,Labcorp,33,12,45,,,2026-12-23,https://goodlabs.com/tests/vitamin-d-25-hydroxy,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,GoodLabs,BioReference,47,12,59,,,2026-12-23,https://goodlabs.com/tests/vitamin-d-25-hydroxy,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Mito Health,Quest,13.61,15,28.61,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/vitamin-d-25-hydroxy-calcidiol,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Own Your Labs,Labcorp,55.8,6,61.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/815c6175-2e8b-411f-9d53-4cb0d1032c45,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,JustLabs,Quest,23.5,18,41.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,CalaDX,Quest,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,CalaDX,Labcorp,47,0,47,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,CalaDX,BioReference,55,0,55,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,TestWell,Quest,35.49,6,41.49,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,TestWell,Labcorp,41.99,6,47.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,TestWell,BioReference,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Ulta Lab Tests,Quest,46.95,12.95,59.9,,NY NJ HI RI,2026-12-06,https://www.ultalabtests.com/test/vitamin-d-25-hydroxy-total-test,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Vitals Vault,Quest,41.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/vitamin-d-25-hydroxy-total-immunoassay,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Quest Health,Quest,75,6,81,,AZ HI,2026-12-23,https://www.questhealth.com/product/vitamin-d-test/17306M.html,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Labcorp OnDemand,Labcorp,99,0,99,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/vitamin-d-test,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-d,Vitamin D,25-hydroxy vitamin D,Private MD Labs,Quest,100,0,100,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/vitamin-d,https://longevityfrontier.co/labs/tests/vitamin-d
+vitamin-b12,Vitamin B12,Vitamin B12,GoodLabs,Quest,10,12,22,,,2026-12-23,https://goodlabs.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,GoodLabs,Labcorp,17,12,29,,,2026-12-23,https://goodlabs.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,GoodLabs,BioReference,19,12,31,,,2026-12-23,https://goodlabs.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Mito Health,Quest,9.79,15,24.79,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/vitamin-b12-cobalamin,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Own Your Labs,Labcorp,25,6,31,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/dd022e8a-efda-4871-b274-ec001f2b78d2,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,JustLabs,Quest,8,18,26,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,CalaDX,Quest,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,CalaDX,Labcorp,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,CalaDX,BioReference,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,TestWell,Quest,19.99,6,25.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,TestWell,Labcorp,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,TestWell,BioReference,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Ulta Lab Tests,Quest,28.95,12.95,41.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/vitamin-b12-test,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Vitals Vault,Quest,27.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/vitamin-b12-cobalamin,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Quest Health,Quest,49,6,55,,AZ HI,2026-12-23,https://www.questhealth.com/product/vitamin-b12-test/927M.html,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/vitamin-b12-test,https://longevityfrontier.co/labs/tests/vitamin-b12
+vitamin-b12,Vitamin B12,Vitamin B12,Private MD Labs,Quest,49,0,49,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/vitamin-b12,https://longevityfrontier.co/labs/tests/vitamin-b12
+folate,Folate,Serum folate,GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,GoodLabs,Labcorp,17,12,29,,,2026-12-23,https://goodlabs.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,GoodLabs,BioReference,19,12,31,,,2026-12-23,https://goodlabs.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,Mito Health,Quest,5.3,15,20.3,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/folate-folic-acid,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,Own Your Labs,Labcorp,18,6,24,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/9ae436a5-a1a0-428f-98d4-258b59e9d746,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,JustLabs,Quest,8.5,18,26.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/folate-serum,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,CalaDX,Quest,21,0,21,,HI RI,2026-12-23,https://caladx.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,CalaDX,Labcorp,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,CalaDX,BioReference,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,TestWell,Quest,20.49,6,26.49,,RI,2026-12-23,https://www.test-well.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,TestWell,Labcorp,33.99,6,39.99,,RI,2026-12-23,https://www.test-well.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,TestWell,BioReference,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/folate,https://longevityfrontier.co/labs/tests/folate
+folate,Folate,Serum folate,Private MD Labs,Quest,54,0,54,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/folate-folic-acid,https://longevityfrontier.co/labs/tests/folate
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,GoodLabs,Quest,13,12,25,,,2026-12-23,https://goodlabs.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,GoodLabs,Labcorp,8,12,20,,,2026-12-23,https://goodlabs.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,GoodLabs,BioReference,20,12,32,,,2026-12-23,https://goodlabs.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,Mito Health,Quest,7.62,15,22.62,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,Own Your Labs,Labcorp,46.5,6,52.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/f05cc470-c933-4e0a-9b27-0e9e062ec090,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,JustLabs,Quest,13.5,18,31.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,CalaDX,Quest,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,CalaDX,Labcorp,21,0,21,,HI RI,2026-12-23,https://caladx.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,CalaDX,BioReference,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,TestWell,Quest,25.49,6,31.49,,RI,2026-12-23,https://www.test-well.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,TestWell,Labcorp,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,Vitals Vault,Quest,29.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+magnesium-rbc,Magnesium RBC,Red-cell magnesium,Private MD Labs,Quest,96,0,96,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/magnesium-rbc,https://longevityfrontier.co/labs/tests/magnesium-rbc
+zinc,Zinc,Serum zinc,GoodLabs,Quest,11,12,23,,,2026-12-23,https://goodlabs.com/tests/zinc-serum-or-plasma,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,GoodLabs,Labcorp,13,12,25,,,2026-12-23,https://goodlabs.com/tests/zinc-serum-or-plasma,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,GoodLabs,BioReference,14,12,26,,,2026-12-23,https://goodlabs.com/tests/zinc-serum-or-plasma,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Mito Health,Quest,10.21,15,25.21,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Own Your Labs,Labcorp,194.3,6,200.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/e05ec752-78e9-4294-b216-314402da7ebd,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,JustLabs,Quest,20,18,38,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,CalaDX,Quest,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,CalaDX,Labcorp,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,CalaDX,BioReference,22,0,22,,HI RI,2026-12-23,https://caladx.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,TestWell,Quest,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,TestWell,Labcorp,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,TestWell,BioReference,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/zinc,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Vitals Vault,Quest,45.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/zinc-blood,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Quest Health,Quest,59,6,65,,AZ HI,2026-12-23,https://www.questhealth.com/product/zinc-test/945M.html,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/zinc-test,https://longevityfrontier.co/labs/tests/zinc
+zinc,Zinc,Serum zinc,Private MD Labs,Quest,77,0,77,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/zinc,https://longevityfrontier.co/labs/tests/zinc
+copper,Copper,Serum or plasma copper,GoodLabs,Quest,18,12,30,,,2026-12-23,https://goodlabs.com/tests/copper-serum-or-plasma,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,GoodLabs,Labcorp,14,12,26,,,2026-12-23,https://goodlabs.com/tests/copper-serum-or-plasma,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,GoodLabs,BioReference,27,12,39,,,2026-12-23,https://goodlabs.com/tests/copper-serum-or-plasma,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,Mito Health,Quest,14.09,15,29.09,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,JustLabs,Quest,18,18,36,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,CalaDX,Quest,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,CalaDX,Labcorp,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,CalaDX,BioReference,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,TestWell,Quest,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,TestWell,Labcorp,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,TestWell,BioReference,34.99,6,40.99,,RI,2026-12-23,https://www.test-well.com/tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,Vitals Vault,Quest,38.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/copper,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/copper-test,https://longevityfrontier.co/labs/tests/copper
+copper,Copper,Serum or plasma copper,Private MD Labs,Quest,84,0,84,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/copper-serum-or-plasma,https://longevityfrontier.co/labs/tests/copper
+iodine,Iodine,Serum or plasma iodine,GoodLabs,Quest,53,12,65,,,2026-12-23,https://goodlabs.com/tests/iodine-serum-or-plasma,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Mito Health,Quest,27.35,15,42.35,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Own Your Labs,Labcorp,127.2,6,133.2,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/e043b027-968c-4a42-93e9-8116b1f37745,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,JustLabs,Quest,27,18,45,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,CalaDX,Quest,44,0,44,,HI RI,2026-12-23,https://caladx.com/tests/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,CalaDX,Labcorp,41,0,41,,HI RI,2026-12-23,https://caladx.com/tests/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,CalaDX,BioReference,63,0,63,,HI RI,2026-12-23,https://caladx.com/tests/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,TestWell,Labcorp,38.99,6,44.99,,RI,2026-12-23,https://www.test-well.com/tests/iodine,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Vitals Vault,Quest,55.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/iodine-serum-plasma,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Quest Health,Quest,52,6,58,,AZ HI,2026-12-23,https://www.questhealth.com/product/iodine-test/16601M.html,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/iodine-test,https://longevityfrontier.co/labs/tests/iodine
+iodine,Iodine,Serum or plasma iodine,Private MD Labs,Quest,205,0,205,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/iodine-serum-plasma,https://longevityfrontier.co/labs/tests/iodine
+methylmalonic-acid,MMA,Methylmalonic acid,GoodLabs,Labcorp,24,12,36,,,2026-12-23,https://goodlabs.com/tests/methylmalonic-acid-serum,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,GoodLabs,BioReference,32,12,44,,,2026-12-23,https://goodlabs.com/tests/methylmalonic-acid-serum,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,Mito Health,Quest,24.07,15,39.07,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/methylmalonic-acid-mma,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,Own Your Labs,Labcorp,117,6,123,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/a39f94a7-c605-417c-a2c8-678e6fe64354,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,JustLabs,Quest,36,18,54,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,CalaDX,Quest,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,CalaDX,BioReference,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,TestWell,Quest,47.99,6,53.99,,RI,2026-12-23,https://www.test-well.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,TestWell,Labcorp,49.99,6,55.99,,RI,2026-12-23,https://www.test-well.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,TestWell,BioReference,54.99,6,60.99,,RI,2026-12-23,https://www.test-well.com/tests/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,Vitals Vault,Quest,74.49,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/methylmalonic-acid-mma,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+methylmalonic-acid,MMA,Methylmalonic acid,Private MD Labs,Quest,101,0,101,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/methylmalonic-acid,https://longevityfrontier.co/labs/tests/methylmalonic-acid
+vitamin-a,Vitamin A,Vitamin A (retinol),GoodLabs,Quest,33,12,45,,,2026-12-23,https://goodlabs.com/tests/vitamin-a-serum,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),GoodLabs,Labcorp,13,12,25,,,2026-12-23,https://goodlabs.com/tests/vitamin-a-serum,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),Mito Health,Quest,13.18,15,28.18,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/vitamin-a-serum,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),Own Your Labs,Labcorp,70,6,76,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/d5107e8c-98f4-4b47-b8c3-857da9c05333,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),JustLabs,Quest,31,18,49,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),CalaDX,Quest,36,0,36,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),CalaDX,Labcorp,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),CalaDX,BioReference,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),TestWell,Quest,42.99,6,48.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),TestWell,Labcorp,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-a,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),Vitals Vault,Quest,51.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/vitamin-a-retinol,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/vitamin-a-test,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-a,Vitamin A,Vitamin A (retinol),Private MD Labs,Quest,78,0,78,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/vitamin-a-retinol,https://longevityfrontier.co/labs/tests/vitamin-a
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),GoodLabs,Quest,27,12,39,,,2026-12-23,https://goodlabs.com/tests/vitamin-b1-thiamine-whole-blood,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),GoodLabs,Labcorp,24,12,36,,,2026-12-23,https://goodlabs.com/tests/vitamin-b1-thiamine-whole-blood,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),Own Your Labs,Labcorp,42.3,6,48.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/0b45d34f-2d09-4694-95cf-c589e16299b8,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),CalaDX,Quest,43,0,43,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b1,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b1,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),CalaDX,BioReference,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b1,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),TestWell,Quest,43.99,6,49.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b1-thiamine,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),TestWell,Labcorp,43.99,6,49.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b1-thiamine,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b1,Vitamin B1,Whole-blood vitamin B1 (thiamine),Vitals Vault,Quest,32.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/vitamin-b1-thiamine-blood-lc-ms-ms,https://longevityfrontier.co/labs/tests/vitamin-b1
+vitamin-b6,Vitamin B6,Plasma vitamin B6,GoodLabs,Quest,33,12,45,,,2026-12-23,https://goodlabs.com/tests/vitamin-b6-plasma,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,GoodLabs,Labcorp,32,12,44,,,2026-12-23,https://goodlabs.com/tests/vitamin-b6-plasma,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,Mito Health,Quest,99,15,114,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,Own Your Labs,Labcorp,65,6,71,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/10b8f6dc-9c1f-43cd-ba6e-2c5c6668ee2c,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,JustLabs,Quest,38,18,56,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,CalaDX,Quest,48,0,48,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,CalaDX,Labcorp,45,0,45,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,CalaDX,BioReference,53,0,53,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,TestWell,Quest,49.99,6,55.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b6-pyridoxine,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,TestWell,Labcorp,51.99,6,57.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b6-pyridoxine,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,TestWell,BioReference,51.99,6,57.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-b6-pyridoxine,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,Vitals Vault,Quest,54.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/vitamin-b6-plasma,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-b6,Vitamin B6,Plasma vitamin B6,Private MD Labs,Quest,150,0,150,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/vitamin-b6,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-c,Vitamin C,Plasma vitamin C,GoodLabs,Quest,32,12,44,,,2026-12-23,https://goodlabs.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,Mito Health,Quest,14.97,15,29.97,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/vitamin-c-ascorbic-acid,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,Own Your Labs,Labcorp,70.7,6,76.7,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/d4784b1f-c810-4596-a18b-6fe042417bcd,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,CalaDX,Quest,47,0,47,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,CalaDX,Labcorp,28,0,28,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,CalaDX,BioReference,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,TestWell,Quest,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,TestWell,Labcorp,44.99,6,50.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,TestWell,BioReference,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,Quest Health,Quest,49,6,55,,AZ HI,2026-12-23,https://www.questhealth.com/product/vitamin-c-test/929M.html,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/vitamin-c-test,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-c,Vitamin C,Plasma vitamin C,Private MD Labs,Quest,144,0,144,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/vitamin-c,https://longevityfrontier.co/labs/tests/vitamin-c
+tsh-thyroid,TSH,Thyroid-stimulating hormone,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/thyroid-stimulating-hormone-tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,GoodLabs,Labcorp,20,12,32,,,2026-12-23,https://goodlabs.com/tests/thyroid-stimulating-hormone-tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,GoodLabs,BioReference,14,12,26,,,2026-12-23,https://goodlabs.com/tests/thyroid-stimulating-hormone-tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Mito Health,Quest,4.92,15,19.92,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/thyroid-stimulating-hormone-tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Own Your Labs,Labcorp,16.5,6,22.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/a97c6db3-f2cd-476f-91bd-99ec36b3cc65,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,JustLabs,Quest,7.5,18,25.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,CalaDX,Quest,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,CalaDX,Labcorp,32,0,32,,HI RI,2026-12-23,https://caladx.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,CalaDX,BioReference,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,TestWell,Quest,19.49,6,25.49,,RI,2026-12-23,https://www.test-well.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,TestWell,Labcorp,27.99,6,33.99,,RI,2026-12-23,https://www.test-well.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,TestWell,BioReference,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Ulta Lab Tests,Quest,22.95,12.95,35.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/tsh-test,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Vitals Vault,Quest,19.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Quest Health,Quest,49,6,55,,AZ HI,2026-12-23,https://www.questhealth.com/product/thyroid-tsh-function-test/36127M.html,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/thyroid-stimulating-hormone-tsh-test,https://longevityfrontier.co/labs/tests/tsh-thyroid
+tsh-thyroid,TSH,Thyroid-stimulating hormone,Private MD Labs,Quest,54,0,54,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/thyroid-stimulating-hormone-tsh,https://longevityfrontier.co/labs/tests/tsh-thyroid
+free-t4,Free T4,Free thyroxine,GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/thyroxine-free-free-t4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,GoodLabs,Labcorp,10,12,22,,,2026-12-23,https://goodlabs.com/tests/thyroxine-free-free-t4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,GoodLabs,BioReference,15,12,27,,,2026-12-23,https://goodlabs.com/tests/thyroxine-free-free-t4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,Mito Health,Quest,5.52,15,20.52,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/free-thyroxine-free-t4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,Own Your Labs,Labcorp,21.3,6,27.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/aa7f000f-dc65-4fc6-9204-10a4fad9dfa2,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,JustLabs,Quest,8.8,18,26.8,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/free-t4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,CalaDX,Quest,33,0,33,,HI RI,2026-12-23,https://caladx.com/tests/ft4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,CalaDX,Labcorp,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/ft4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,CalaDX,BioReference,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/ft4,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,TestWell,Quest,20.79,6,26.79,,RI,2026-12-23,https://www.test-well.com/tests/free-t4-test,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,TestWell,Labcorp,23.99,6,29.99,,RI,2026-12-23,https://www.test-well.com/tests/free-t4-test,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,TestWell,BioReference,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/free-t4-test,https://longevityfrontier.co/labs/tests/free-t4
+free-t4,Free T4,Free thyroxine,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/thyroxine-free-ft4-immunoassay,https://longevityfrontier.co/labs/tests/free-t4
+free-t3,Free T3,Free triiodothyronine,GoodLabs,Quest,10,12,22,,,2026-12-23,https://goodlabs.com/tests/triiodothyronine-t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,GoodLabs,Labcorp,17,12,29,,,2026-12-23,https://goodlabs.com/tests/triiodothyronine-t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,GoodLabs,BioReference,15,12,27,,,2026-12-23,https://goodlabs.com/tests/triiodothyronine-t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,Mito Health,Quest,9.83,15,24.83,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/triiodothyronine-free-free-t3,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,Own Your Labs,Labcorp,54,6,60,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/ecfcb6a0-7079-4075-b27d-93f9251589fe,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,JustLabs,Quest,13,18,31,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/free-t3,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,CalaDX,Quest,40,0,40,,HI RI,2026-12-23,https://caladx.com/tests/t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,CalaDX,Labcorp,52,0,52,,HI RI,2026-12-23,https://caladx.com/tests/t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,CalaDX,BioReference,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,TestWell,Quest,24.99,6,30.99,,RI,2026-12-23,https://www.test-well.com/tests/free-t3,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,TestWell,Labcorp,30.99,6,36.99,,RI,2026-12-23,https://www.test-well.com/tests/free-t3,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,TestWell,BioReference,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/free-t3,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,Vitals Vault,Quest,26.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/t3-free,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,Labcorp OnDemand,Labcorp,89,0,89,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/free-t3-test,https://longevityfrontier.co/labs/tests/free-t3
+free-t3,Free T3,Free triiodothyronine,Private MD Labs,Quest,58,0,58,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/tri-iodothyronine-free-ft3,https://longevityfrontier.co/labs/tests/free-t3
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/thyroid-peroxidase-antibody-tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,GoodLabs,Labcorp,16,12,28,,,2026-12-23,https://goodlabs.com/tests/thyroid-peroxidase-antibody-tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,GoodLabs,BioReference,22,12,34,,,2026-12-23,https://goodlabs.com/tests/thyroid-peroxidase-antibody-tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,Mito Health,Quest,4.9,15,19.9,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/thyroid-peroxidase-antibody-tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,Own Your Labs,Labcorp,22.5,6,28.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/c7cf4dc9-0dcc-47ba-827c-f00a65e5d3c0,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,JustLabs,Quest,13.2,18,31.2,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/tpo-antibodies,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,CalaDX,Labcorp,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,CalaDX,BioReference,32,0,32,,HI RI,2026-12-23,https://caladx.com/tests/tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,TestWell,Quest,25.19,6,31.19,,RI,2026-12-23,https://www.test-well.com/tests/tpo-antibodies,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,TestWell,Labcorp,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/tpo-antibodies,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/tpo-antibodies,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,Vitals Vault,Quest,33.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/thyroid-peroxidase-antibodies-tpo,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/thyroid-peroxidase-tpo-antibody-test,https://longevityfrontier.co/labs/tests/tpo-antibodies
+tpo-antibodies,TPO antibodies,Thyroid peroxidase antibodies,Private MD Labs,Quest,107,0,107,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/thyroid-peroxidase-tpo-antibodies,https://longevityfrontier.co/labs/tests/tpo-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/thyroglobulin-antibody,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),GoodLabs,Labcorp,18,12,30,,,2026-12-23,https://goodlabs.com/tests/thyroglobulin-antibody,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),Mito Health,Quest,4.9,15,19.9,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/thyroglobulin-antibody-tgab-quantity,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),JustLabs,Quest,14,18,32,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/thyroglobulin-antibodies,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),CalaDX,Quest,25,0,25,,HI RI,2026-12-23,https://caladx.com/tests/tgab,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),CalaDX,Labcorp,39,0,39,,HI RI,2026-12-23,https://caladx.com/tests/tgab,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),CalaDX,BioReference,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/tgab,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),TestWell,Quest,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/thyroglobulin-antibodies,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),TestWell,Labcorp,27.99,6,33.99,,RI,2026-12-23,https://www.test-well.com/tests/thyroglobulin-antibodies,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/thyroglobulin-antibodies,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+thyroglobulin-antibodies,Thyroglobulin antibodies,Thyroglobulin antibodies (TgAb),Private MD Labs,Quest,57,0,57,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/thyroglobulin-antibody-taa,https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+reverse-t3,Reverse T3,Reverse triiodothyronine,GoodLabs,Labcorp,18,12,30,,,2026-12-23,https://goodlabs.com/tests/t3-reverse,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,GoodLabs,BioReference,32,12,44,,,2026-12-23,https://goodlabs.com/tests/t3-reverse,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,Mito Health,Quest,17.88,15,32.88,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/reverse-triiodothyronine-rt3,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,Own Your Labs,Labcorp,63.7,6,69.7,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/4b428954-56aa-4b92-ac8c-ac0e122c7b99,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,JustLabs,Quest,28,18,46,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/reverse-t3,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,CalaDX,Quest,55,0,55,,HI RI,2026-12-23,https://caladx.com/tests/t3-reverse-lc-ms-ms,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,CalaDX,Labcorp,40,0,40,,HI RI,2026-12-23,https://caladx.com/tests/t3-reverse-lc-ms-ms,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,CalaDX,BioReference,55,0,55,,HI RI,2026-12-23,https://caladx.com/tests/t3-reverse-lc-ms-ms,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,TestWell,Quest,35.99,6,41.99,,RI,2026-12-23,https://www.test-well.com/tests/reverse-t3,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,TestWell,Labcorp,35.99,6,41.99,,RI,2026-12-23,https://www.test-well.com/tests/reverse-t3,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,TestWell,BioReference,39.99,6,45.99,,RI,2026-12-23,https://www.test-well.com/tests/reverse-t3,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,Vitals Vault,Quest,34.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/t3-reverse-lc-ms-ms,https://longevityfrontier.co/labs/tests/reverse-t3
+reverse-t3,Reverse T3,Reverse triiodothyronine,Private MD Labs,Quest,87,0,87,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/reverse-t3-lcmsms,https://longevityfrontier.co/labs/tests/reverse-t3
+total-testosterone,Total testosterone,Total testosterone,GoodLabs,Quest,11,12,23,,,2026-12-23,https://goodlabs.com/tests/testosterone-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Mito Health,Quest,10.43,15,25.43,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/testosterone-total,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Own Your Labs,Labcorp,37.3,6,43.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/97424656-15b8-44a2-95e6-9f2ef92c3141,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,JustLabs,Quest,21.5,18,39.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/testosterone-total,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,CalaDX,Quest,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/testosterone-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,CalaDX,Labcorp,45,0,45,,HI RI,2026-12-23,https://caladx.com/tests/testosterone-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,CalaDX,BioReference,52,0,52,,HI RI,2026-12-23,https://caladx.com/tests/testosterone-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,TestWell,Quest,33.49,6,39.49,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-total,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,TestWell,Labcorp,43.99,6,49.99,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-total,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,TestWell,BioReference,45.99,6,51.99,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-total,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Ulta Lab Tests,Quest,29.95,12.95,42.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/testosterone-total-male-test-adult-only,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Vitals Vault,Quest,46.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/testosterone-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Quest Health,Quest,69,6,75,,AZ HI,2026-12-23,https://www.questhealth.com/product/testosterone-test/15983M.html,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/total-testosterone-blood-test,https://longevityfrontier.co/labs/tests/total-testosterone
+total-testosterone,Total testosterone,Total testosterone,Private MD Labs,Quest,78,0,78,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/testosterone-total-lcmsms,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,GoodLabs,Quest,15,12,27,,,2026-12-23,https://goodlabs.com/tests/testosterone-free-and-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,GoodLabs,Labcorp,58,12,70,,,2026-12-23,https://goodlabs.com/tests/testosterone-free-and-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,GoodLabs,BioReference,45,12,57,,,2026-12-23,https://goodlabs.com/tests/testosterone-free-and-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,Mito Health,Quest,21.4,15,36.4,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/testosterone-free-and-total,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,Own Your Labs,Labcorp,101.5,6,107.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/498844d6-9238-4a9f-be2a-b65d0697341e,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,JustLabs,Quest,32.5,18,50.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/testosterone-free-total,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,CalaDX,Quest,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/testosterone,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,CalaDX,Labcorp,71,0,71,,HI RI,2026-12-23,https://caladx.com/tests/testosterone,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,CalaDX,BioReference,55,0,55,,HI RI,2026-12-23,https://caladx.com/tests/testosterone,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,TestWell,Quest,44.49,6,50.49,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-free-and-total,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,TestWell,Labcorp,74.99,6,80.99,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-free-and-total,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,TestWell,BioReference,46.99,6,52.99,,RI,2026-12-23,https://www.test-well.com/tests/testosterone-free-and-total,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,Ulta Lab Tests,Quest,54.95,12.95,67.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/testosterone-free-and-total-test,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,Vitals Vault,Quest,66.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/testosterone-free-bioavailable-and-total-ms,https://longevityfrontier.co/labs/tests/total-testosterone
+free-total-testosterone,Free + total testosterone,Free and total testosterone,Private MD Labs,Quest,99,0,99,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/testosterone-free-and-total-lcmsms,https://longevityfrontier.co/labs/tests/total-testosterone
+dht,DHT,Dihydrotestosterone,GoodLabs,Quest,35,12,47,,,2026-12-23,https://goodlabs.com/tests/dihydrotestosterone-dht,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,GoodLabs,Labcorp,35,12,47,,,2026-12-23,https://goodlabs.com/tests/dihydrotestosterone-dht,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,GoodLabs,BioReference,70,12,82,,,2026-12-23,https://goodlabs.com/tests/dihydrotestosterone-dht,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,Mito Health,Quest,33.21,15,48.21,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/dihydrotestosterone-dht,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,CalaDX,Quest,50,0,50,,HI RI,2026-12-23,https://caladx.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,CalaDX,Labcorp,46,0,46,,HI RI,2026-12-23,https://caladx.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,CalaDX,BioReference,78,0,78,,HI RI,2026-12-23,https://caladx.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,TestWell,Quest,51.99,6,57.99,,RI,2026-12-23,https://www.test-well.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,TestWell,Labcorp,51.99,6,57.99,,RI,2026-12-23,https://www.test-well.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,TestWell,BioReference,79.99,6,85.99,,RI,2026-12-23,https://www.test-well.com/tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,Vitals Vault,Quest,53.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/dihydrotestosterone,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,Labcorp OnDemand,Labcorp,119,0,119,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/dht-test,https://longevityfrontier.co/labs/tests/dht
+dht,DHT,Dihydrotestosterone,Private MD Labs,Quest,173,0,173,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/dihydrotestosterone-dht-lcmsms,https://longevityfrontier.co/labs/tests/dht
+estradiol,Estradiol,Estradiol (E2),GoodLabs,Quest,8,12,20,,,2026-12-23,https://goodlabs.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),GoodLabs,Labcorp,31,12,43,,,2026-12-23,https://goodlabs.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),Mito Health,Quest,7.56,15,22.56,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/estradiol-e2,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),Own Your Labs,Labcorp,56,6,62,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/904138bc-3c9a-4c5e-98bc-0b53ef138a0f,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),JustLabs,Quest,14.5,18,32.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),CalaDX,Quest,36,0,36,,HI RI,2026-12-23,https://caladx.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),CalaDX,Labcorp,72,0,72,,HI RI,2026-12-23,https://caladx.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),CalaDX,BioReference,84,0,84,,HI RI,2026-12-23,https://caladx.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),TestWell,Quest,26.49,6,32.49,,RI,2026-12-23,https://www.test-well.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),TestWell,Labcorp,56.99,6,62.99,,RI,2026-12-23,https://www.test-well.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),TestWell,BioReference,42.99,6,48.99,,RI,2026-12-23,https://www.test-well.com/tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),Vitals Vault,Quest,29.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/estradiol-test,https://longevityfrontier.co/labs/tests/estradiol
+estradiol,Estradiol,Estradiol (E2),Private MD Labs,Quest,74,0,74,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/estradiol,https://longevityfrontier.co/labs/tests/estradiol
+shbg,SHBG,Sex hormone-binding globulin,GoodLabs,Quest,8,12,20,,,2026-12-23,https://goodlabs.com/tests/sex-hormone-binding-globulin-shbg,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,GoodLabs,Labcorp,25,12,37,,,2026-12-23,https://goodlabs.com/tests/sex-hormone-binding-globulin-shbg,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,Mito Health,Quest,8.07,15,23.07,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/sex-horm-binding-glob-serum,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,Own Your Labs,Labcorp,52,6,58,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/d1f45f56-86c6-4a77-b1bf-17634990607b,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,JustLabs,Quest,16.5,18,34.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/shbg,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,CalaDX,Quest,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,CalaDX,Labcorp,60,0,60,,HI RI,2026-12-23,https://caladx.com/tests/sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,CalaDX,BioReference,50,0,50,,HI RI,2026-12-23,https://caladx.com/tests/sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,TestWell,Quest,28.49,6,34.49,,RI,2026-12-23,https://www.test-well.com/tests/shbg-sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,TestWell,Labcorp,34.99,6,40.99,,RI,2026-12-23,https://www.test-well.com/tests/shbg-sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/shbg-sex-hormone-binding-globulin,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,Vitals Vault,Quest,37.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/sex-hormone-binding-globulin-shbg,https://longevityfrontier.co/labs/tests/shbg
+shbg,SHBG,Sex hormone-binding globulin,Private MD Labs,Quest,85,0,85,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/sex-hormone-binding-globulin-shbg,https://longevityfrontier.co/labs/tests/shbg
+dhea-s,DHEA-S,DHEA sulfate,GoodLabs,Quest,11,12,23,,,2026-12-23,https://goodlabs.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,GoodLabs,Labcorp,25,12,37,,,2026-12-23,https://goodlabs.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,GoodLabs,BioReference,34,12,46,,,2026-12-23,https://goodlabs.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,Mito Health,Quest,10.59,15,25.59,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/dhea-sulfate-dhea-s,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,Own Your Labs,Labcorp,41,6,47,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/e8a6856d-2459-4cee-8740-d0a0c7954b40,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,JustLabs,Quest,13.6,18,31.6,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/dhea-s,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,CalaDX,Quest,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/dheas,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,CalaDX,Labcorp,39,0,39,,HI RI,2026-12-23,https://caladx.com/tests/dheas,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,CalaDX,BioReference,44,0,44,,HI RI,2026-12-23,https://caladx.com/tests/dheas,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,TestWell,Quest,25.59,6,31.59,,RI,2026-12-23,https://www.test-well.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,TestWell,Labcorp,39.99,6,45.99,,RI,2026-12-23,https://www.test-well.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,TestWell,BioReference,33.99,6,39.99,,RI,2026-12-23,https://www.test-well.com/tests/dhea-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,Vitals Vault,Quest,31.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/dhea-sulfate-immunoassay,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/dheas-blood-test,https://longevityfrontier.co/labs/dhea-s-test
+dhea-s,DHEA-S,DHEA sulfate,Private MD Labs,Quest,79,0,79,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/dehydroepiandrosterone-dhea-s-sulfate,https://longevityfrontier.co/labs/dhea-s-test
+progesterone,Progesterone,Progesterone,GoodLabs,Quest,9,12,21,,,2026-12-23,https://goodlabs.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,GoodLabs,Labcorp,21,12,33,,,2026-12-23,https://goodlabs.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,GoodLabs,BioReference,32,12,44,,,2026-12-23,https://goodlabs.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Mito Health,Quest,8.31,15,23.31,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Own Your Labs,Labcorp,31.3,6,37.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/60c2b318-407c-4991-ac3a-4f8d89c554a0,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,JustLabs,Quest,27,18,45,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,CalaDX,Quest,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,CalaDX,BioReference,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,TestWell,Quest,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,TestWell,Labcorp,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,TestWell,BioReference,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Vitals Vault,Quest,28.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/progesterone-immunoassay,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Quest Health,Quest,89,6,95,,AZ HI,2026-12-23,https://www.questhealth.com/product/progesterone-test/745M.html,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Labcorp OnDemand,Labcorp,89,0,89,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/progesterone-test,https://longevityfrontier.co/labs/tests/progesterone
+progesterone,Progesterone,Progesterone,Private MD Labs,Quest,75,0,75,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/progesterone,https://longevityfrontier.co/labs/tests/progesterone
+pregnenolone,Pregnenolone,Pregnenolone,GoodLabs,Quest,38,12,50,,,2026-12-23,https://goodlabs.com/tests/pregnenolone-ms,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,GoodLabs,Labcorp,23,12,35,,,2026-12-23,https://goodlabs.com/tests/pregnenolone-ms,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,Mito Health,Quest,23.44,15,38.44,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/pregnenolone-lc-ms,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,CalaDX,Quest,53,0,53,,HI RI,2026-12-23,https://caladx.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,CalaDX,BioReference,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,TestWell,Quest,49.99,6,55.99,,RI,2026-12-23,https://www.test-well.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,TestWell,Labcorp,49.99,6,55.99,,RI,2026-12-23,https://www.test-well.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,TestWell,BioReference,49.99,6,55.99,,RI,2026-12-23,https://www.test-well.com/tests/pregnenolone,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,Vitals Vault,Quest,81.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/pregnenolone-lc-ms,https://longevityfrontier.co/labs/tests/pregnenolone
+pregnenolone,Pregnenolone,Pregnenolone,Private MD Labs,Quest,228,0,228,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/pregnenolone-lcms,https://longevityfrontier.co/labs/tests/pregnenolone
+amh,AMH,Anti-Mullerian hormone,GoodLabs,Quest,28,12,40,,,2026-12-23,https://goodlabs.com/tests/anti-mullerian-hormone-amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,GoodLabs,Labcorp,43,12,55,,,2026-12-23,https://goodlabs.com/tests/anti-mullerian-hormone-amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,GoodLabs,BioReference,33,12,45,,,2026-12-23,https://goodlabs.com/tests/anti-mullerian-hormone-amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,Mito Health,Quest,27.98,15,42.98,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/anti-mullerian-hormone-amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,JustLabs,Quest,61,18,79,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,CalaDX,Quest,43,0,43,,HI RI,2026-12-23,https://caladx.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,CalaDX,Labcorp,57,0,57,,HI RI,2026-12-23,https://caladx.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,CalaDX,BioReference,43,0,43,,HI RI,2026-12-23,https://caladx.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,TestWell,Quest,72.99,6,78.99,,RI,2026-12-23,https://www.test-well.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,TestWell,Labcorp,74.99,6,80.99,,RI,2026-12-23,https://www.test-well.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,TestWell,BioReference,74.99,6,80.99,,RI,2026-12-23,https://www.test-well.com/tests/amh,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,Vitals Vault,Quest,83.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/anti-mullerian-hormone-amh-female,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,Quest Health,Quest,135,6,141,,AZ HI,2026-12-23,https://www.questhealth.com/product/amh-marker-test/37227M.html,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,Labcorp OnDemand,Labcorp,139,0,139,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/amh-blood-test,https://longevityfrontier.co/labs/tests/amh
+amh,AMH,Anti-Mullerian hormone,Private MD Labs,Quest,235,0,235,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/anti-mullerian-hormone-amh-female,https://longevityfrontier.co/labs/tests/amh
+fsh,FSH,Follicle-stimulating hormone,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,GoodLabs,BioReference,28,12,40,,,2026-12-23,https://goodlabs.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,Mito Health,Quest,4.54,15,19.54,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/follicle-stimulating-hormone-fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,Own Your Labs,Labcorp,33.8,6,39.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/d677d165-7d14-48f7-abb1-689cb8cb53f5,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,JustLabs,Quest,12,18,30,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,CalaDX,Labcorp,34,0,34,,HI RI,2026-12-23,https://caladx.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,CalaDX,BioReference,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,TestWell,Quest,23.99,6,29.99,,RI,2026-12-23,https://www.test-well.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,TestWell,Labcorp,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/fsh,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/follicle-stimulating-hormone-test,https://longevityfrontier.co/labs/tests/fsh
+fsh,FSH,Follicle-stimulating hormone,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/follicle-stimulating-hormone-fsh,https://longevityfrontier.co/labs/tests/fsh
+lh,LH,Luteinizing hormone,GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,GoodLabs,BioReference,28,12,40,,,2026-12-23,https://goodlabs.com/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,Mito Health,Quest,4.54,15,19.54,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/luteinizing-hormone-lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,Own Your Labs,Labcorp,33.8,6,39.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/e53bfd72-85ca-4486-9f4e-da1063146471,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,JustLabs,Quest,8.7,18,26.7,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,CalaDX,Labcorp,34,0,34,,HI RI,2026-12-23,https://caladx.com/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,CalaDX,BioReference,38,0,38,,HI RI,2026-12-23,https://caladx.com/tests/lh,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,TestWell,Quest,20.69,6,26.69,,RI,2026-12-23,https://www.test-well.com/tests/luteinizing-hormone,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,TestWell,Labcorp,36.99,6,42.99,,RI,2026-12-23,https://www.test-well.com/tests/luteinizing-hormone,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,TestWell,BioReference,33.99,6,39.99,,RI,2026-12-23,https://www.test-well.com/tests/luteinizing-hormone,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,Labcorp OnDemand,Labcorp,49,0,49,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/luteinizing-hormone-lh-test,https://longevityfrontier.co/labs/tests/lh
+lh,LH,Luteinizing hormone,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/luteinizing-hormone-lh,https://longevityfrontier.co/labs/tests/lh
+prolactin,Prolactin,Prolactin,GoodLabs,Quest,9,12,21,,,2026-12-23,https://goodlabs.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,GoodLabs,Labcorp,22,12,34,,,2026-12-23,https://goodlabs.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,GoodLabs,BioReference,30,12,42,,,2026-12-23,https://goodlabs.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,Mito Health,Quest,8.57,15,23.57,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,Own Your Labs,Labcorp,33.3,6,39.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/70f93bc1-80db-40ed-a2e2-e60d6c9f4e00,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,JustLabs,Quest,11,18,29,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,CalaDX,Quest,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,CalaDX,Labcorp,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,CalaDX,BioReference,40,0,40,,HI RI,2026-12-23,https://caladx.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,TestWell,Quest,22.99,6,28.99,,RI,2026-12-23,https://www.test-well.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,TestWell,Labcorp,43.99,6,49.99,,RI,2026-12-23,https://www.test-well.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,TestWell,BioReference,45.99,6,51.99,,RI,2026-12-23,https://www.test-well.com/tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,Vitals Vault,Quest,36.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/prolactin-blood-test,https://longevityfrontier.co/labs/tests/prolactin
+prolactin,Prolactin,Prolactin,Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/prolactin,https://longevityfrontier.co/labs/tests/prolactin
+cortisol,Cortisol,Cortisol,GoodLabs,Quest,8,12,20,,,2026-12-23,https://goodlabs.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,GoodLabs,Labcorp,18,12,30,,,2026-12-23,https://goodlabs.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,GoodLabs,BioReference,25,12,37,,,2026-12-23,https://goodlabs.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Mito Health,Quest,7.56,15,22.56,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Own Your Labs,Labcorp,24.8,6,30.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/6dfca6f3-7f72-4102-9762-baf9b0f0b863,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,JustLabs,Quest,14,18,32,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/cortisol-total,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,CalaDX,Quest,23,0,23,,HI RI,2026-12-23,https://caladx.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,CalaDX,Labcorp,32,0,32,,HI RI,2026-12-23,https://caladx.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,CalaDX,BioReference,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/cortisol,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,TestWell,Quest,25.99,6,31.99,,RI,2026-12-23,https://www.test-well.com/tests/cortisol-am,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,TestWell,Labcorp,27.99,6,33.99,,RI,2026-12-23,https://www.test-well.com/tests/cortisol-am,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,TestWell,BioReference,31.99,6,37.99,,RI,2026-12-23,https://www.test-well.com/tests/cortisol-am,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Vitals Vault,Quest,22.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/cortisol-total,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Quest Health,Quest,79,6,85,,AZ HI,2026-12-23,https://www.questhealth.com/product/cortisol-stress-hormone-test/4212M.html,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Labcorp OnDemand,Labcorp,89,0,89,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/cortisol-test,https://longevityfrontier.co/labs/tests/cortisol
+cortisol,Cortisol,Cortisol,Private MD Labs,Quest,59,0,59,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/cortisol-total,https://longevityfrontier.co/labs/tests/cortisol
+pth,PTH,"Parathyroid hormone, intact",GoodLabs,Quest,32,12,44,,,2026-12-23,https://goodlabs.com/tests/pth-intact-without-calcium,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",Mito Health,Quest,31.8,15,46.8,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/parathyroid-hormone-pth-intact,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",Own Your Labs,Labcorp,112.5,6,118.5,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/675cc3b3-b12c-4a72-9d41-14c79d4f74c0,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",CalaDX,Quest,47,0,47,,HI RI,2026-12-23,https://caladx.com/tests/pth,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",CalaDX,Labcorp,60,0,60,,HI RI,2026-12-23,https://caladx.com/tests/pth,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",CalaDX,BioReference,72,0,72,,HI RI,2026-12-23,https://caladx.com/tests/pth,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",TestWell,Quest,59.99,6,65.99,,RI,2026-12-23,https://www.test-well.com/tests/parathyroid-hormone-test,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",TestWell,Labcorp,59.99,6,65.99,,RI,2026-12-23,https://www.test-well.com/tests/parathyroid-hormone-test,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",TestWell,BioReference,69.99,6,75.99,,RI,2026-12-23,https://www.test-well.com/tests/parathyroid-hormone-test,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",Vitals Vault,Quest,50.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/pth-intact-without-calcium,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",Labcorp OnDemand,Labcorp,79,0,79,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/parathyroid-hormone-pth-intact-test,https://longevityfrontier.co/labs/tests/pth
+pth,PTH,"Parathyroid hormone, intact",Private MD Labs,Quest,89,0,89,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/parathyroid-hormone-pth-intact,https://longevityfrontier.co/labs/tests/pth
+igf-1,IGF-1,Insulin-like growth factor 1,GoodLabs,Quest,27,12,39,,,2026-12-23,https://goodlabs.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,GoodLabs,Labcorp,24,12,36,,,2026-12-23,https://goodlabs.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,GoodLabs,BioReference,31,12,43,,,2026-12-23,https://goodlabs.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,Mito Health,Quest,24.13,15,39.13,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/insulin-like-growth-factor-1-igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,Own Your Labs,Labcorp,64.8,6,70.8,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/58ac0ab7-15ff-4247-a2ba-ccb4eebd4749,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,JustLabs,Quest,24,18,42,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,CalaDX,Quest,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,CalaDX,Labcorp,37,0,37,,HI RI,2026-12-23,https://caladx.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,CalaDX,BioReference,42,0,42,,HI RI,2026-12-23,https://caladx.com/tests/igf-1,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,TestWell,Quest,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/igf-1-test,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,TestWell,Labcorp,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/igf-1-test,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,TestWell,BioReference,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/igf-1-test,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,Vitals Vault,Quest,66.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/igf-1-lc-ms,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,Labcorp OnDemand,Labcorp,139,0,139,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/igf-test,https://longevityfrontier.co/labs/igf-1-test
+igf-1,IGF-1,Insulin-like growth factor 1,Private MD Labs,Quest,95,0,95,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/insulin-like-growth-factor-i-igf-i-lcms,https://longevityfrontier.co/labs/igf-1-test
+psa-total,PSA,"Prostate-specific antigen, total",Mito Health,Quest,4.85,15,19.85,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/prostate-specific-antigen-psa-total-2-5-ng-ml-cutoff,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Own Your Labs,Labcorp,21,6,27,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/cac92f7b-dfc1-48b2-b65e-e2147bcdc744,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",JustLabs,Quest,11.9,18,29.9,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",CalaDX,Quest,23,0,23,,HI RI,2026-12-23,https://caladx.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",CalaDX,Labcorp,39,0,39,,HI RI,2026-12-23,https://caladx.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",CalaDX,BioReference,44,0,44,,HI RI,2026-12-23,https://caladx.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",TestWell,Quest,23.89,6,29.89,,RI,2026-12-23,https://www.test-well.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",TestWell,Labcorp,39.99,6,45.99,,RI,2026-12-23,https://www.test-well.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/psa-total,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Ulta Lab Tests,Quest,28.95,12.95,41.9,,NY NJ HI RI,2026-12-08,https://www.ultalabtests.com/test/psa-total-test,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Vitals Vault,Quest,14.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/psa-total-with-reflex-to-psa-free,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Quest Health,Quest,69,6,75,,AZ HI,2026-12-23,https://www.questhealth.com/product/prostate-screening-psa-test/5363M.html,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Labcorp OnDemand,Labcorp,69,0,69,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/psa-prostate-cancer-screening-test,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,PSA,"Prostate-specific antigen, total",Private MD Labs,Quest,53,0,53,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/prostate-specific-antigen-psa-males-only,https://longevityfrontier.co/labs/tests/psa-total
+crp,CRP,"C-reactive protein, standard",GoodLabs,Quest,5,12,17,,,2026-12-23,https://goodlabs.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",GoodLabs,Labcorp,6,12,18,,,2026-12-23,https://goodlabs.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",GoodLabs,BioReference,9,12,21,,,2026-12-23,https://goodlabs.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",Mito Health,Quest,4.41,15,19.41,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/c-reactive-protein-crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",Own Your Labs,Labcorp,28.3,6,34.3,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/1e069f2e-7d0c-4213-9bf2-dd33e572a8d9,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",CalaDX,Quest,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/c-reactive-protein,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",CalaDX,Labcorp,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/c-reactive-protein,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",TestWell,Quest,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",TestWell,Labcorp,26.99,6,32.99,,RI,2026-12-23,https://www.test-well.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",TestWell,BioReference,20.99,6,26.99,,RI,2026-12-23,https://www.test-well.com/tests/crp,https://longevityfrontier.co/labs/tests/crp
+crp,CRP,"C-reactive protein, standard",Private MD Labs,Quest,57,0,57,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/c-reactive-protein-crp,https://longevityfrontier.co/labs/tests/crp
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/sedimentation-rate-westergren-esr,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,GoodLabs,Labcorp,3,12,15,,,2026-12-23,https://goodlabs.com/tests/sedimentation-rate-westergren-esr,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,GoodLabs,BioReference,10,12,22,,,2026-12-23,https://goodlabs.com/tests/sedimentation-rate-westergren-esr,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,Mito Health,Quest,3.08,15,18.08,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/erythrocyte-sedimentation-rate-esr,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,Own Your Labs,Labcorp,17,6,23,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/b00c271e-be9a-4c80-bb50-037de63a4ab4,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,JustLabs,Quest,6.5,18,24.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/sed-rate,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,CalaDX,Quest,30,0,30,,HI RI,2026-12-23,https://caladx.com/tests/sed-rate-by-modified-westergren,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,CalaDX,Labcorp,24,0,24,,HI RI,2026-12-23,https://caladx.com/tests/sed-rate-by-modified-westergren,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,CalaDX,BioReference,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/sed-rate-by-modified-westergren,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,TestWell,Quest,18.99,6,24.99,,RI,2026-12-23,https://www.test-well.com/tests/sed-rate,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,TestWell,Labcorp,18.99,6,24.99,,RI,2026-12-23,https://www.test-well.com/tests/sed-rate,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,TestWell,BioReference,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/sed-rate,https://longevityfrontier.co/labs/tests/sed-rate
+sed-rate,ESR (sed rate),Erythrocyte sedimentation rate,Labcorp OnDemand,Labcorp,39,0,39,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/esr-test,https://longevityfrontier.co/labs/tests/sed-rate
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",GoodLabs,Quest,6,12,18,,,2026-12-23,https://goodlabs.com/tests/ana-screen-ifa-with-reflex-to-titer-and-pattern,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",GoodLabs,Labcorp,14,12,26,,,2026-12-23,https://goodlabs.com/tests/ana-screen-ifa-with-reflex-to-titer-and-pattern,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",GoodLabs,BioReference,12,12,24,,,2026-12-23,https://goodlabs.com/tests/ana-screen-ifa-with-reflex-to-titer-and-pattern,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",Mito Health,Quest,13.72,15,28.72,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/antinuclear-antibody-ana-by-ifa-with-reflex-testing-to-titer-and-pattern,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",JustLabs,Quest,11,18,29,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/ana-titer-pattern,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",CalaDX,Quest,21,0,21,,HI RI,2026-12-23,https://caladx.com/tests/ana,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",CalaDX,Labcorp,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/ana,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",CalaDX,BioReference,22,0,22,,HI RI,2026-12-23,https://caladx.com/tests/ana,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",TestWell,Quest,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/ana-screen,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",TestWell,Labcorp,32.99,6,38.99,,RI,2026-12-23,https://www.test-well.com/tests/ana-screen,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",TestWell,BioReference,23.99,6,29.99,,RI,2026-12-23,https://www.test-well.com/tests/ana-screen,https://longevityfrontier.co/labs/tests/ana
+ana,ANA,"Antinuclear antibody screen, with titer and pattern",Private MD Labs,Quest,85,0,85,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/ana-screen-ifa-w-ref-to-titer-and-pattern,https://longevityfrontier.co/labs/tests/ana
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,GoodLabs,Quest,7,12,19,,,2026-12-23,https://goodlabs.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,Mito Health,Quest,3.88,15,18.88,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/rheumatoid-factor-rf,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,JustLabs,Quest,7.5,18,25.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,CalaDX,Quest,19,0,19,,HI RI,2026-12-23,https://caladx.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,CalaDX,Labcorp,20,0,20,,HI RI,2026-12-23,https://caladx.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,CalaDX,BioReference,18,0,18,,HI RI,2026-12-23,https://caladx.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,TestWell,Quest,19.49,6,25.49,,RI,2026-12-23,https://www.test-well.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,TestWell,Labcorp,21.99,6,27.99,,RI,2026-12-23,https://www.test-well.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,TestWell,BioReference,33.99,6,39.99,,RI,2026-12-23,https://www.test-well.com/tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,Vitals Vault,Quest,21.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/rheumatoid-factor,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,Private MD Labs,Quest,51,0,51,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/rheumatoid-factor-ra,https://longevityfrontier.co/labs/tests/rheumatoid-factor
+lead,Lead,Lead in blood,GoodLabs,Quest,11,12,23,,,2026-12-23,https://goodlabs.com/tests/lead-venous,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,Mito Health,Quest,10.59,15,25.59,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/lead-blood-adult,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,JustLabs,Quest,25,18,43,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/lead-blood,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,CalaDX,Quest,26,0,26,,HI RI,2026-12-23,https://caladx.com/tests/lead,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,CalaDX,Labcorp,27,0,27,,HI RI,2026-12-23,https://caladx.com/tests/lead,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,CalaDX,BioReference,29,0,29,,HI RI,2026-12-23,https://caladx.com/tests/lead,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,TestWell,Quest,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/lead-blood,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,TestWell,Labcorp,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/lead-blood,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,TestWell,BioReference,29.99,6,35.99,,RI,2026-12-23,https://www.test-well.com/tests/lead-blood,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,Vitals Vault,Quest,35.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/lead-blood,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,Quest Health,Quest,52,6,58,,AZ HI,2026-12-23,https://www.questhealth.com/product/lead-test/599M.html,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,Labcorp OnDemand,Labcorp,59,0,59,,,2026-12-23,https://www.ondemand.labcorp.com/lab-tests/lead-test,https://longevityfrontier.co/labs/tests/lead
+lead,Lead,Lead in blood,Private MD Labs,Quest,66,0,66,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/lead-blood,https://longevityfrontier.co/labs/tests/lead
+mercury,Mercury,Mercury in blood,GoodLabs,Quest,21,12,33,,,2026-12-23,https://goodlabs.com/tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,Mito Health,Quest,18.46,15,33.46,,NY NJ HI RI,2026-12-23,https://mitohealth.com/products/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,Own Your Labs,Labcorp,98.9,6,104.9,,NY NJ RI MA MD,2026-12-23,https://ownyourlabs.com/test/c19cc51c-4480-4bce-8cd3-df5883a620d9,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,JustLabs,Quest,25.5,18,43.5,,NY NJ RI HI,2026-12-23,https://justlabs.health/tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,CalaDX,Quest,36,0,36,,HI RI,2026-12-23,https://caladx.com/tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,CalaDX,Labcorp,32,0,32,,HI RI,2026-12-23,https://caladx.com/tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,CalaDX,BioReference,35,0,35,,HI RI,2026-12-23,https://caladx.com/tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,TestWell,Quest,37.49,6,43.49,,RI,2026-12-23,https://www.test-well.com/tests/mercury-blood-test,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,TestWell,Labcorp,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/mercury-blood-test,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,TestWell,BioReference,37.99,6,43.99,,RI,2026-12-23,https://www.test-well.com/tests/mercury-blood-test,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,Vitals Vault,Quest,66.99,0,,99,NY NJ HI RI,2026-12-23,https://www.vitalsvault.com/lab-tests/mercury-blood,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury,Mercury in blood,Private MD Labs,Quest,117,0,117,,NY NJ RI HI,2026-12-23,https://www.privatemdlabs.com/product/mercury-blood,https://longevityfrontier.co/labs/tests/mercury

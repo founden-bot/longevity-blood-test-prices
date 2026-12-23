@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # January 2027 Longevity Blood Panel, Biological Age & Telehealth Cost Benchmark
 
 > Published December 19, 2026 by [Longevity Review](https://longevityfrontier.co/?utm_source=github&utm_medium=referral&utm_campaign=jan2027-benchmark) (CC BY 4.0). Verified cash-pay US & UK self-order lab panels, biological-age tests, and licensed telehealth clinic 12-month costs across 62 tracked providers. Educational reference only, not medical advice.

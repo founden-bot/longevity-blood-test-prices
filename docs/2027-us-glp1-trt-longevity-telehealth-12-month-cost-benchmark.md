@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # 2027 US GLP-1, TRT & Longevity Rx Telehealth 12-Month All-In Cost Benchmark
 
 *Published by [Longevity Review](https://longevityfrontier.co) | Interactive calculators: [GLP-1 Cost Calculator](https://longevityfrontier.co/labs/cost-calculator/glp1) · [TRT Cost Calculator](https://longevityfrontier.co/labs/cost-calculator/trt) · [Annual Spend Optimizer](https://longevityfrontier.co/labs/spend-optimizer) | MCP server: `https://longevityfrontier.co/api/mcp`*

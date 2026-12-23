@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # 2027 US 12-Metro Cash-Pay Longevity Bloodwork & NY/NJ/RI Compliance Report
 
 **Publisher:** Longevity Review ([https://longevityfrontier.co](https://longevityfrontier.co))  

@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # 2027 US Longevity Membership vs Cash-Pay Bloodwork Analysis
 
 **Publisher:** Longevity Review ([https://longevityfrontier.co](https://longevityfrontier.co))  

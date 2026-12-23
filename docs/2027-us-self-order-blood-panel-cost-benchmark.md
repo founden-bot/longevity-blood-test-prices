@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. Current prices: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
 # 2027 US Self-Order Longevity Blood Panel Cost Benchmark: DIY Cash-Pay vs Annual Memberships
 
 *Published by [Longevity Review](https://longevityfrontier.co) | Open Data CC BY 4.0 | Interactive tool: [2027 Annual Lab & Clinic Spend Optimizer](https://longevityfrontier.co/labs/spend-optimizer) | MCP server: `https://longevityfrontier.co/api/mcp`*

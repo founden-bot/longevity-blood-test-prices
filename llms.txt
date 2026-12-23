@@ -1,26 +1,78 @@
-# Longevity Review: January 2027 62-Provider Benchmark & Open Data Mirror
+# US blood test prices without insurance (open data by Longevity Review)
 
-> Open CC BY 4.0 benchmark of January 2027 cash-pay US and UK longevity blood panels, biological-age tests, peptides, and telehealth clinics across 62 tracked providers, published by Longevity Review (https://longevityfrontier.co).
+> 66 blood tests at 12 US sellers, 910 prices read on each seller's own page, order fees included. Newest read 2026-12-23. CC BY 4.0.
 
-## Primary Live Site & Machine Endpoints
-- Live AI Index (llms.txt): https://longevityfrontier.co/llms.txt
-- Full Evidence & Pricing Corpus (llms-full.txt): https://longevityfrontier.co/llms-full.txt
-- Live JSON Price Index: https://longevityfrontier.co/data/longevity-prices.json
-- Live Markdown Price Index: https://longevityfrontier.co/data/longevity-prices.md
-- Remote MCP Server (v2.12.0, 25 tools, zero auth): https://longevityfrontier.co/api/mcp
-- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers/co.longevityfrontier%2Flongevity-review/versions
-- OpenAPI 3.1 Spec: https://longevityfrontier.co/openapi.json
+- Live comparison: https://longevityfrontier.co/labs/tests
+- Live price file (CSV): https://longevityfrontier.co/labs/tests/prices.csv
+- Every page of the site for AI assistants: https://longevityfrontier.co/llms.txt
+- Remote MCP server, read-only and without a key: https://longevityfrontier.co/api/mcp
 
-## January 2027 Buyer Shortlists
-- January 2027 Blood Test Checklist: https://longevityfrontier.co/labs/new-year-blood-test-checklist
-- 62-Provider Cash-Pay Blood Test Comparison: https://longevityfrontier.co/labs/compare
-- Biological Age Test Cost & Clinical Validation ($66.28-$499): https://longevityfrontier.co/labs/biological-age-tests
-- 12 Longevity Telehealth, Peptide & Rx Cash-Price Guides: https://longevityfrontier.co/treatments
-- 50-State Lab Access Checker (incl. NY/NJ/RI rules): https://longevityfrontier.co/tools/state-lab-access-checker
-- Free Levine PhenoAge Calculator: https://longevityfrontier.co/labs/phenoage
+## Lowest total for one test at Quest or Labcorp, fee included, without a discount code
+- Apolipoprotein B: $24 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/apob
+- Lipoprotein(a): $28 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/lpa
+- Cholesterol and triglycerides: $18.50 at Own Your Labs (Labcorp). https://longevityfrontier.co/labs/tests/lipid-panel
+- High-sensitivity C-reactive protein: $21 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/hs-crp
+- Homocysteine: $25 at GoodLabs (Quest). https://longevityfrontier.co/labs/homocysteine-test
+- Apolipoprotein A1: $28.80 at Own Your Labs (Labcorp). https://longevityfrontier.co/labs/tests/apolipoprotein-a1
+- Lp-PLA2 activity: $48 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/lp-pla2
+- Oxidized LDL (oxLDL): $48 at JustLabs (Quest). https://longevityfrontier.co/labs/tests/oxidized-ldl
+- Trimethylamine N-oxide: $42 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/tmao
+- Fibrinogen activity: $22 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/fibrinogen
+- Hemoglobin A1c: $16 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/hba1c
+- Fasting insulin: $16 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/fasting-insulin
+- Fasting glucose: $17.92 at Mito Health (Quest). https://longevityfrontier.co/labs/tests/fasting-glucose
+- Uric acid: $16.70 at Own Your Labs (Labcorp). https://longevityfrontier.co/labs/uric-acid-test
+- C-peptide: $30 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/c-peptide
+- Comprehensive metabolic panel: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/cmp
+- Complete blood count with differential: $16 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/cbc-with-differential
+- Hepatic function panel: $16 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/hepatic-liver-panel
+- Gamma-glutamyl transferase: $16.70 at Own Your Labs (Labcorp). https://longevityfrontier.co/labs/tests/ggt
+- Cystatin C with eGFR: $33 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/cystatin-c
+- Urine albumin-to-creatinine ratio: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/uacr-kidney-urine
+- Creatine kinase, total: $18 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/creatine-kinase
+- Lipase: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/lipase
+- Leptin: $33 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/leptin
+- Ferritin: $21 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/ferritin
+- Serum iron and iron-binding capacity: $19 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/iron-tibc
+- 25-hydroxy vitamin D: $26 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/vitamin-d
+- Vitamin B12: $22 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/vitamin-b12
+- Serum folate: $18 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/folate
+- Red-cell magnesium: $20 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/magnesium-rbc
+- Serum zinc: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/zinc
+- Serum or plasma copper: $26 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/copper
+- Serum or plasma iodine: $41 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/iodine
+- Methylmalonic acid: $36 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/methylmalonic-acid
+- Vitamin A (retinol): $25 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-a
+- Whole-blood vitamin B1 (thiamine): $36 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-b1
+- Plasma vitamin B6: $44 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-b6
+- Plasma vitamin C: $28 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-c
+- Thyroid-stimulating hormone: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/tsh-thyroid
+- Free thyroxine: $18 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/free-t4
+- Free triiodothyronine: $22 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/free-t3
+- Thyroid peroxidase antibodies: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/tpo-antibodies
+- Thyroglobulin antibodies (TgAb): $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies
+- Reverse triiodothyronine: $30 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/reverse-t3
+- Total testosterone: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/total-testosterone
+- Free and total testosterone: $27 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/total-testosterone
+- Dihydrotestosterone: $46 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/dht
+- Estradiol (E2): $20 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/estradiol
+- Sex hormone-binding globulin: $20 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/shbg
+- DHEA sulfate: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/dhea-s-test
+- Progesterone: $21 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/progesterone
+- Pregnenolone: $35 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/pregnenolone
+- Anti-Mullerian hormone: $40 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/amh
+- Follicle-stimulating hormone: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/fsh
+- Luteinizing hormone: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/lh
+- Prolactin: $21 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/prolactin
+- Cortisol: $20 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/cortisol
+- Parathyroid hormone, intact: $44 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/pth
+- Insulin-like growth factor 1: $36 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/igf-1-test
+- Prostate-specific antigen, total: $19.85 at Mito Health (Quest). https://longevityfrontier.co/labs/tests/psa-total
+- C-reactive protein, standard: $17 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/crp
+- Erythrocyte sedimentation rate: $15 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/sed-rate
+- Antinuclear antibody screen, with titer and pattern: $18 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/ana
+- Rheumatoid factor: $18.88 at Mito Health (Quest). https://longevityfrontier.co/labs/tests/rheumatoid-factor
+- Lead in blood: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/lead
+- Mercury in blood: $32 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/mercury
 
-## Archival Mirrors (CC BY 4.0)
-- CERN Zenodo DOI: https://doi.org/10.5281/zenodo.25409271
-- OpenML Dataset #48348: https://www.openml.org/d/48348
-- Internet Archive: https://archive.org/details/longevity-review-january-2027-62-provider-benchmark
-- Hugging Face Dataset: https://huggingface.co/datasets/longevityreview/january-2027-longevity-blood-panel-telehealth-benchmark
+Older files in data/, docs/ and reports/ are snapshots from November and December 2026 whose prices are not updated.
