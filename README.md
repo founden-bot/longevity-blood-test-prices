@@ -1,15 +1,32 @@
 # US blood test prices without insurance: 66 blood tests at 12 US sellers
 
-What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 910 prices, each read on the seller's own page, with the order or draw fee that is added at checkout. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
+What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 910 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
 
 Newest prices read December 23, 2026. The live comparison, for any set of tests and any US state: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
 
 ## Short answers
 
-- **How much does an ApoB test cost without insurance?** From $24 with the fee (GoodLabs, drawn at Quest) to $120 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob)
+- **How much does an ApoB test cost without insurance?** From $24 with the fee (GoodLabs, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob)
 - **How much do the blood tests for biological age (PhenoAge) cost?** $30 for the three tests it needs, a metabolic panel, a blood count with differential and hs-CRP, in one order at GoodLabs (Quest). [Free calculator](https://longevityfrontier.co/labs/phenoage)
 - **How much does a yearly longevity panel cost?** $46 for ApoB, HbA1c, hs-CRP, a metabolic panel and a blood count in one order at GoodLabs (Quest). [What to order and why](https://longevityfrontier.co/labs/longevity-blood-test-panel)
 - **Is the test worth buying?** Each test's page says so, with the studies behind the answer. For some the answer is no.
+
+## The same five tests, by website
+
+A blood count, metabolic panel, lipid panel, HbA1c and TSH, bought one by one in one order and drawn at Quest, order fee included. Private insurers paid laboratories $50 for the five: the middle payment of each, added up, from the [payments laboratories reported to Medicare's agency](https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule/clfs-pama-reporting-resources) for January to June 2025. Medicare pays $58.23 ([Clinical Laboratory Fee Schedule](https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs/files), 2026).
+
+| Website | CBC | CMP | Lipid panel | HbA1c | TSH | Order fee | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GoodLabs | $4 | $5 | $8 | $4 | $5 | $12 | $38 |
+| Mito Health | $3.78 | $4.99 | $7.42 | $4.01 | $4.92 | $15 | $40.12 |
+| JustLabs | $5.70 | $8.50 | $7.90 | $6.80 | $7.50 | $18 | $54.40 |
+| CalaDX | $19 | $11 | $14 | $10 | $20 | $0 | $74 |
+| TestWell | $17.69 | $20.49 | $19.89 | $18.79 | $19.49 | $6 | $102.35 |
+| Ulta Lab Tests | $22.95 | $22.95 | $22.95 | $22.95 | $22.95 | $12.95 | $127.70 |
+| Private MD Labs | $29 | $37 | $48 | $29 | $41 | $0 | $184 |
+| Quest Health | $29 | $49 | $59 | $39 | $49 | $6 | $231 |
+
+For the same test drawn at Quest, the dearest website asks 2.7 times what the cheapest asks (median of 65 tests). Quest Health, the laboratory's own website, is dearer than every other website for 14 of its 21 tests. Method, chart and every test: [blood test price study](https://longevityfrontier.co/labs/blood-test-price-study).
 
 ## Lowest price of each test
 
@@ -115,8 +132,8 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 
 | File | What it holds |
 | :--- | :--- |
-| [`data/lab-test-prices.csv`](data/lab-test-prices.csv) | Every price: test, seller, lab, price, fee, total, states not served, day read, source page |
-| [`data/single-biomarker-costs.csv`](data/single-biomarker-costs.csv), [`.json`](data/single-biomarker-costs.json) | The lowest and highest total of each test |
+| [`data/lab-test-prices.csv`](data/lab-test-prices.csv) | Every price: test, seller, lab, price, fee, total, what private insurers and Medicare pay a laboratory for the test, states not served, day read, source page |
+| [`data/single-biomarker-costs.csv`](data/single-biomarker-costs.csv), [`.json`](data/single-biomarker-costs.json) | The lowest and highest total of each test, beside what insurers and Medicare pay |
 | [`data/phenoage-optimal-ranges-2027.csv`](data/phenoage-optimal-ranges-2027.csv) | The nine PhenoAge markers: coefficients, units, ranges |
 | [`data/homa-ir-thresholds-2027.csv`](data/homa-ir-thresholds-2027.csv) | HOMA-IR, QUICKI and TG:HDL bands with unit conversions |
 | [`data/omega3-index-dosing-2027.csv`](data/omega3-index-dosing-2027.csv) | Omega-3 Index zones and the EPA + DHA dose table |

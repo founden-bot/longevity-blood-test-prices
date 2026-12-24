@@ -3,6 +3,7 @@
 > 66 blood tests at 12 US sellers, 910 prices read on each seller's own page, order fees included. Newest read 2026-12-23. CC BY 4.0.
 
 - Live comparison: https://longevityfrontier.co/labs/tests
+- Price study, beside what insurers and Medicare pay: https://longevityfrontier.co/labs/blood-test-price-study
 - Live price file (CSV): https://longevityfrontier.co/labs/tests/prices.csv
 - Every page of the site for AI assistants: https://longevityfrontier.co/llms.txt
 - Remote MCP server, read-only and without a key: https://longevityfrontier.co/api/mcp
