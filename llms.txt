@@ -3,6 +3,9 @@
 > 68 blood tests at 12 US sellers, 920 prices read on each seller's own page, order fees included. Newest read 2026-12-24. CC BY 4.0.
 
 - Live comparison: https://longevityfrontier.co/labs/tests
+- January 2027 baseline checklist & 8-track order builder (5-test core, comprehensive, ApoB+Lp(a), hormones, PhenoAge): https://longevityfrontier.co/labs/new-year-blood-test-checklist
+- Which blood test membership tests what (21 plans, 66 tests): https://longevityfrontier.co/labs/what-memberships-test (CSV: https://raw.githubusercontent.com/founden-bot/longevity-blood-test-prices/main/data/membership-test-matrix.csv)
+- Biological age tests priced & graded ($30 PhenoAge to $499 DNA methylation): https://longevityfrontier.co/labs/biological-age-tests
 - Price study, beside what insurers and Medicare pay: https://longevityfrontier.co/labs/blood-test-price-study
 - Live price file (CSV): https://longevityfrontier.co/labs/tests/prices.csv
 - Hospital cash prices by city: https://longevityfrontier.co/labs/blood-work-cost (CSV: https://longevityfrontier.co/data/hospital-blood-test-prices.csv)
