@@ -1,0 +1,177 @@
+city,state,hospital,cash_price_usd,highest_cash_price_usd,hospital_price_page,read
+Atlanta,GA,Emory Decatur Hospital,80,80,https://www.emoryhealthcare.org/patients-visitors/insurance-billing/price-transparency,2026-12-25
+Atlanta,GA,Emory Hillandale Hospital,80,80,https://www.emoryhealthcare.org/patients-visitors/insurance-billing/price-transparency,2026-12-25
+Atlanta,GA,Emory Johns Creek Hospital,80,80,https://www.emoryhealthcare.org/patients-visitors/insurance-billing/price-transparency,2026-12-25
+Atlanta,GA,Emory Saint Joseph's Hospital,80,80,https://www.emoryhealthcare.org/patients-visitors/insurance-billing/price-transparency,2026-12-25
+Atlanta,GA,Wellstar Cobb Hospital,468,1665.3,https://www.wellstar.org/financial-policy-and-privacy-info/hospital-pricing-transparency,2026-12-25
+Atlanta,GA,Wellstar Douglas Hospital,468,1665.3,https://www.wellstar.org/financial-policy-and-privacy-info/hospital-pricing-transparency,2026-12-25
+Atlanta,GA,Wellstar Kennestone Hospital,468,1665.3,https://www.wellstar.org/financial-policy-and-privacy-info/hospital-pricing-transparency,2026-12-25
+Atlanta,GA,Wellstar North Fulton Hospital,468,1665.3,https://www.wellstar.org/financial-policy-and-privacy-info/hospital-pricing-transparency,2026-12-25
+Atlanta,GA,Grady Health System,4693,4693,https://www.gradyhealth.org/billing-insurance/,2026-12-25
+Boston,MA,Beth Israel Deaconess Medical Center,275,377,https://bidmc.org/patients-visitors/billing-financial-services/price-transparency,2026-12-25
+Boston,MA,Boston Medical Center,138.6,138.6,https://www.bmc.org/patient-information/billing-insurance/pricing-and-estimates,2026-12-25
+Boston,MA,Boston Medical Center Brighton,81.62,81.62,https://www.bmc.org/patient-information/billing-insurance/pricing-and-estimates,2026-12-25
+Charlotte,NC,Duke Health Lake Norman Hospital,186.57,186.57,https://www.dukehealth.org/paying-for-care/what-duke-charges-services,2026-12-25
+Chicago,IL,Advocate Christ Medical Center,300,300,https://www.advocatehealth.com/about-us/financial-assistance-for-patients/hospital-pricing-information,2026-12-25
+Chicago,IL,Advocate Condell Medical Center,267.5,267.5,https://www.advocatehealth.com/about-us/financial-assistance-for-patients/hospital-pricing-information,2026-12-25
+Chicago,IL,Endeavor Health Edward Hospital,1391,1391,https://www.endeavorhealth.org/patients-visitors/billing-insurance/price-transparency,2026-12-25
+Chicago,IL,Endeavor Health Elmhurst Hospital,1391,1391,https://www.endeavorhealth.org/patients-visitors/billing-insurance/price-transparency,2026-12-25
+Chicago,IL,Loyola University Medical Center,59.24,120.06,https://www.loyolamedicine.org/for-patients/billing-and-insurance/insurance-information/price-estimates-list,2026-12-25
+Chicago,IL,University of Illinois Hospital and Clinics,182.1,407.7,https://hospital.uillinois.edu/patients-and-visitors/patient-information/billing-and-pricing/price-and-estimates,2026-12-25
+Chicago,IL,John H. Stroger Jr. Hospital,156.1,156.1,https://cookcountyhealth.org/patients-visitors/billing-insurance/,2026-12-25
+Chicago,IL,Provident Hospital of Cook County,156.1,156.1,https://cookcountyhealth.org/patients-visitors/billing-insurance/,2026-12-25
+Cincinnati,OH,TriHealth Bethesda North Hospital,302.99,302.99,https://www.trihealth.com/patients-and-visitors/billing-and-insurance/pricing-estimates,2026-12-25
+Cincinnati,OH,TriHealth Bethesda Butler Hospital,302.99,302.99,https://www.trihealth.com/patients-and-visitors/billing-and-insurance/pricing-estimates,2026-12-25
+Cincinnati,OH,TriHealth Good Samaritan Hospital,302.99,302.99,https://www.trihealth.com/patients-and-visitors/billing-and-insurance/pricing-estimates,2026-12-25
+Cincinnati,OH,McCullough-Hyde Memorial Hospital,302.99,302.99,https://www.trihealth.com/patients-and-visitors/billing-and-insurance/pricing-estimates,2026-12-25
+Cincinnati,OH,University of Cincinnati Medical Center,120,120,https://www.uchealth.com/financial/price-transparency/#,2026-12-25
+Cincinnati,OH,UC Health West Chester Hospital,120,120,https://www.uchealth.com/financial/price-transparency/#,2026-12-25
+Cincinnati,OH,Mercy Health Jewish Hospital,213,213,https://www.mercy.com/pay-a-bill/estimate-your-cost,2026-12-25
+Cincinnati,OH,Mercy Health Anderson Hospital,213,213,https://www.mercy.com/pay-a-bill/estimate-your-cost,2026-12-25
+Cincinnati,OH,Mercy Health Clermont Hospital,213,213,https://www.mercy.com/pay-a-bill/estimate-your-cost,2026-12-25
+Cincinnati,OH,Mercy Health Kings Mills Hospital,213,213,https://www.mercy.com/pay-a-bill/estimate-your-cost,2026-12-25
+Cincinnati,OH,St. Elizabeth Healthcare Edgewood,353.56,353.56,https://www.stelizabeth.com/billing/patient-pricing/patient-pricing-machine-readable/,2026-12-25
+Cincinnati,OH,St. Elizabeth Healthcare Florence,353.56,353.56,https://www.stelizabeth.com/billing/patient-pricing/patient-pricing-machine-readable/,2026-12-25
+Cincinnati,OH,St. Elizabeth Healthcare Ft. Thomas,353.56,353.56,https://www.stelizabeth.com/billing/patient-pricing/patient-pricing-machine-readable/,2026-12-25
+Cleveland,OH,Cleveland Clinic Main Campus,395.2,546,https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges,2026-12-25
+Cleveland,OH,Cleveland Clinic Akron General,395.2,546,https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges,2026-12-25
+Cleveland,OH,Cleveland Clinic Avon Hospital,395.2,395.2,https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges,2026-12-25
+Cleveland,OH,Cleveland Clinic Euclid Hospital,395.2,395.2,https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges,2026-12-25
+Columbus,OH,Doctors Hospital,380.25,380.25,https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing,2026-12-25
+Columbus,OH,OhioHealth Dublin Methodist Hospital,380.25,380.25,https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing,2026-12-25
+Columbus,OH,OhioHealth Grant Medical Center,380.25,380.25,https://www.ohiohealth.com/billing-insurance/pre-visit-financial-checklist/healthcare-estimates-and-pricing,2026-12-25
+Columbus,OH,Mount Carmel Dublin Hospital,366.6,366.6,https://www.mountcarmelhealth.com/for-patients/billing-and-insurance/pricing-information/price-estimates,2026-12-25
+Columbus,OH,Mount Carmel East,366.6,366.6,https://www.mountcarmelhealth.com/for-patients/billing-and-insurance/pricing-information/price-estimates,2026-12-25
+Columbus,OH,Mount Carmel St. Ann's,366.6,366.6,https://www.mountcarmelhealth.com/for-patients/billing-and-insurance/pricing-information/price-estimates,2026-12-25
+Columbus,OH,Mount Carmel New Albany,366.6,366.6,https://www.mountcarmelhealth.com/for-patients/billing-and-insurance/pricing-information/price-estimates,2026-12-25
+Dallas-Fort Worth,TX,Methodist Dallas Medical Center,77.4,77.4,https://www.methodisthealthsystem.org/methodist-dallas-medical-center/billing-estimates/estimates-charges/,2026-12-25
+Dallas-Fort Worth,TX,Methodist Mansfield Medical Center,77.4,77.4,https://www.methodisthealthsystem.org/methodist-mansfield-medical-center/billing-estimates/estimates-charges/,2026-12-25
+Dallas-Fort Worth,TX,Methodist Midlothian Medical Center,77.4,77.4,https://www.methodisthealthsystem.org/methodist-midlothian-medical-center/billing-estimates/estimates-charges/,2026-12-25
+Dallas-Fort Worth,TX,Methodist Richardson Medical Center,77.4,77.4,https://www.methodisthealthsystem.org/methodist-richardson-medical-center/billing-estimates/estimates-charges/,2026-12-25
+Denver,CO,Denver Health Medical Center,103.64,103.64,https://search.hospitalpriceindex.com/hpi2/machineReadable/DenverHealthMedicalCenter/7840,2026-12-25
+Denver,CO,National Jewish Health,51.8,51.8,https://www.nationaljewish.org/patients-visitors/billing-insurance/pricing-expense-estimates,2026-12-25
+Detroit,MI,Corewell Health Dearborn,150,150,https://corewellhealth.org/billing/price-estimates,2026-12-25
+Detroit,MI,Corewell Health Farmington Hills,150,150,https://corewellhealth.org/billing/price-estimates,2026-12-25
+Detroit,MI,Corewell Health Gross Pointe,150,150,https://corewellhealth.org/billing/price-estimates,2026-12-25
+Detroit,MI,Corewell Health Royal Oak,150,150,https://corewellhealth.org/billing/price-estimates,2026-12-25
+Houston,TX,Houston Methodist Hospital,189.5,189.5,https://www.houstonmethodist.org/for-patients/patient-resources/billing-insurance/pricing-transparency/,2026-12-25
+Houston,TX,Houston Methodist Sugar Land Hospital,189.5,189.5,https://www.houstonmethodist.org/for-patients/patient-resources/billing-insurance/pricing-transparency/,2026-12-25
+Houston,TX,Houston Methodist West Hospital,189.5,189.5,https://www.houstonmethodist.org/for-patients/patient-resources/billing-insurance/pricing-transparency/,2026-12-25
+Houston,TX,Houston Methodist Baytown Hospital,189.5,189.5,https://www.houstonmethodist.org/for-patients/patient-resources/billing-insurance/pricing-transparency/,2026-12-25
+Houston,TX,Harris Health Ben Taub Hospital,84.49,84.49,https://www.harrishealth.org/access-care-hh/Pages/default.aspx,2026-12-25
+Houston,TX,Harris Health Lyndon B. Johnson Hospital,84.49,84.49,https://www.harrishealth.org/access-care-hh/Pages/default.aspx,2026-12-25
+Houston,TX,St. Luke's Health Patients Medical Center,143.11,143.11,https://www.commonspirit.org/patient-resources/stlukes-health-price-transparency,2026-12-25
+Indianapolis,IN,Eskenazi Health,49,49,https://www.eskenazihealth.edu/about/pricing-information,2026-12-25
+Jacksonville,FL,Baptist Medical Center Beaches,61.38,99.08,https://www.baptistjax.com/patient-info/billing-and-insurance-information/patient-cost-estimate-request-overview/gross-charges,2026-12-25
+Jacksonville,FL,Baptist Medical Center Clay,61.38,99.08,https://www.baptistjax.com/patient-info/billing-and-insurance-information/patient-cost-estimate-request-overview/gross-charges,2026-12-25
+Jacksonville,FL,Baptist Medical Center Jacksonville,61.38,99.08,https://www.baptistjax.com/patient-info/billing-and-insurance-information/patient-cost-estimate-request-overview/gross-charges,2026-12-25
+Jacksonville,FL,Baptist Medical Center Nassau,61.38,99.08,https://www.baptistjax.com/patient-info/billing-and-insurance-information/patient-cost-estimate-request-overview/gross-charges,2026-12-25
+Jacksonville,FL,UF Health Durbin Park Hospital,952.05,952.05,https://ufhealth.org/billing-insurance-and-costs/price-transparency,2026-12-25
+Jacksonville,FL,UF Health Jacksonville,492.38,492.38,https://ufhealth.org/billing-insurance-and-costs/price-transparency,2026-12-25
+Jacksonville,FL,UF Health North,492.38,492.38,https://ufhealth.org/billing-insurance-and-costs/price-transparency,2026-12-25
+Jacksonville,FL,UF Health Flagler Hospital,952.05,952.05,https://ufhealth.org/billing-insurance-and-costs/price-transparency,2026-12-25
+Las Vegas,NV,Dignity Health Rose de Lima Hospital,2804.17,2804.17,https://www.commonspirit.org/patient-resources/dignity-health-nevada-price-transparency,2026-12-25
+Las Vegas,NV,Dignity Health San Martin Hospital,2362.57,2362.57,https://www.commonspirit.org/patient-resources/dignity-health-nevada-price-transparency,2026-12-25
+Las Vegas,NV,Dignity Health Siena Hospital,2636.9,2636.9,https://www.commonspirit.org/patient-resources/dignity-health-nevada-price-transparency,2026-12-25
+Las Vegas,NV,North Vista Hospital,94,94,https://northvistahospital.com/patients-visitors/financial-assistance/,2026-12-25
+Los Angeles,CA,Cedars-Sinai Medical Center,5146.62,5146.62,https://cedars-sinai.org/price-transparency.html,2026-12-25
+Los Angeles,CA,Cedars-Sinai Marina Hospital,207.65,207.65,https://cedars-sinai.org/price-transparency.html,2026-12-25
+Los Angeles,CA,Keck Hospital of USC,2201,2201,https://HospitalPriceDisclosure.com/Default.aspx?ci=9pu5*_*S9I3IlIh8XJQHHcBw*-*,2026-12-25
+Los Angeles,CA,California Hospital Medical Center,119.08,119.08,https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency,2026-12-25
+Los Angeles,CA,Glendale Memorial Hospital,198.85,198.85,https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency,2026-12-25
+Los Angeles,CA,Providence Cedars-Sinai Tarzana Medical Center,95.55,1764,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Miami,FL,Baptist Hospital,1262.95,1262.95,https://baptisthealth.net/locations/hospitals/baptist-hospital-pricing,2026-12-25
+Miami,FL,Boca Raton Regional Hospital,1071.85,1071.85,https://baptisthealth.net/locations/hospitals/boca-raton-regional-hospital-pricing,2026-12-25
+Miami,FL,Doctors Hospital,1262.95,1262.95,https://baptisthealth.net/locations/hospitals/doctors-hospital-patient-pricing,2026-12-25
+Miami,FL,Memorial Hospital Miramar,509.6,764.4,https://www.mhs.net/patients-and-visitors/billing/charges,2026-12-25
+Miami,FL,Memorial Hospital West (Pembroke Pines),509.6,764.4,https://www.mhs.net/patients-and-visitors/billing/charges,2026-12-25
+Miami,FL,Memorial Hospital Pembroke,509.6,764.4,https://www.mhs.net/patients-and-visitors/billing/charges,2026-12-25
+Miami,FL,Mount Sinai Medical Center (Miami Beach),1178.5,1178.5,https://www.msmc.com/patients-visitors/patient-information/price-transparency/,2026-12-25
+Miami,FL,Holy Cross Hospital (Fort Lauderdale),540.8,540.8,https://www.holy-cross.com/for-patients/billing-and-insurance/get-a-price-estimate,2026-12-25
+Miami,FL,Cleveland Clinic Weston Hospital,494,494,https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges,2026-12-25
+Minneapolis-St. Paul,MN,Abbott Northwestern Hospital,431.81,431.81,https://www.allinahealth.org/patient-services/billing-insurance,2026-12-25
+Minneapolis-St. Paul,MN,Allina Health Buffalo Hospital,912.46,912.46,https://www.allinahealth.org/patient-services/billing-insurance,2026-12-25
+Minneapolis-St. Paul,MN,Allina Health Mercy Hospital,431.81,431.81,https://www.allinahealth.org/patient-services/billing-insurance,2026-12-25
+Minneapolis-St. Paul,MN,Allina Health Unity Hospital,431.81,431.81,https://www.allinahealth.org/patient-services/billing-insurance,2026-12-25
+Minneapolis-St. Paul,MN,North Memorial Health Maple Grove Hospital,243.47,243.47,https://northmemorial.com/cost-estimates/,2026-12-25
+Minneapolis-St. Paul,MN,North Memorial Health Robbinsdale Hospital,243.47,243.47,https://northmemorial.com/cost-estimates/,2026-12-25
+Nashville,TN,Vanderbilt Wilson County Hospital,257.52,257.52,https://www.vumc.org/pricetransparency,2026-12-25
+Nashville,TN,Metro Nashville General Hospital,163.2,163.2,https://nashvillegeneral.org/patient-visitor-info/patient-price-information-list,2026-12-25
+New Orleans,LA,St. Bernard Parish Hospital,109.12,109.12,https://www.ochsner.org/patients-visitors/billing-and-financial-services/estimates,2026-12-25
+New York,NY,NewYork-Presbyterian/Columbia University Irving Medical Center,75.75,75.75,https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency/standard-charges,2026-12-25
+New York,NY,NewYork-Presbyterian Weill Cornell Medical Center,75.75,75.75,https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency/standard-charges,2026-12-25
+New York,NY,NewYork-Presbyterian Allen Hospital,75.75,75.75,https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency/standard-charges,2026-12-25
+New York,NY,NewYork-Presbyterian Lower Manhattan Hospital,75.75,75.75,https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency/standard-charges,2026-12-25
+New York,NY,NewYork-Presbyterian Brooklyn Methodist Hospital,75.75,75.75,https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency/standard-charges,2026-12-25
+New York,NY,NYU Langone Tisch Hospital,96.69,96.69,https://med.nyu.edu/standard-charges/,2026-12-25
+New York,NY,NYU Langone Hospital - Brooklyn,96.69,96.69,https://med.nyu.edu/standard-charges/,2026-12-25
+New York,NY,Maimonides Medical Center,75,287,https://hospitalpricedisclosure.com/default.aspx?pi=zkz93A*_*EfGBBA9koWjdYHA*-*,2026-12-25
+Philadelphia,PA,Jefferson Abington Hospital,98.21,98.21,https://www.jeffersonhealth.org/pay-my-bill/charge-description,2026-12-25
+Philadelphia,PA,Jefferson Bucks Hospital,98.94,98.94,https://www.jeffersonhealth.org/pay-my-bill/charge-description,2026-12-25
+Philadelphia,PA,Jefferson Cherry Hill Hospital,112.6,112.6,https://www.jeffersonhealth.org/pay-my-bill/charge-description,2026-12-25
+Philadelphia,PA,Bryn Mawr Hospital,181.6,181.6,https://www.mainlinehealth.org/patient-services/patient-billing/price-transparency,2026-12-25
+Philadelphia,PA,Paoli Hospital,181.6,181.6,https://www.mainlinehealth.org/patient-services/patient-billing/price-transparency,2026-12-25
+Phoenix,AZ,HonorHealth Deer Valley Medical Center,1067,1067,https://www.honorhealth.com/patients-visitors/average-pricing,2026-12-25
+Phoenix,AZ,HonorHealth John C. Lincoln Medical Center,1067,1067,https://www.honorhealth.com/patients-visitors/average-pricing,2026-12-25
+Phoenix,AZ,HonorHealth Sonoran Crossing Medical Center,1067,1067,https://www.honorhealth.com/patients-visitors/average-pricing,2026-12-25
+Phoenix,AZ,HonorHealth Scottsdale Osborn Medical Center,1067,1067,https://www.honorhealth.com/patients-visitors/average-pricing,2026-12-25
+Phoenix,AZ,Arizona General Hospital Mesa,734.32,734.32,https://www.commonspirit.org/patient-resources/dignity-health-arizona-price-transparency,2026-12-25
+Phoenix,AZ,Arizona General Hospital Laveen,605.33,605.33,https://www.commonspirit.org/patient-resources/dignity-health-arizona-price-transparency,2026-12-25
+Phoenix,AZ,Mercy Gilbert Medical Center,670.91,670.91,https://www.commonspirit.org/patient-resources/dignity-health-arizona-price-transparency,2026-12-25
+Phoenix,AZ,Valleywise Health Medical Center,106.79,106.79,https://valleywisehealth.org/patients/hospital-price-transparency/,2026-12-25
+Pittsburgh,PA,Allegheny General Hospital,970.52,970.52,https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges,2026-12-25
+Pittsburgh,PA,Allegheny Valley Hospital,884.73,884.73,https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges,2026-12-25
+Pittsburgh,PA,Canonsburg Hospital,896.22,896.22,https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges,2026-12-25
+Pittsburgh,PA,Forbes Hospital,896.22,896.22,https://www.ahn.org/patients-visitors/patients/financial-services/hospital-charges,2026-12-25
+Pittsburgh,PA,UPMC Magee,120,120,https://www.upmc.com/locations/hospitals/magee/patients-and-visitors/information-for-patients/cdm,2026-12-25
+Portland,OR,OHSU Hospital,230.1,230.1,https://www.ohsu.edu/health/billing-and-insurance,2026-12-25
+Portland,OR,Providence Milwaukie Hospital,75.75,75.75,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Portland,OR,Providence Newberg Medical Center,75.75,75.75,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Portland,OR,Providence Portland Medical Center,75.75,75.75,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Portland,OR,Providence St. Vincent Medical Center,75.75,75.75,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Raleigh-Durham,NC,Duke University Hospital,108,108,https://www.dukehealth.org/paying-for-care/what-duke-charges-services,2026-12-25
+Raleigh-Durham,NC,Duke Regional Hospital,108,108,https://www.dukehealth.org/paying-for-care/what-duke-charges-services,2026-12-25
+Raleigh-Durham,NC,Duke Raleigh Hospital,108,108,https://www.dukehealth.org/paying-for-care/what-duke-charges-services,2026-12-25
+Raleigh-Durham,NC,WakeMed Raleigh Campus,57,752.4,https://www.wakemed.org/patients-and-visitors/billing-and-insurance/price-transparency/,2026-12-25
+Raleigh-Durham,NC,WakeMed Cary Hospital,57,752.4,https://www.wakemed.org/patients-and-visitors/billing-and-insurance/price-transparency/,2026-12-25
+Sacramento,CA,Mercy General Hospital,458.75,458.75,https://www.commonspirit.org/patient-resources/dignity-health-sacramento-price-transparency,2026-12-25
+Sacramento,CA,Mercy Hospital of Folsom,927.17,927.17,https://www.commonspirit.org/patient-resources/dignity-health-sacramento-price-transparency,2026-12-25
+Sacramento,CA,Mercy San Juan Medical Center,559.72,559.72,https://www.commonspirit.org/patient-resources/dignity-health-sacramento-price-transparency,2026-12-25
+Sacramento,CA,Methodist Hospital of Sacramento,601.47,601.47,https://www.commonspirit.org/patient-resources/dignity-health-sacramento-price-transparency,2026-12-25
+San Diego,CA,Scripps Green Hospital,235.29,235.29,https://www.scripps.org/patients-and-visitors/billing/price-transparency,2026-12-25
+San Diego,CA,Scripps Memorial Hospital Encinitas,235.29,235.29,https://www.scripps.org/patients-and-visitors/billing/price-transparency,2026-12-25
+San Diego,CA,Scripps Mercy Hospital Chula Vista,235.29,235.29,https://www.scripps.org/patients-and-visitors/billing/price-transparency,2026-12-25
+San Diego,CA,Tri-City Medical Center,204.31,511.7,https://www.sharp.com/billing/estimate,2026-12-25
+San Francisco,CA,UCSF Medical Center at Parnassus,153.6,153.6,https://www.ucsfhealth.org/about/pricing-transparency,2026-12-25
+San Francisco,CA,UCSF Medical Center at Mount Zion,153.6,153.6,https://www.ucsfhealth.org/about/pricing-transparency,2026-12-25
+San Francisco,CA,UCSF Medical Center at Mission Bay,153.6,153.6,https://www.ucsfhealth.org/about/pricing-transparency,2026-12-25
+San Francisco,CA,Stanford Health Care,478,478,https://stanfordhealthcare.org/for-patients-visitors/price-transparency.html,2026-12-25
+San Francisco,CA,Stanford Health Care Tri-Valley,234,234,https://stanfordhealthcare.org/for-patients-visitors/price-transparency.html,2026-12-25
+San Francisco,CA,Valley Memorial Hospital - Livermore,234,234,https://stanfordhealthcare.org/for-patients-visitors/price-transparency.html,2026-12-25
+San Francisco,CA,El Camino Health Los Gatos,122.74,122.74,https://www.elcaminohealth.org/patients-visitors-guide/before-you-arrive/pricing-estimates/price-transparency,2026-12-25
+San Francisco,CA,El Camino Health Mountain View,122.74,122.74,https://www.elcaminohealth.org/patients-visitors-guide/before-you-arrive/pricing-estimates/price-transparency,2026-12-25
+San Francisco,CA,Sequoia Hospital,166.82,166.82,https://www.commonspirit.org/patient-resources/dignity-health-bay-price-transparency,2026-12-25
+Seattle,WA,Providence Regional Medical Center Everett,120.64,120.64,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,Providence Everett Pacific Campus,120.64,120.64,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,Swedish First Hill,132.96,239.52,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,Swedish Ballard,132.96,239.52,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,Swedish Mill Creek,132.96,239.52,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,Swedish Redmond,132.96,239.52,https://www.providence.org/billing-support/pricing-transparency,2026-12-25
+Seattle,WA,St. Anthony Hospital,69.6,69.6,https://www.vmfh.org/billing-insurance/price-transparency,2026-12-25
+Seattle,WA,St. Joseph Medical Center,75,75,https://www.vmfh.org/billing-insurance/price-transparency,2026-12-25
+Seattle,WA,Virginia Mason Medical Center,64.22,64.22,https://www.vmfh.org/billing-insurance/price-transparency,2026-12-25
+Seattle,WA,St. Anne Hospital,69.67,69.67,https://www.vmfh.org/billing-insurance/price-transparency,2026-12-25
+Seattle,WA,Valley Medical Center (Renton),243.6,243.6,https://www.valleymed.org/patients--visitors/billing-and-insurance/price-transparency,2026-12-25
+St. Louis,MO,SSM Health DePaul Hospital,88.55,88.55,https://www.ssmhealth.com/resources/pay-my-bill/price-estimate/price-transparency,2026-12-25
+St. Louis,MO,SSM Health Saint Louis University Hospital,1295.25,1295.25,https://www.ssmhealth.com/resources/pay-my-bill/price-estimate/price-transparency,2026-12-25
+St. Louis,MO,SSM Health St. Clare Hospital (Fenton),88.55,88.55,https://www.ssmhealth.com/resources/pay-my-bill/price-estimate/price-transparency,2026-12-25
+St. Louis,MO,SSM Health St. Joseph Hospital (Lake Saint Louis),88.55,88.55,https://www.ssmhealth.com/resources/pay-my-bill/price-estimate/price-transparency,2026-12-25
+St. Louis,MO,Mercy Hospital Jefferson,84.5,84.5,https://www.mercy.net/forms/items-and-services-files/,2026-12-25
+St. Louis,MO,Mercy Hospital St. Louis,84.5,84.5,https://www.mercy.net/forms/items-and-services-files/,2026-12-25
+St. Louis,MO,Mercy Hospital South,84.5,84.5,https://www.mercy.net/forms/items-and-services-files/,2026-12-25
+St. Louis,MO,Mercy Hospital Washington,84.5,84.5,https://www.mercy.net/forms/items-and-services-files/,2026-12-25
+Tampa,FL,Tampa General Hospital,341.6,341.6,https://www.tgh.org/patients-visitors/billing-insurance/hospital-services--charges#price-transparency,2026-12-25
+"Washington, DC",DC,Inova Alexandria Hospital,364,364,https://www.inova.org/patient-and-visitor-information/hospital-charges,2026-12-25
+"Washington, DC",DC,Inova Fairfax Hospital,364,364,https://www.inova.org/patient-and-visitor-information/hospital-charges,2026-12-25
+"Washington, DC",DC,Inova Fair Oaks Hospital,364,364,https://www.inova.org/patient-and-visitor-information/hospital-charges,2026-12-25
+"Washington, DC",DC,Inova Loudoun Hospital,364,364,https://www.inova.org/patient-and-visitor-information/hospital-charges,2026-12-25

@@ -2,8 +2,8 @@
   "schema_version": "2027.2",
   "license": "CC BY 4.0",
   "source": "https://longevityfrontier.co/labs/tests",
-  "updated": "2026-12-23",
-  "count": 66,
+  "updated": "2026-12-24",
+  "count": 68,
   "note": "One test ordered alone at Quest or Labcorp, with the seller's order or draw fee, without any discount code. BioReference (New York, New Jersey) prices are in lab-test-prices.csv.",
   "biomarkers": [
     {
@@ -20,25 +20,25 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 14.59,
       "medicare_pays_lab_2026_usd": 21.09,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/apob"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/apob-blood-test"
     },
     {
       "slug": "lpa",
       "name": "Lipoprotein(a)",
       "short_name": "Lp(a)",
       "group": "Heart",
-      "lowest_total_usd": 28,
+      "lowest_total_usd": 24,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 16,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 51.9,
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 11.54,
       "medicare_pays_lab_2026_usd": 14.32,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/lpa"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/lipoprotein-a-test"
     },
     {
       "slug": "lipid-panel",
@@ -55,7 +55,7 @@
       "insurers_paid_lab_2025_middle_usd": 10.85,
       "medicare_pays_lab_2026_usd": 13.39,
       "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/lipid-panel"
+      "url": "https://longevityfrontier.co/labs/tests/lipid-panel-cholesterol-test"
     },
     {
       "slug": "hs-crp",
@@ -71,8 +71,8 @@
       "sellers_compared": 11,
       "insurers_paid_lab_2025_middle_usd": 10.38,
       "medicare_pays_lab_2026_usd": 12.95,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/hs-crp"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/hs-crp-test"
     },
     {
       "slug": "homocysteine",
@@ -88,7 +88,7 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 13.8,
       "medicare_pays_lab_2026_usd": 17.92,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/homocysteine-test"
     },
     {
@@ -122,7 +122,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 31.49,
       "medicare_pays_lab_2026_usd": 46.31,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/lp-pla2"
     },
     {
@@ -139,7 +139,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": null,
       "medicare_pays_lab_2026_usd": null,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/oxidized-ldl"
     },
     {
@@ -147,16 +147,16 @@
       "name": "Trimethylamine N-oxide",
       "short_name": "TMAO",
       "group": "Heart",
-      "lowest_total_usd": 42,
+      "lowest_total_usd": 40,
       "lowest_seller": "GoodLabs",
-      "lab": "Quest",
-      "price_usd": 30,
-      "order_fee_usd": 12,
+      "lab": "Labcorp",
+      "price_usd": 32,
+      "order_fee_usd": 8,
       "highest_total_usd": 169,
       "sellers_compared": 5,
       "insurers_paid_lab_2025_middle_usd": null,
       "medicare_pays_lab_2026_usd": null,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/tmao"
     },
     {
@@ -173,7 +173,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 7.42,
       "medicare_pays_lab_2026_usd": 9.72,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/fibrinogen"
     },
     {
@@ -190,8 +190,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 8.25,
       "medicare_pays_lab_2026_usd": 9.71,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/hba1c"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/a1c-test"
     },
     {
       "slug": "fasting-insulin",
@@ -207,8 +207,8 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 9,
       "medicare_pays_lab_2026_usd": 11.43,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/fasting-insulin"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/fasting-insulin-test"
     },
     {
       "slug": "fasting-glucose",
@@ -224,7 +224,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 3.73,
       "medicare_pays_lab_2026_usd": 3.93,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/fasting-glucose"
     },
     {
@@ -232,16 +232,16 @@
       "name": "Uric acid",
       "short_name": "Uric acid",
       "group": "Blood sugar and organs",
-      "lowest_total_usd": 16.7,
-      "lowest_seller": "Own Your Labs",
+      "lowest_total_usd": 14,
+      "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
-      "price_usd": 10.7,
-      "order_fee_usd": 6,
+      "price_usd": 6,
+      "order_fee_usd": 8,
       "highest_total_usd": 49,
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 3.75,
       "medicare_pays_lab_2026_usd": 4.52,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/uric-acid-test"
     },
     {
@@ -258,7 +258,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 16.83,
       "medicare_pays_lab_2026_usd": 20.81,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/c-peptide"
     },
     {
@@ -275,8 +275,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 9.11,
       "medicare_pays_lab_2026_usd": 10.56,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/cmp"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/cmp-blood-test"
     },
     {
       "slug": "cbc-with-differential",
@@ -292,8 +292,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 6.89,
       "medicare_pays_lab_2026_usd": 7.77,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/cbc-with-differential"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/cbc-blood-test"
     },
     {
       "slug": "hepatic-liver-panel",
@@ -309,7 +309,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 7.06,
       "medicare_pays_lab_2026_usd": 8.17,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/hepatic-liver-panel"
     },
     {
@@ -317,16 +317,16 @@
       "name": "Gamma-glutamyl transferase",
       "short_name": "GGT",
       "group": "Blood sugar and organs",
-      "lowest_total_usd": 16.7,
-      "lowest_seller": "Own Your Labs",
+      "lowest_total_usd": 15,
+      "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
-      "price_usd": 10.7,
-      "order_fee_usd": 6,
+      "price_usd": 7,
+      "order_fee_usd": 8,
       "highest_total_usd": 59,
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 5.77,
       "medicare_pays_lab_2026_usd": 7.2,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/ggt"
     },
     {
@@ -334,16 +334,16 @@
       "name": "Cystatin C with eGFR",
       "short_name": "Cystatin C",
       "group": "Blood sugar and organs",
-      "lowest_total_usd": 33,
+      "lowest_total_usd": 29,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 21,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 255,
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 13.38,
       "medicare_pays_lab_2026_usd": 18.52,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/cystatin-c"
     },
     {
@@ -351,16 +351,16 @@
       "name": "Urine albumin-to-creatinine ratio",
       "short_name": "uACR",
       "group": "Blood sugar and organs",
-      "lowest_total_usd": 23,
+      "lowest_total_usd": 20,
       "lowest_seller": "GoodLabs",
-      "lab": "Quest",
-      "price_usd": 11,
-      "order_fee_usd": 12,
+      "lab": "Labcorp",
+      "price_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 79,
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 9.21,
       "medicare_pays_lab_2026_usd": 10.96,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/uacr-kidney-urine"
     },
     {
@@ -377,7 +377,7 @@
       "sellers_compared": 5,
       "insurers_paid_lab_2025_middle_usd": 5.68,
       "medicare_pays_lab_2026_usd": 6.51,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/creatine-kinase"
     },
     {
@@ -385,16 +385,16 @@
       "name": "Lipase",
       "short_name": "Lipase",
       "group": "Blood sugar and organs",
-      "lowest_total_usd": 17,
+      "lowest_total_usd": 16,
       "lowest_seller": "GoodLabs",
-      "lab": "Quest",
-      "price_usd": 5,
-      "order_fee_usd": 12,
+      "lab": "Labcorp",
+      "price_usd": 8,
+      "order_fee_usd": 8,
       "highest_total_usd": 71.5,
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 6.1,
       "medicare_pays_lab_2026_usd": 6.89,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/lipase"
     },
     {
@@ -411,7 +411,7 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": null,
       "medicare_pays_lab_2026_usd": null,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/leptin"
     },
     {
@@ -428,8 +428,8 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 11.45,
       "medicare_pays_lab_2026_usd": 13.63,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/ferritin"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/ferritin-test"
     },
     {
       "slug": "iron-tibc",
@@ -445,7 +445,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 12.49,
       "medicare_pays_lab_2026_usd": 15.21,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/iron-tibc"
     },
     {
@@ -462,8 +462,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 24.12,
       "medicare_pays_lab_2026_usd": 29.6,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/vitamin-d"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/vitamin-d-test"
     },
     {
       "slug": "vitamin-b12",
@@ -479,7 +479,7 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 12.52,
       "medicare_pays_lab_2026_usd": 15.08,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/vitamin-b12"
     },
     {
@@ -496,7 +496,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 11.89,
       "medicare_pays_lab_2026_usd": 14.7,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/folate"
     },
     {
@@ -504,16 +504,16 @@
       "name": "Red-cell magnesium",
       "short_name": "Magnesium RBC",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 20,
+      "lowest_total_usd": 16,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 8,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 72,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 6,
       "medicare_pays_lab_2026_usd": 6.7,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/magnesium-rbc"
     },
     {
@@ -521,16 +521,16 @@
       "name": "Serum zinc",
       "short_name": "Zinc",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 23,
+      "lowest_total_usd": 21,
       "lowest_seller": "GoodLabs",
-      "lab": "Quest",
-      "price_usd": 11,
-      "order_fee_usd": 12,
+      "lab": "Labcorp",
+      "price_usd": 13,
+      "order_fee_usd": 8,
       "highest_total_usd": 200.3,
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 9.21,
       "medicare_pays_lab_2026_usd": 11.39,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/zinc"
     },
     {
@@ -538,16 +538,16 @@
       "name": "Serum or plasma copper",
       "short_name": "Copper",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 26,
+      "lowest_total_usd": 22,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 14,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 63,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 10.11,
       "medicare_pays_lab_2026_usd": 12.41,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/copper"
     },
     {
@@ -564,7 +564,7 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": null,
       "medicare_pays_lab_2026_usd": null,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/iodine"
     },
     {
@@ -572,16 +572,16 @@
       "name": "Methylmalonic acid",
       "short_name": "MMA",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 36,
+      "lowest_total_usd": 32,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 24,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 123,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 14.92,
       "medicare_pays_lab_2026_usd": 21.21,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/methylmalonic-acid"
     },
     {
@@ -589,16 +589,16 @@
       "name": "Vitamin A (retinol)",
       "short_name": "Vitamin A",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 25,
+      "lowest_total_usd": 21,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 13,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 76,
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 9.39,
       "medicare_pays_lab_2026_usd": 11.61,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/vitamin-a"
     },
     {
@@ -606,16 +606,16 @@
       "name": "Whole-blood vitamin B1 (thiamine)",
       "short_name": "Vitamin B1",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 36,
+      "lowest_total_usd": 32,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 24,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 49.99,
       "sellers_compared": 4,
       "insurers_paid_lab_2025_middle_usd": 17.17,
       "medicare_pays_lab_2026_usd": 21.23,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/vitamin-b1"
     },
     {
@@ -623,16 +623,16 @@
       "name": "Plasma vitamin B6",
       "short_name": "Vitamin B6",
       "group": "Iron, vitamins and minerals",
-      "lowest_total_usd": 44,
+      "lowest_total_usd": 40,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 32,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 114,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 22.66,
       "medicare_pays_lab_2026_usd": 28.1,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/vitamin-b6"
     },
     {
@@ -649,7 +649,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 7.6,
       "medicare_pays_lab_2026_usd": 9.89,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/vitamin-c"
     },
     {
@@ -666,8 +666,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 14.9,
       "medicare_pays_lab_2026_usd": 16.8,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/tsh-thyroid"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/tsh-test"
     },
     {
       "slug": "free-t4",
@@ -683,7 +683,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 7.49,
       "medicare_pays_lab_2026_usd": 9.02,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/free-t4"
     },
     {
@@ -700,7 +700,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 13.57,
       "medicare_pays_lab_2026_usd": 16.94,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/free-t3"
     },
     {
@@ -717,7 +717,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 11.66,
       "medicare_pays_lab_2026_usd": 14.55,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/tpo-antibodies"
     },
     {
@@ -734,7 +734,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 12.74,
       "medicare_pays_lab_2026_usd": 15.91,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies"
     },
     {
@@ -742,16 +742,16 @@
       "name": "Reverse triiodothyronine",
       "short_name": "Reverse T3",
       "group": "Thyroid and hormones",
-      "lowest_total_usd": 30,
+      "lowest_total_usd": 26,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 18,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 69.7,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 12.35,
       "medicare_pays_lab_2026_usd": 15.76,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/reverse-t3"
     },
     {
@@ -768,8 +768,8 @@
       "sellers_compared": 10,
       "insurers_paid_lab_2025_middle_usd": 20.68,
       "medicare_pays_lab_2026_usd": 25.81,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/total-testosterone"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/testosterone-test"
     },
     {
       "slug": "free-total-testosterone",
@@ -785,24 +785,24 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 41.06,
       "medicare_pays_lab_2026_usd": 51.28,
-      "read_on": "2026-12-23",
-      "url": "https://longevityfrontier.co/labs/tests/total-testosterone"
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/testosterone-test"
     },
     {
       "slug": "dht",
       "name": "Dihydrotestosterone",
       "short_name": "DHT",
       "group": "Thyroid and hormones",
-      "lowest_total_usd": 46,
-      "lowest_seller": "CalaDX",
+      "lowest_total_usd": 43,
+      "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
-      "price_usd": 46,
-      "order_fee_usd": 0,
+      "price_usd": 35,
+      "order_fee_usd": 8,
       "highest_total_usd": 130,
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 21.64,
       "medicare_pays_lab_2026_usd": 29.28,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/dht"
     },
     {
@@ -819,7 +819,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 22.35,
       "medicare_pays_lab_2026_usd": 27.94,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/estradiol"
     },
     {
@@ -836,7 +836,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 17.33,
       "medicare_pays_lab_2026_usd": 21.73,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/shbg"
     },
     {
@@ -853,7 +853,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 17.33,
       "medicare_pays_lab_2026_usd": 22.23,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/dhea-s-test"
     },
     {
@@ -870,7 +870,7 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 16.69,
       "medicare_pays_lab_2026_usd": 20.86,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/progesterone"
     },
     {
@@ -878,16 +878,16 @@
       "name": "Pregnenolone",
       "short_name": "Pregnenolone",
       "group": "Thyroid and hormones",
-      "lowest_total_usd": 35,
+      "lowest_total_usd": 31,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 23,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 171,
       "sellers_compared": 5,
       "insurers_paid_lab_2025_middle_usd": 16.43,
       "medicare_pays_lab_2026_usd": 20.67,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/pregnenolone"
     },
     {
@@ -904,7 +904,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 26.76,
       "medicare_pays_lab_2026_usd": 38.62,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/amh"
     },
     {
@@ -921,7 +921,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 14.89,
       "medicare_pays_lab_2026_usd": 18.58,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/fsh"
     },
     {
@@ -938,7 +938,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 14.82,
       "medicare_pays_lab_2026_usd": 18.52,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/lh"
     },
     {
@@ -955,7 +955,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 15.52,
       "medicare_pays_lab_2026_usd": 19.38,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/prolactin"
     },
     {
@@ -972,7 +972,7 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 13.53,
       "medicare_pays_lab_2026_usd": 16.3,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/cortisol"
     },
     {
@@ -989,7 +989,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 35.98,
       "medicare_pays_lab_2026_usd": 41.28,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/pth"
     },
     {
@@ -997,16 +997,16 @@
       "name": "Insulin-like growth factor 1",
       "short_name": "IGF-1",
       "group": "Thyroid and hormones",
-      "lowest_total_usd": 36,
+      "lowest_total_usd": 32,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 24,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 139,
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 16.46,
       "medicare_pays_lab_2026_usd": 21.26,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/igf-1-test"
     },
     {
@@ -1023,7 +1023,7 @@
       "sellers_compared": 9,
       "insurers_paid_lab_2025_middle_usd": 15.46,
       "medicare_pays_lab_2026_usd": 18.39,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/psa-total"
     },
     {
@@ -1031,16 +1031,16 @@
       "name": "C-reactive protein, standard",
       "short_name": "CRP",
       "group": "Inflammation and immunity",
-      "lowest_total_usd": 17,
+      "lowest_total_usd": 14,
       "lowest_seller": "GoodLabs",
-      "lab": "Quest",
-      "price_usd": 5,
-      "order_fee_usd": 12,
+      "lab": "Labcorp",
+      "price_usd": 6,
+      "order_fee_usd": 8,
       "highest_total_usd": 43,
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 4.5,
       "medicare_pays_lab_2026_usd": 5.18,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/crp"
     },
     {
@@ -1048,16 +1048,16 @@
       "name": "Erythrocyte sedimentation rate",
       "short_name": "ESR (sed rate)",
       "group": "Inflammation and immunity",
-      "lowest_total_usd": 15,
+      "lowest_total_usd": 11,
       "lowest_seller": "GoodLabs",
       "lab": "Labcorp",
       "price_usd": 3,
-      "order_fee_usd": 12,
+      "order_fee_usd": 8,
       "highest_total_usd": 39,
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 2.3,
       "medicare_pays_lab_2026_usd": 2.7,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/sed-rate"
     },
     {
@@ -1074,7 +1074,7 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 9.85,
       "medicare_pays_lab_2026_usd": 12.09,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/ana"
     },
     {
@@ -1091,8 +1091,42 @@
       "sellers_compared": 6,
       "insurers_paid_lab_2025_middle_usd": 4.71,
       "medicare_pays_lab_2026_usd": 5.67,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/rheumatoid-factor"
+    },
+    {
+      "slug": "alzheimers-blood-test",
+      "name": "Alzheimer's blood test (p-tau217)",
+      "short_name": "p-tau217",
+      "group": "Brain and memory",
+      "lowest_total_usd": 203,
+      "lowest_seller": "GoodLabs",
+      "lab": "Labcorp",
+      "price_usd": 195,
+      "order_fee_usd": 8,
+      "highest_total_usd": 282,
+      "sellers_compared": 3,
+      "insurers_paid_lab_2025_middle_usd": null,
+      "medicare_pays_lab_2026_usd": null,
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/alzheimers-blood-test"
+    },
+    {
+      "slug": "apoe-gene-test",
+      "name": "APOE gene test (e2, e3, e4)",
+      "short_name": "APOE gene",
+      "group": "Brain and memory",
+      "lowest_total_usd": 120.84,
+      "lowest_seller": "Mito Health",
+      "lab": "Quest",
+      "price_usd": 105.84,
+      "order_fee_usd": 15,
+      "highest_total_usd": 228.9,
+      "sellers_compared": 5,
+      "insurers_paid_lab_2025_middle_usd": null,
+      "medicare_pays_lab_2026_usd": null,
+      "read_on": "2026-12-24",
+      "url": "https://longevityfrontier.co/labs/tests/apoe-gene-test"
     },
     {
       "slug": "lead",
@@ -1108,7 +1142,7 @@
       "sellers_compared": 8,
       "insurers_paid_lab_2025_middle_usd": 9.69,
       "medicare_pays_lab_2026_usd": 12.11,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/lead"
     },
     {
@@ -1125,7 +1159,7 @@
       "sellers_compared": 7,
       "insurers_paid_lab_2025_middle_usd": 12.52,
       "medicare_pays_lab_2026_usd": 16.26,
-      "read_on": "2026-12-23",
+      "read_on": "2026-12-24",
       "url": "https://longevityfrontier.co/labs/tests/mercury"
     }
   ]
