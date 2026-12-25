@@ -207,3 +207,8 @@ Public open-data mirrors of the 2026 US hospital cash-price and self-order blood
 An archived snapshot of the December 2026 benchmark is at [doi.org/10.5281/zenodo.25409271](https://doi.org/10.5281/zenodo.25409271).
 
 Educational only, not medical advice. Prices change and can differ by ZIP code, so check the cart before paying.
+
+## January 2027 baseline panels & 21-membership test matrix
+
+- **21-plan biomarker matrix (25 December 2026):** [`data/membership-test-matrix.csv`](data/membership-test-matrix.csv) and [`data/membership-test-matrix.json`](data/membership-test-matrix.json) compare 21 US blood-test memberships and one-time panels (Function Health, Superpower, WHOOP Advanced Labs, Oura Health Panels, InsideTracker, Everlywell 360, Vitals Vault, CalaDX, Mito Health, Levels, Marek Health, and more) across 66 standard clinical tests.
+- **January 2027 baseline tracks:** [`docs/january-2027-baseline-panels-and-memberships.md`](docs/january-2027-baseline-panels-and-memberships.md) compares 8 starter baseline tracks (5-test core, 10-test comprehensive, ApoB + Lp(a), metabolic & insulin, men's and women's hormones, thyroid, and PhenoAge biological age). Interactive workflows: [January 2027 blood test checklist](https://longevityfrontier.co/labs/new-year-blood-test-checklist) and [which membership tests what](https://longevityfrontier.co/labs/what-memberships-test).
