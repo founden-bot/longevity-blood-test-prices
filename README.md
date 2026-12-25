@@ -202,6 +202,8 @@ Older files in `data/`, `docs/` and `reports/` are snapshots from November and D
 
 > Longevity Review. *US blood test prices without insurance: 68 blood tests at 12 US sellers*. Read December 24, 2026. https://longevityfrontier.co/labs/tests. CC BY 4.0.
 
+Public open-data mirrors of the 2026 US hospital cash-price and self-order blood-test tables (CC BY 4.0): [Kaggle](https://www.kaggle.com/datasets/longevityreview/us-hospital-cash-prices-blood-and-calcium-2026), [Hugging Face](https://huggingface.co/datasets/longevityreview/us-hospital-cash-prices-blood-work-calcium-scan-2026), [Internet Archive](https://archive.org/details/us-hospital-cash-prices-blood-work-calcium-scan-2026), and OpenML ([calcium scans #48610](https://www.openml.org/d/48610), [hospital blood work #48611](https://www.openml.org/d/48611)).
+
 An archived snapshot of the December 2026 benchmark is at [doi.org/10.5281/zenodo.25409271](https://doi.org/10.5281/zenodo.25409271).
 
 Educational only, not medical advice. Prices change and can differ by ZIP code, so check the cart before paying.
