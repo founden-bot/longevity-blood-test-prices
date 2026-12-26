@@ -8,6 +8,10 @@ Newest prices read December 24, 2026. The live comparison, for any set of tests 
 
 Ten verifiable 1200x630 visual comparison cards (CC BY 4.0) and 49 structured Q&A evidence answers covering fresh January 2027 HSA/FSA funds, reset deductibles, the 5-test longevity baseline, Levine PhenoAge vs DNA methylation kits, ApoB + Lp(a) heart risk, 21 blood-test memberships vs DIY, metabolic/insulin panels, men's and women's hormones, single-test markups, and New York / New Jersey BioReference access:
 
+![2027 Longevity Blood Panels Overview: $40.50 to $134.10 All-In](cards/2027-longevity-blood-panels-overview.png)
+
+![2027 Blood-Test Memberships ($199-$399/yr) vs Pay-Per-Test DIY ($62.10)](cards/membership-vs-diy-2027.png)
+
 ![Same Lab Draw, Price Spread Across US Websites (2027)](cards/single-biomarker-spread-2027.png)
 
 - **Visual cards hub & live state pricing**: [longevityfrontier.co/labs/cost-cards](https://longevityfrontier.co/labs/cost-cards)
