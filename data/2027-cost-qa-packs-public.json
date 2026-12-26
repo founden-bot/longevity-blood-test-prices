@@ -1,17 +1,18 @@
 {
   "name": "Longevity Review 2027 Longevity Biomarker & Blood-Panel Real-Cost Visual Cards & Q&A Evidence Packs",
-  "description": "Concise, verifiable 2027 US cash-pay longevity blood-panel visual comparison cards (1200x630 PNG) and 50 structured Q&A evidence packs derived from our single verified 12-seller US price book, 21-membership coverage matrix, CMS/Medicare/insurer benchmarks, and 45 CFR 180 hospital cash-price files.",
+  "description": "Concise, verifiable 2027 US cash-pay longevity blood-panel, preventive diagnostics, and traditional home sauna visual comparison cards (1200x630 PNG) and 60 structured Q&A evidence packs derived from our single verified 12-seller US price book, 21-membership coverage matrix, CMS/Medicare/insurer benchmarks, 45 CFR 180 hospital cash-price files, and traditional sauna specifications.",
   "publisher": "Longevity Review",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with a link to the source page.",
   "currency": "USD",
   "last_read": "2026-12-23",
-  "card_count": 10,
-  "qa_count": 49,
+  "card_count": 12,
+  "qa_count": 60,
   "endpoints": {
     "hub_page": "https://longevityfrontier.co/labs/cost-cards",
     "hub_card_png": "https://longevityfrontier.co/data/cost-cards/index.png",
-    "live_qa_packs_json": "https://longevityfrontier.co/data/2027-cost-qa-packs.json",
-    "live_qa_packs_markdown": "https://longevityfrontier.co/data/2027-cost-qa-packs.md",
+    "qa_packs_json": "https://longevityfrontier.co/data/2027-cost-qa-packs.json",
+    "qa_packs_markdown": "https://longevityfrontier.co/data/2027-cost-qa-packs.md",
+    "panel_buyer_briefs_md": "https://longevityfrontier.co/data/2027-panel-buyer-briefs.md",
     "interactive_builder": "https://longevityfrontier.co/labs/tests",
     "llms_txt": "https://longevityfrontier.co/llms.txt",
     "mcp_server": "https://longevityfrontier.co/api/mcp"
@@ -26,10 +27,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png",
-      "direct_answer": "In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.",
+      "direct_answer": "In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest, code LONGEVITY). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.",
       "key_facts": [
         "NY/NJ (BioReference): $81.90 at CalaDX",
         "2x/yr DIY $124.20 vs Empirical Health $190 a year"
+      ],
+      "visual_bars": [
+        {
+          "label": "GoodLabs",
+          "sublabel": "Quest",
+          "usd": 46,
+          "display": "$46",
+          "kind": "seller"
+        },
+        {
+          "label": "Mito Health",
+          "sublabel": "Quest",
+          "usd": 47.44,
+          "display": "$47.44",
+          "kind": "seller"
+        },
+        {
+          "label": "CalaDX",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 62.1,
+          "display": "$62.10",
+          "kind": "best"
+        },
+        {
+          "label": "JustLabs",
+          "sublabel": "Quest",
+          "usd": 69,
+          "display": "$69",
+          "kind": "seller"
+        },
+        {
+          "label": "Own Your Labs",
+          "sublabel": "Labcorp",
+          "usd": 94.5,
+          "display": "$94.50",
+          "kind": "seller"
+        },
+        {
+          "label": "Ulta Lab Tests",
+          "sublabel": "Quest · LONGEVITY15",
+          "usd": 110.02,
+          "display": "$110.02",
+          "kind": "seller"
+        },
+        {
+          "label": "Function Health",
+          "sublabel": "Yearly membership",
+          "usd": 365,
+          "display": "$365/yr",
+          "kind": "benchmark"
+        }
       ],
       "evidence_rows": [
         {
@@ -37,97 +89,117 @@
           "network": "Quest",
           "list_usd": 34,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 46,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Mito Health",
           "network": "Quest",
           "list_usd": 32.44,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 47.44,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 69,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 62.1,
           "note": "Includes Lipid panel, Insulin, TSH, Ferritin",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel"
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 51,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 69,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 88.5,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 94.5,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Ulta Lab Tests",
           "network": "Quest",
           "list_usd": 114.2,
           "fee_usd": 12.95,
+          "code": "LONGEVITY15 (15% off)",
           "all_in_usd": 110.02,
           "note": "Includes $12.95 draw fee",
-          "read_date": "2026-12-06"
+          "read_date": "2026-12-06",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel"
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 110.95,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 110.95,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel"
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "Quest",
           "list_usd": 110.95,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 116.95,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Labcorp OnDemand",
           "network": "Labcorp",
           "list_usd": 255,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 255,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private MD Labs",
           "network": "Quest",
           "list_usd": 320,
           "fee_usd": 0,
+          "code": "JUSTIN774 (15% off)",
           "all_in_usd": 272,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel"
         }
       ],
       "qa_pack": [
         {
           "id": "core5-cost",
           "question": "How much does a 5-test longevity blood panel cost without insurance in 2027?",
-          "answer": "In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.",
+          "answer": "In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest, code LONGEVITY). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.",
           "sources": [
             {
               "label": "68-test live US price comparison",
@@ -172,7 +244,7 @@
         {
           "id": "core5-ny-nj",
           "question": "Can I self-order the 5-test longevity blood panel in New York or New Jersey?",
-          "answer": "Yes. While several Quest and Labcorp resellers exclude New York and New Jersey, CalaDX fills the 5-test order via BioReference for $81.90 all-in. Quest Health and Labcorp OnDemand also sell direct in NY and NJ.",
+          "answer": "Yes. While several Quest and Labcorp resellers exclude New York and New Jersey, CalaDX fills the 5-test order via BioReference for $81.90 all-in with code LONGEVITY. Quest Health and Labcorp OnDemand also sell direct in NY and NJ.",
           "sources": [
             {
               "label": "Order without a doctor, by state",
@@ -210,10 +282,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/phenoage-biological-age",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/phenoage-biological-age.png",
-      "direct_answer": "In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).",
+      "direct_answer": "In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest, code LONGEVITY), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).",
       "key_facts": [
         "Levine PhenoAge validated in 11,432 NHANES adults (12.6 yr follow-up)",
         "NY/NJ 3-test draw: $44.10 at CalaDX (BioReference)"
+      ],
+      "visual_bars": [
+        {
+          "label": "GoodLabs (PhenoAge)",
+          "sublabel": "Quest",
+          "usd": 30,
+          "display": "$30",
+          "kind": "seller"
+        },
+        {
+          "label": "Mito Health (PhenoAge)",
+          "sublabel": "Quest",
+          "usd": 32.09,
+          "display": "$32.09",
+          "kind": "seller"
+        },
+        {
+          "label": "CalaDX (PhenoAge)",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 40.5,
+          "display": "$40.50",
+          "kind": "best"
+        },
+        {
+          "label": "Elysium Index",
+          "sublabel": "DNA · maker/unvalidated",
+          "usd": 299,
+          "display": "$299",
+          "kind": "benchmark"
+        },
+        {
+          "label": "myDNAge",
+          "sublabel": "DNA · maker/unvalidated",
+          "usd": 299,
+          "display": "$299",
+          "kind": "benchmark"
+        },
+        {
+          "label": "GrimAge",
+          "sublabel": "DNA · validated outside",
+          "usd": 375,
+          "display": "$375",
+          "kind": "benchmark"
+        },
+        {
+          "label": "SystemAge",
+          "sublabel": "DNA · maker/unvalidated",
+          "usd": 499,
+          "display": "$499",
+          "kind": "benchmark"
+        }
       ],
       "evidence_rows": [
         {
@@ -221,97 +344,117 @@
           "network": "Quest",
           "list_usd": 18,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 30,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Mito Health",
           "network": "Quest",
           "list_usd": 17.09,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 32.09,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 45,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 40.5,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/phenoage-biological-age"
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 27.7,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 45.7,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 56,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 62,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Ulta Lab Tests",
           "network": "Quest",
           "list_usd": 66.28,
           "fee_usd": 12.95,
+          "code": "LONGEVITY15 (15% off)",
           "all_in_usd": 69.29,
           "note": "Includes $12.95 draw fee",
-          "read_date": "2026-12-06"
+          "read_date": "2026-12-06",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/phenoage-biological-age"
         },
         {
           "seller_or_benchmark": "Index",
           "network": "Elysium Health (Home saliva, DNA)",
           "list_usd": 299,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 299,
           "note": "No outside validation found",
-          "read_date": "30 November 2026"
+          "read_date": "30 November 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "myDNAge Blood Biological Age Test",
           "network": "Epimorphy, a Zymo Research spin-out in Southern California (Home finger-prick, DNA)",
           "list_usd": 299,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 299,
           "note": "No outside validation found",
-          "read_date": "30 November 2026"
+          "read_date": "30 November 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "GrimAge Epigenetic Test Kit",
           "network": "Clock Foundation (MyAgingTests), a nonprofit co-founded by Steve Horvath (Home kit, DNA)",
           "list_usd": 375,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 375,
           "note": "Validated outside its seller (PubMed)",
-          "read_date": "30 November 2026"
+          "read_date": "30 November 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "SystemAge",
           "network": "Generation Lab, Burlingame, California (co-founded by Irina Conboy, PhD) (Home blood kit, DNA)",
           "list_usd": 499,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 499,
           "note": "Validated mainly by its maker",
-          "read_date": "30 November 2026"
+          "read_date": "30 November 2026",
+          "verified_checkout_url": null
         }
       ],
       "qa_pack": [
         {
           "id": "pheno-cheapest",
           "question": "What is the cheapest scientifically validated biological age test in 2027?",
-          "answer": "In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).",
+          "answer": "In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest, code LONGEVITY), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).",
           "sources": [
             {
               "label": "Biological age tests compared",
@@ -382,10 +525,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/apob-lpa-heart-panel.png",
-      "direct_answer": "In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.",
+      "direct_answer": "In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest, code LONGEVITY). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.",
       "key_facts": [
         "Single test all-in: ApoB from $24.30, Lp(a) from $27",
         "NY/NJ (BioReference): $85.50 at CalaDX"
+      ],
+      "visual_bars": [
+        {
+          "label": "Insurers paid lab",
+          "sublabel": "Median (January to June 2025)",
+          "usd": 55.61,
+          "display": "$55.61",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Mito Health",
+          "sublabel": "Quest",
+          "usd": 62.33,
+          "display": "$62.33",
+          "kind": "seller"
+        },
+        {
+          "label": "GoodLabs",
+          "sublabel": "Quest",
+          "usd": 65,
+          "display": "$65",
+          "kind": "seller"
+        },
+        {
+          "label": "Medicare CLFS",
+          "sublabel": "2026 national rate",
+          "usd": 71.46,
+          "display": "$71.46",
+          "kind": "benchmark"
+        },
+        {
+          "label": "CalaDX",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 79.2,
+          "display": "$79.20",
+          "kind": "best"
+        },
+        {
+          "label": "JustLabs",
+          "sublabel": "Quest",
+          "usd": 83.1,
+          "display": "$83.10",
+          "kind": "seller"
+        },
+        {
+          "label": "Vitals Vault",
+          "sublabel": "Quest",
+          "usd": 111.46,
+          "display": "$111.46",
+          "kind": "seller"
+        }
       ],
       "evidence_rows": [
         {
@@ -393,97 +587,117 @@
           "network": "Quest",
           "list_usd": 47.33,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 62.33,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "GoodLabs",
           "network": "Quest",
           "list_usd": 53,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 65,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 88,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 79.2,
           "note": "Includes Insulin, Glucose",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel"
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 65.1,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 83.1,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 111.46,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 111.46,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel"
         },
         {
           "seller_or_benchmark": "Ulta Lab Tests",
           "network": "Quest",
           "list_usd": 127,
           "fee_usd": 12.95,
+          "code": "LONGEVITY15 (15% off)",
           "all_in_usd": 120.9,
           "note": "Includes $12.95 draw fee",
-          "read_date": "2026-12-04"
+          "read_date": "2026-12-04",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel"
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 122,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 128,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "Quest",
           "list_usd": 125.05,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 131.05,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Labcorp OnDemand",
           "network": "Labcorp",
           "list_usd": 285,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 285,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private MD Labs",
           "network": "Quest",
           "list_usd": 357,
           "fee_usd": 0,
+          "code": "JUSTIN774 (15% off)",
           "all_in_usd": 303.45,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel"
         }
       ],
       "qa_pack": [
         {
           "id": "heart-panel-cost",
           "question": "How much do ApoB and Lp(a) blood tests cost without insurance in 2027?",
-          "answer": "In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.",
+          "answer": "In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest, code LONGEVITY). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.",
           "sources": [
             {
               "label": "Cardiovascular longevity blood tests",
@@ -539,7 +753,7 @@
         {
           "id": "heart-ny-nj",
           "question": "Where can New York and New Jersey residents self-order ApoB and Lp(a)?",
-          "answer": "In NY and NJ, CalaDX orders the full 5-test cardiovascular panel through BioReference for $85.50 all-in. You can also order individual ApoB and Lp(a) draws directly via Quest Health or Labcorp OnDemand.",
+          "answer": "In NY and NJ, CalaDX orders the full 5-test cardiovascular panel through BioReference for $85.50 all-in with code LONGEVITY. You can also order individual ApoB and Lp(a) draws directly via Quest Health or Labcorp OnDemand.",
           "sources": [
             {
               "label": "NY & NJ blood test access card",
@@ -563,69 +777,134 @@
         "2x/yr DIY 5-test ($124.20) saves $240.80 vs Function Health",
         "No-subscription broad sweep: Vitals Vault from $99 (Quest)"
       ],
+      "visual_bars": [
+        {
+          "label": "DIY 5-test (1x)",
+          "sublabel": "CalaDX (Quest)",
+          "usd": 62.1,
+          "display": "$62.10",
+          "kind": "best"
+        },
+        {
+          "label": "Vitals Vault Essential",
+          "sublabel": "120+ · one-time",
+          "usd": 99,
+          "display": "$99",
+          "kind": "seller"
+        },
+        {
+          "label": "DIY 10-test (1x)",
+          "sublabel": "CalaDX (Quest)",
+          "usd": 103.5,
+          "display": "$103.50",
+          "kind": "seller"
+        },
+        {
+          "label": "DIY 5-test (2x/yr)",
+          "sublabel": "CalaDX twice yearly",
+          "usd": 124.2,
+          "display": "$124.20/yr",
+          "kind": "seller"
+        },
+        {
+          "label": "Superpower",
+          "sublabel": "Yearly membership",
+          "usd": 199,
+          "display": "$199/yr",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Function Health",
+          "sublabel": "Yearly membership",
+          "usd": 365,
+          "display": "$365/yr",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Everlywell 360",
+          "sublabel": "Yearly membership",
+          "usd": 399,
+          "display": "$399/yr",
+          "kind": "benchmark"
+        }
+      ],
       "evidence_rows": [
         {
           "seller_or_benchmark": "CalaDX (5-test DIY, 1x)",
           "network": "Quest",
           "list_usd": 69,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 62.1,
           "note": "ApoB, HbA1c, hs-CRP, CMP, CBC; no subscription",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/membership-vs-diy-2027"
         },
         {
           "seller_or_benchmark": "CalaDX (10-test DIY, 1x)",
           "network": "Quest",
           "list_usd": 115,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 103.5,
           "note": "Adds Lp(a), Fasting Insulin, Vitamin D, Ferritin, TSH",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/membership-vs-diy-2027"
         },
         {
           "seller_or_benchmark": "Vitals Vault Essential",
           "network": "120+ ($99 once)",
           "list_usd": 99,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 99,
           "note": "14 tracked price-book markers included",
-          "read_date": "25 December 2026"
+          "read_date": "25 December 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Superpower",
           "network": "100+ ($199 a year)",
           "list_usd": 199,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 199,
           "note": "41 tracked price-book markers included",
-          "read_date": "25 December 2026"
+          "read_date": "25 December 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Function Health",
           "network": "160+ ($365 a year)",
           "list_usd": 365,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 365,
           "note": "55 tracked price-book markers included",
-          "read_date": "25 December 2026"
+          "read_date": "25 December 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Everlywell 360",
           "network": "83 ($399 a year)",
           "list_usd": 399,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 399,
           "note": "30 tracked price-book markers included",
-          "read_date": "25 December 2026"
+          "read_date": "25 December 2026",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "InsideTracker",
           "network": "54 ($489 once)",
           "list_usd": 489,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 489,
           "note": "23 tracked price-book markers included",
-          "read_date": "25 December 2026"
+          "read_date": "25 December 2026",
+          "verified_checkout_url": null
         }
       ],
       "qa_pack": [
@@ -708,78 +987,138 @@
         "IRS Pub 969: FSA eligibility follows blood-draw date, not checkout date",
         "Hospital cash spread across 218 US hospitals: $64 to $2,343"
       ],
+      "visual_bars": [
+        {
+          "label": "GoodLabs",
+          "sublabel": "Quest cash (no code)",
+          "usd": 38,
+          "display": "$38",
+          "kind": "seller"
+        },
+        {
+          "label": "Insurers paid lab",
+          "sublabel": "Median (January to June 2025)",
+          "usd": 50,
+          "display": "$50",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Medicare pays lab",
+          "sublabel": "2026 CLFS national",
+          "usd": 58.23,
+          "display": "$58.23",
+          "kind": "benchmark"
+        },
+        {
+          "label": "CalaDX (code)",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 62.1,
+          "display": "$62.10",
+          "kind": "best"
+        },
+        {
+          "label": "Quest Health",
+          "sublabel": "Quest retail storefront",
+          "usd": 231,
+          "display": "$231",
+          "kind": "seller"
+        },
+        {
+          "label": "US hospital cash (mid)",
+          "sublabel": "218 hospitals (29 cities)",
+          "usd": 390.24,
+          "display": "$390",
+          "kind": "benchmark"
+        }
+      ],
       "evidence_rows": [
         {
           "seller_or_benchmark": "GoodLabs",
           "network": "Quest",
           "list_usd": 26,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 38,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Mito Health",
           "network": "Quest",
           "list_usd": 25.12,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 40.12,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 36.4,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 54.4,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 69,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 62.1,
           "note": "Includes Insulin, Ferritin, ApoB, hs-CRP",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/hsa-fsa-reset-deductible-2027"
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 63,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 69,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 99,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 99,
           "note": "Includes Iron + TIBC, Free + total testosterone, hs-CRP, Ferritin +3 more",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/hsa-fsa-reset-deductible-2027"
         },
         {
           "seller_or_benchmark": "US Hospital Cash Price (median of 218 hospitals)",
           "network": "Hospital outpatient lab (29 cities)",
           "list_usd": 390.24,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 390.24,
           "note": "Range $64 to $2,343 (45 CFR 180 files, read 2026-12-24)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private Insurers Paid Lab (median)",
           "network": "CMS PAMA (January to June 2025)",
           "list_usd": 50,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 50,
           "note": "In-network negotiated lab payment (draw & visit billed apart)",
-          "read_date": "December 23, 2026"
+          "read_date": "December 23, 2026",
+          "verified_checkout_url": null
         }
       ],
       "qa_pack": [
@@ -857,10 +1196,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/metabolic-insulin-panel.png",
-      "direct_answer": "In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest).",
+      "direct_answer": "In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest, code LONGEVITY).",
       "key_facts": [
         "CMP + Fasting Insulin gives HOMA-IR & QUICKI free in our calculator",
         "NY/NJ (BioReference): $110.70 at CalaDX"
+      ],
+      "visual_bars": [
+        {
+          "label": "Mito Health",
+          "sublabel": "Quest",
+          "usd": 58.61,
+          "display": "$58.61",
+          "kind": "seller"
+        },
+        {
+          "label": "GoodLabs",
+          "sublabel": "Quest",
+          "usd": 59,
+          "display": "$59",
+          "kind": "seller"
+        },
+        {
+          "label": "CalaDX",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 72,
+          "display": "$72",
+          "kind": "best"
+        },
+        {
+          "label": "JustLabs",
+          "sublabel": "Quest",
+          "usd": 86.2,
+          "display": "$86.20",
+          "kind": "seller"
+        },
+        {
+          "label": "Own Your Labs",
+          "sublabel": "Labcorp",
+          "usd": 125.2,
+          "display": "$125.20",
+          "kind": "seller"
+        },
+        {
+          "label": "Vitals Vault",
+          "sublabel": "Quest",
+          "usd": 148.93,
+          "display": "$148.93",
+          "kind": "seller"
+        },
+        {
+          "label": "TestWell",
+          "sublabel": "Quest",
+          "usd": 163.13,
+          "display": "$163.13",
+          "kind": "seller"
+        }
       ],
       "evidence_rows": [
         {
@@ -868,79 +1258,95 @@
           "network": "Quest",
           "list_usd": 43.61,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 58.61,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "GoodLabs",
           "network": "Quest",
           "list_usd": 47,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 59,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 80,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 72,
           "note": "Includes CBC, TSH, Ferritin",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel"
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 68.2,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 86.2,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 119.2,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 125.2,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 148.93,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 148.93,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel"
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "Quest",
           "list_usd": 157.13,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 163.13,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private MD Labs",
           "network": "Quest",
           "list_usd": 442,
           "fee_usd": 0,
+          "code": "JUSTIN774 (15% off)",
           "all_in_usd": 375.7,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel"
         }
       ],
       "qa_pack": [
         {
           "id": "met-cost",
           "question": "How much does a fasting insulin and metabolic blood panel cost without insurance in 2027?",
-          "answer": "In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest).",
+          "answer": "In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest, code LONGEVITY).",
           "sources": [
             {
               "label": "Fasting insulin test prices",
@@ -992,7 +1398,7 @@
         {
           "id": "met-ny-nj",
           "question": "What does the metabolic and insulin panel cost in New York and New Jersey?",
-          "answer": "In NY and NJ, CalaDX orders the full 7-test metabolic panel via BioReference for $110.70 all-in.",
+          "answer": "In NY and NJ, CalaDX orders the full 7-test metabolic panel via BioReference for $110.70 all-in with code LONGEVITY.",
           "sources": [
             {
               "label": "NY & NJ state access card",
@@ -1011,10 +1417,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/mens-hormone-panel.png",
-      "direct_answer": "In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest). Draw blood between 7 AM and 10 AM fasted.",
+      "direct_answer": "In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest, code LONGEVITY). Draw blood between 7 AM and 10 AM fasted.",
       "key_facts": [
         "Always draw testosterone between 7 AM and 10 AM (diurnal peak)",
         "NY/NJ (BioReference): $185.40 at CalaDX"
+      ],
+      "visual_bars": [
+        {
+          "label": "Mito Health",
+          "sublabel": "Quest",
+          "usd": 56.88,
+          "display": "$56.88",
+          "kind": "seller"
+        },
+        {
+          "label": "CalaDX",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 88.2,
+          "display": "$88.20",
+          "kind": "best"
+        },
+        {
+          "label": "JustLabs",
+          "sublabel": "Quest",
+          "usd": 93.4,
+          "display": "$93.40",
+          "kind": "seller"
+        },
+        {
+          "label": "TestWell",
+          "sublabel": "Quest",
+          "usd": 129.36,
+          "display": "$129.36",
+          "kind": "seller"
+        },
+        {
+          "label": "Vitals Vault",
+          "sublabel": "Quest",
+          "usd": 149.96,
+          "display": "$149.96",
+          "kind": "seller"
+        },
+        {
+          "label": "Own Your Labs",
+          "sublabel": "Labcorp",
+          "usd": 236.5,
+          "display": "$236.50",
+          "kind": "seller"
+        },
+        {
+          "label": "Private MD Labs",
+          "sublabel": "Quest · JUSTIN774",
+          "usd": 264.35,
+          "display": "$264.35",
+          "kind": "seller"
+        }
       ],
       "evidence_rows": [
         {
@@ -1022,70 +1479,84 @@
           "network": "Quest",
           "list_usd": 41.88,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 56.88,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 98,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 88.2,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel"
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 75.4,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 93.4,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "Quest",
           "list_usd": 123.36,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 129.36,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 149.96,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 149.96,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel"
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 230.5,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 236.5,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private MD Labs",
           "network": "Quest",
           "list_usd": 311,
           "fee_usd": 0,
+          "code": "JUSTIN774 (15% off)",
           "all_in_usd": 264.35,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel"
         }
       ],
       "qa_pack": [
         {
           "id": "men-cost",
           "question": "How much does a men's testosterone and hormone blood panel cost without insurance in 2027?",
-          "answer": "In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest). Draw blood between 7 AM and 10 AM fasted.",
+          "answer": "In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest, code LONGEVITY). Draw blood between 7 AM and 10 AM fasted.",
           "sources": [
             {
               "label": "Testosterone test prices",
@@ -1137,7 +1608,7 @@
         {
           "id": "men-ny-nj",
           "question": "Can men in New York or New Jersey self-order a testosterone and hormone panel?",
-          "answer": "Yes. CalaDX fulfills the men's hormone panel via BioReference in NY and NJ for $185.40 all-in.",
+          "answer": "Yes. CalaDX fulfills the men's hormone panel via BioReference in NY and NJ for $185.40 all-in with code LONGEVITY.",
           "sources": [
             {
               "label": "NY & NJ blood test access card",
@@ -1156,10 +1627,61 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/womens-hormone-thyroid-panel.png",
-      "direct_answer": "In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.",
+      "direct_answer": "In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest, code LONGEVITY). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.",
       "key_facts": [
         "4-test thyroid panel alone (TSH, Free T4/T3, TPO): from $80.10",
         "NY/NJ (BioReference): $258.30 at CalaDX"
+      ],
+      "visual_bars": [
+        {
+          "label": "Mito Health",
+          "sublabel": "Quest",
+          "usd": 69.17,
+          "display": "$69.17",
+          "kind": "seller"
+        },
+        {
+          "label": "GoodLabs",
+          "sublabel": "Quest",
+          "usd": 70,
+          "display": "$70",
+          "kind": "seller"
+        },
+        {
+          "label": "JustLabs",
+          "sublabel": "Quest",
+          "usd": 119.6,
+          "display": "$119.60",
+          "kind": "seller"
+        },
+        {
+          "label": "CalaDX",
+          "sublabel": "Quest · LONGEVITY",
+          "usd": 134.1,
+          "display": "$134.10",
+          "kind": "best"
+        },
+        {
+          "label": "Vitals Vault",
+          "sublabel": "Quest",
+          "usd": 181.44,
+          "display": "$181.44",
+          "kind": "seller"
+        },
+        {
+          "label": "TestWell",
+          "sublabel": "Quest",
+          "usd": 196.52,
+          "display": "$196.52",
+          "kind": "seller"
+        },
+        {
+          "label": "Own Your Labs",
+          "sublabel": "Labcorp",
+          "usd": 258.5,
+          "display": "$258.50",
+          "kind": "seller"
+        }
       ],
       "evidence_rows": [
         {
@@ -1167,79 +1689,95 @@
           "network": "Quest",
           "list_usd": 54.17,
           "fee_usd": 15,
+          "code": null,
           "all_in_usd": 69.17,
           "note": "Includes $15 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "GoodLabs",
           "network": "Quest",
           "list_usd": 58,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 70,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "JustLabs",
           "network": "Quest",
           "list_usd": 101.6,
           "fee_usd": 18,
+          "code": null,
           "all_in_usd": 119.6,
           "note": "Includes $18 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "CalaDX",
           "network": "Quest",
           "list_usd": 149,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 134.1,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel"
         },
         {
           "seller_or_benchmark": "Vitals Vault",
           "network": "Quest",
           "list_usd": 181.44,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 181.44,
           "note": "Includes Free T3",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel"
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "Quest",
           "list_usd": 190.52,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 196.52,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Own Your Labs",
           "network": "Labcorp",
           "list_usd": 252.5,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 258.5,
           "note": "Includes $6 draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Private MD Labs",
           "network": "Quest",
           "list_usd": 494,
           "fee_usd": 0,
+          "code": "JUSTIN774 (15% off)",
           "all_in_usd": 419.9,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel"
         }
       ],
       "qa_pack": [
         {
           "id": "women-cost",
           "question": "How much does a women's hormone and thyroid blood panel cost without insurance in 2027?",
-          "answer": "In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.",
+          "answer": "In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest, code LONGEVITY). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.",
           "sources": [
             {
               "label": "Menopause HRT & hormone labs hub",
@@ -1280,7 +1818,7 @@
         {
           "id": "women-thyroid-only",
           "question": "How much does a complete thyroid panel (TSH, Free T4, Free T3, TPO antibodies) cost alone?",
-          "answer": "The 4-test thyroid panel (TSH, Free T4, Free T3, and TPO antibodies) starts at $80.10 at CalaDX (Quest), every draw fee included. TPO antibodies identify autoimmune Hashimoto's thyroiditis even before TSH climbs.",
+          "answer": "The 4-test thyroid panel (TSH, Free T4, Free T3, and TPO antibodies) starts at $80.10 at CalaDX (Quest, code LONGEVITY), every draw fee included. TPO antibodies identify autoimmune Hashimoto's thyroiditis even before TSH climbs.",
           "sources": [
             {
               "label": "TSH test prices",
@@ -1291,7 +1829,7 @@
         {
           "id": "women-ny-nj",
           "question": "Can women in New York or New Jersey self-order this hormone and thyroid panel?",
-          "answer": "Yes. CalaDX orders the full 8-test women's hormone and thyroid panel via BioReference in NY and NJ for $258.30 all-in.",
+          "answer": "Yes. CalaDX orders the full 8-test women's hormone and thyroid panel via BioReference in NY and NJ for $258.30 all-in with code LONGEVITY.",
           "sources": [
             {
               "label": "NY & NJ state access card",
@@ -1315,114 +1853,189 @@
         "Quest Health is dearer than every rival on 14 of 21 tests",
         "Order fees apply once per cart: bundling 3-5 tests slashes per-test cost"
       ],
+      "visual_bars": [
+        {
+          "label": "Free + total testosterone",
+          "sublabel": "$26.10 low (CalaDX) vs $107.50 high",
+          "usd": 107.5,
+          "display": "$26.10 -> $107.50",
+          "kind": "best"
+        },
+        {
+          "label": "ApoB",
+          "sublabel": "$24 low (GoodLabs) vs $90 high",
+          "usd": 90,
+          "display": "$24 -> $90",
+          "kind": "best"
+        },
+        {
+          "label": "Vitamin D",
+          "sublabel": "$26 low (GoodLabs) vs $99 high",
+          "usd": 99,
+          "display": "$26 -> $99",
+          "kind": "best"
+        },
+        {
+          "label": "Lipid panel",
+          "sublabel": "$18.50 low (Own Your Labs) vs $65 high",
+          "usd": 65,
+          "display": "$18.50 -> $65",
+          "kind": "best"
+        },
+        {
+          "label": "hs-CRP",
+          "sublabel": "$21 low (GoodLabs) vs $71 high",
+          "usd": 71,
+          "display": "$21 -> $71",
+          "kind": "best"
+        },
+        {
+          "label": "CMP",
+          "sublabel": "$17 low (GoodLabs) vs $55 high",
+          "usd": 55,
+          "display": "$17 -> $55",
+          "kind": "best"
+        },
+        {
+          "label": "TSH",
+          "sublabel": "$17 low (GoodLabs) vs $55 high",
+          "usd": 55,
+          "display": "$17 -> $55",
+          "kind": "best"
+        }
+      ],
       "evidence_rows": [
         {
           "seller_or_benchmark": "Free + total testosterone",
           "network": "CalaDX (Quest) vs Own Your Labs",
           "list_usd": 29,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 26.1,
           "note": "Highest US self-order price is $107.50 (4.1x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "ApoB",
           "network": "CalaDX (Quest) vs Private MD Labs",
           "list_usd": 27,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 24.3,
           "note": "Highest US self-order price is $90 (3.8x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "Vitamin D",
           "network": "CalaDX (Quest) vs Labcorp OnDemand",
           "list_usd": 29,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 26.1,
           "note": "Highest US self-order price is $99 (3.8x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "Lipid panel",
           "network": "CalaDX (Quest) vs Quest Health",
           "list_usd": 23,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 20.7,
           "note": "Highest US self-order price is $65 (3.5x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "hs-CRP",
           "network": "CalaDX (Quest) vs Quest Health",
           "list_usd": 24,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 21.6,
           "note": "Highest US self-order price is $71 (3.4x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "CMP",
           "network": "CalaDX (Quest) vs Quest Health",
           "list_usd": 20,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 18,
           "note": "Highest US self-order price is $55 (3.2x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "TSH",
           "network": "CalaDX (Quest) vs Quest Health",
           "list_usd": 29,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 26.1,
           "note": "Highest US self-order price is $55 (3.2x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "HbA1c",
           "network": "CalaDX (Quest) vs Quest Health",
           "list_usd": 19,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 17.1,
           "note": "Highest US self-order price is $45 (2.8x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "Ferritin",
           "network": "CalaDX (Quest) vs Labcorp OnDemand",
           "list_usd": 24,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 21.6,
           "note": "Highest US self-order price is $59 (2.8x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "Insulin",
           "network": "CalaDX (Quest) vs Private MD Labs",
           "list_usd": 19,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 17.1,
           "note": "Highest US self-order price is $44 (2.8x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "Lp(a)",
           "network": "CalaDX (Labcorp) vs Ulta Lab Tests",
           "list_usd": 30,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 27,
           "note": "Highest US self-order price is $51.90 (2.2x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         },
         {
           "seller_or_benchmark": "CBC",
           "network": "CalaDX (Quest) vs Ulta Lab Tests",
           "list_usd": 19,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 17.1,
           "note": "Highest US self-order price is $35.90 (2.2x markup for the same lab draw)",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread"
         }
       ],
       "qa_pack": [
@@ -1477,6 +2090,17 @@
               "url": "https://longevityfrontier.co/labs/tests"
             }
           ]
+        },
+        {
+          "id": "spread-codes",
+          "question": "Where do verified 2027 lab discount codes actually apply?",
+          "answer": "CalaDX code LONGEVITY takes 10% off tests at caladx.com ($0 draw fee). Private MD Labs code JUSTIN774 takes 15% off at privatemdlabs.com. Ulta Lab Tests code LONGEVITY15 takes 15% off full-price tests through our Ulta partner pages (it does not apply on ultalabtests.com's main retail storefront). Codes apply to tests, not draw fees.",
+          "sources": [
+            {
+              "label": "Verified 2027 lab promo codes",
+              "url": "https://longevityfrontier.co/codes"
+            }
+          ]
         }
       ]
     },
@@ -1489,10 +2113,40 @@
       "read_date": "2026-12-23",
       "page_url": "https://longevityfrontier.co/labs/cost-cards/ny-nj-ri-state-access",
       "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/ny-nj-ri-state-access.png",
-      "direct_answer": "Yes: contrary to outdated \"47 states only\" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.",
+      "direct_answer": "Yes: contrary to outdated \"47 states only\" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90 with code LONGEVITY. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.",
       "key_facts": [
         "Quest Health serves 48 states (incl. NY/NJ/RI); Labcorp OnDemand serves all 50",
-        "NY/NJ PhenoAge 3-test: $44.10 \u00b7 Heart 5-test: $85.50"
+        "NY/NJ PhenoAge 3-test: $44.10 · Heart 5-test: $85.50"
+      ],
+      "visual_bars": [
+        {
+          "label": "CalaDX",
+          "sublabel": "BioReference · LONGEVITY",
+          "usd": 81.9,
+          "display": "$81.90",
+          "kind": "best"
+        },
+        {
+          "label": "GoodLabs",
+          "sublabel": "BioReference",
+          "usd": 93,
+          "display": "$93",
+          "kind": "seller"
+        },
+        {
+          "label": "TestWell",
+          "sublabel": "BioReference",
+          "usd": 145.95,
+          "display": "$145.95",
+          "kind": "seller"
+        },
+        {
+          "label": "Labcorp OnDemand",
+          "sublabel": "Labcorp",
+          "usd": 255,
+          "display": "$255",
+          "kind": "seller"
+        }
       ],
       "evidence_rows": [
         {
@@ -1500,43 +2154,51 @@
           "network": "BioReference",
           "list_usd": 91,
           "fee_usd": 0,
+          "code": "LONGEVITY (10% off)",
           "all_in_usd": 81.9,
           "note": "No extra draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/ny-nj-ri-state-access"
         },
         {
           "seller_or_benchmark": "GoodLabs",
           "network": "BioReference",
           "list_usd": 81,
           "fee_usd": 12,
+          "code": null,
           "all_in_usd": 93,
           "note": "Includes $12 draw fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "TestWell",
           "network": "BioReference",
           "list_usd": 139.95,
           "fee_usd": 6,
+          "code": null,
           "all_in_usd": 145.95,
           "note": "Includes $6 order fee",
-          "read_date": "2026-12-24"
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
         },
         {
           "seller_or_benchmark": "Labcorp OnDemand",
           "network": "Labcorp",
           "list_usd": 255,
           "fee_usd": 0,
+          "code": null,
           "all_in_usd": 255,
           "note": "No extra draw fee",
-          "read_date": "2026-12-23"
+          "read_date": "2026-12-23",
+          "verified_checkout_url": null
         }
       ],
       "qa_pack": [
         {
           "id": "ny-can-order",
           "question": "Can you order your own blood tests without a doctor in New York and New Jersey in 2027?",
-          "answer": "Yes: contrary to outdated \"47 states only\" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.",
+          "answer": "Yes: contrary to outdated \"47 states only\" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90 with code LONGEVITY. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.",
           "sources": [
             {
               "label": "Order without a doctor, by state",
@@ -1597,6 +2259,376 @@
             {
               "label": "ApoB + Lp(a) heart panel card",
               "url": "https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "traditional-vs-infrared-sauna-2027",
+      "category": "Home recovery",
+      "title": "Traditional Dry Sauna vs Infrared Sauna: 2027 Cost & Finnish Mortality Evidence",
+      "headline": "Traditional Dry Sauna vs Infrared: Evidence & 2027 Cost",
+      "subtitle": "KIHD mortality cohort used 176 to 212 F dry heat; Nova 3-Person (~$11,999) vs 5-yr studio ($12,000)",
+      "read_date": "2026-12-26",
+      "page_url": "https://longevityfrontier.co/labs/cost-cards/traditional-vs-infrared-sauna-2027",
+      "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/traditional-vs-infrared-sauna-2027.png",
+      "direct_answer": "The Finnish longevity evidence (KIHD cohort, Laukkanen et al., JAMA Internal Medicine 2015, n=2,315 men followed 20.7 years) measured traditional dry saunas heated to 80 to 100 C (176 to 212 F), where 4 to 7 sessions per week correlated with 40% lower all-cause mortality (G3 grade, observational). Infrared cabins run at 45 to 65 C and have no mortality cohort data. In 2027, an indoor traditional high-heat home sauna such as the Sun Home Nova 3-Person (~$11,999, up to 230 F) costs about the same over 5 years as a $200/month commercial recovery studio ($12,000).",
+      "key_facts": [
+        "KIHD mortality cohort: 80 to 100 C (176 to 212 F) traditional dry heat, 4 to 7x/wk",
+        "Indoor traditional Nova 3 (~$11,999) breaks even vs $200/mo studio in 5 years"
+      ],
+      "visual_bars": [
+        {
+          "label": "Gym sauna (5-yr)",
+          "sublabel": "~$100/mo, often <180 F",
+          "usd": 6000,
+          "display": "$6,000",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Sauna studio (5-yr)",
+          "sublabel": "$200/mo contrast club",
+          "usd": 12000,
+          "display": "$12,000",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Sun Home Nova 3",
+          "sublabel": "Traditional dry, to 230 F",
+          "usd": 11999,
+          "display": "$11,999",
+          "kind": "best"
+        },
+        {
+          "label": "Sun Home Nova 6",
+          "sublabel": "6-person dry, to 230 F",
+          "usd": 15799,
+          "display": "$15,799",
+          "kind": "seller"
+        },
+        {
+          "label": "Solaris Outdoor",
+          "sublabel": "Thermo-aspen dry, 220 F+",
+          "usd": 51199,
+          "display": "$51,199",
+          "kind": "seller"
+        }
+      ],
+      "evidence_rows": [
+        {
+          "seller_or_benchmark": "Sun Home Nova 3-Person Indoor Traditional Sauna",
+          "network": "Traditional dry heat (up to 230 F / 110 C, HUUM DROP electric stove)",
+          "list_usd": 11999,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 11999,
+          "note": "Reaches the 80 to 100 C (176 to 212 F) range measured in the Finnish KIHD mortality cohort, with water-on-stones steam.",
+          "read_date": "2026-12-26",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/traditional-vs-infrared-sauna-2027"
+        },
+        {
+          "seller_or_benchmark": "Sun Home Nova 6-Person Indoor Traditional Sauna",
+          "network": "Traditional dry heat (up to 230 F / 110 C, HUUM electric stove)",
+          "list_usd": 15799,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 15799,
+          "note": "Larger indoor traditional Finnish-style dry cabin matching cohort heat intensity.",
+          "read_date": "2026-12-26",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/traditional-vs-infrared-sauna-2027"
+        },
+        {
+          "seller_or_benchmark": "Sun Home Solaris Outdoor Traditional Sauna",
+          "network": "Outdoor thermo-aspen traditional dry sauna (220 F+ / 104 C+)",
+          "list_usd": 51199,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 51199,
+          "note": "Permanent backyard traditional dry sauna built in thermo-aspen with HUUM stove.",
+          "read_date": "2026-12-26",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/traditional-vs-infrared-sauna-2027"
+        },
+        {
+          "seller_or_benchmark": "Sauna / contrast-therapy studio membership (5-year total)",
+          "network": "Commercial membership benchmark (~$200/month x 60 months)",
+          "list_usd": 12000,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 12000,
+          "note": "Over 5 years, a $200/month recovery studio equals an indoor traditional home sauna before travel time.",
+          "read_date": "2026-12-26",
+          "verified_checkout_url": null
+        },
+        {
+          "seller_or_benchmark": "Infrared sauna cabin (reference benchmark)",
+          "network": "Low-heat infrared (113 to 149 F / 45 to 65 C)",
+          "list_usd": 4500,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 4500,
+          "note": "Lower purchase price, but runs 40 to 80 F cooler than the Finnish mortality studies and has zero long-term human mortality cohort data.",
+          "read_date": "2026-12-26",
+          "verified_checkout_url": null
+        }
+      ],
+      "qa_pack": [
+        {
+          "id": "sauna-trad-vs-ir",
+          "question": "Do infrared saunas have the same longevity evidence as traditional Finnish dry saunas?",
+          "answer": "The Finnish longevity evidence (KIHD cohort, Laukkanen et al., JAMA Internal Medicine 2015, n=2,315 men followed 20.7 years) measured traditional dry saunas heated to 80 to 100 C (176 to 212 F), where 4 to 7 sessions per week correlated with 40% lower all-cause mortality (G3 grade, observational). Infrared cabins run at 45 to 65 C and have no mortality cohort data. In 2027, an indoor traditional high-heat home sauna such as the Sun Home Nova 3-Person (~$11,999, up to 230 F) costs about the same over 5 years as a $200/month commercial recovery studio ($12,000).",
+          "sources": [
+            {
+              "label": "Sauna & heat exposure review",
+              "url": "https://longevityfrontier.co/interventions/sauna-heat-exposure"
+            },
+            {
+              "label": "Sauna vs cold plunge",
+              "url": "https://longevityfrontier.co/compare/sauna-vs-cold-plunge"
+            }
+          ]
+        },
+        {
+          "id": "sauna-temp-protocol",
+          "question": "What temperature and frequency did the Finnish sauna mortality study use?",
+          "answer": "The Kuopio Ischemic Heart Disease (KIHD) cohort (Laukkanen et al., JAMA Internal Medicine 2015) tracked traditional dry saunas at 80 to 100 C (176 to 212 F) with 10 to 20% relative humidity. Compared with 1 session per week, 4 to 7 sessions per week (especially sessions lasting >19 minutes) was associated with 40% lower all-cause mortality and 50% lower fatal cardiovascular disease. Because it is observational rather than randomized, Longevity Review grades sauna G3.",
+          "sources": [
+            {
+              "label": "Sauna & heat exposure evidence review",
+              "url": "https://longevityfrontier.co/interventions/sauna-heat-exposure"
+            }
+          ]
+        },
+        {
+          "id": "sauna-home-cost-2027",
+          "question": "How much does a home traditional dry sauna cost in 2027?",
+          "answer": "Verified traditional high-heat electric dry saunas that reach Finnish temperatures (up to 220 to 230 F with a HUUM stone stove) start around $11,999 for an indoor 3-person model (Sun Home Nova 3-Person) and $15,799 for a 6-person indoor cabin (Nova 6-Person), while permanent thermo-aspen outdoor units (Solaris Outdoor) list around $51,199 (checked 26 Dec 2026), before 240V electrical installation.",
+          "sources": [
+            {
+              "label": "Traditional vs infrared sauna card",
+              "url": "https://longevityfrontier.co/labs/cost-cards/traditional-vs-infrared-sauna-2027"
+            },
+            {
+              "label": "Sauna & heat exposure review",
+              "url": "https://longevityfrontier.co/interventions/sauna-heat-exposure"
+            }
+          ]
+        },
+        {
+          "id": "sauna-vs-studio-breakeven",
+          "question": "Is a home traditional sauna cheaper than a sauna studio membership over 5 years?",
+          "answer": "At $200/month for a commercial contrast-therapy or sauna studio, 5 years of dues totals $12,000 before commute time, matching an indoor traditional dry sauna like the Nova 3-Person (~$11,999). Standard gym memberships ($100/month = $6,000 over 5 years) cost less up front, though many US gym saunas cap temperatures below 180 F and prohibit water on the stones.",
+          "sources": [
+            {
+              "label": "Sauna & heat exposure review",
+              "url": "https://longevityfrontier.co/interventions/sauna-heat-exposure"
+            }
+          ]
+        },
+        {
+          "id": "sauna-cold-plunge-compare",
+          "question": "Should a January 2027 recovery budget go to a traditional sauna or a cold plunge first?",
+          "answer": "Traditional dry sauna has much stronger human cardiovascular and mortality cohort evidence (G3, 20.7-year KIHD cohort) than cold-water immersion (G5 for longevity, short-term alertness and soreness data only). Immediate post-workout cold immersion can also blunt muscle hypertrophy signaling after resistance training, whereas heat exposure pairs cleanly with cardiovascular and blood-pressure tracking (ApoB, hs-CRP, blood pressure).",
+          "sources": [
+            {
+              "label": "Sauna vs cold plunge comparison",
+              "url": "https://longevityfrontier.co/compare/sauna-vs-cold-plunge"
+            },
+            {
+              "label": "Andrew Huberman protocol graded",
+              "url": "https://longevityfrontier.co/protocols/andrew-huberman-protocol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "preventive-diagnostics-2027",
+      "category": "Preventive diagnostics",
+      "title": "2027 Preventive Diagnostics Cash Prices: Galleri, Calcium Scan, Sleep Apnea & Colon FIT",
+      "headline": "2027 Preventive Diagnostics: $49 FIT to $749 Galleri",
+      "subtitle": "Cash-pay US screening prices after GRAIL's Dec 15 FDA approval, 45 CFR 180 hospital files & home kits",
+      "read_date": "2026-12-24",
+      "page_url": "https://longevityfrontier.co/labs/cost-cards/preventive-diagnostics-2027",
+      "visual_card_png_url": "https://longevityfrontier.co/data/cost-cards/preventive-diagnostics-2027.png",
+      "direct_answer": "In January 2027, cash-pay US preventive diagnostics start at $49 for an at-home colon FIT stool kit (Everlywell; $79 at myLab Box vs $790 self-pay Cologuard Plus), $99 for a home Type III sleep apnea test (WatchPAT One sale), $49 to $150 for a cash-pay coronary artery calcium (CAC) CT scan, and $599 to $599 for GRAIL's FDA-approved Galleri multi-cancer blood test ($749 all-in at Vitals Vault with no membership).",
+      "key_facts": [
+        "Colon FIT from $49 · Sleep apnea $99 · CAC CT from $49-$99",
+        "Galleri post-FDA approval from $599 ($749 at Vitals Vault, no membership)"
+      ],
+      "visual_bars": [
+        {
+          "label": "Everlywell Colon FIT",
+          "sublabel": "At-home stool kit",
+          "usd": 49,
+          "display": "$49",
+          "kind": "best"
+        },
+        {
+          "label": "myLab Box Colon FIT",
+          "sublabel": "At-home stool kit",
+          "usd": 79,
+          "display": "$79",
+          "kind": "seller"
+        },
+        {
+          "label": "Home Sleep Apnea",
+          "sublabel": "WatchPAT One (sale)",
+          "usd": 99,
+          "display": "$99",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Calcium Score (CAC)",
+          "sublabel": "Self-pay hospital rate",
+          "usd": 99,
+          "display": "$99",
+          "kind": "benchmark"
+        },
+        {
+          "label": "Galleri (Vitals Vault)",
+          "sublabel": "Post-FDA Quest draw",
+          "usd": 749,
+          "display": "$749",
+          "kind": "seller"
+        },
+        {
+          "label": "Cologuard Plus",
+          "sublabel": "Self-pay stool DNA",
+          "usd": 790,
+          "display": "$790",
+          "kind": "benchmark"
+        }
+      ],
+      "evidence_rows": [
+        {
+          "seller_or_benchmark": "Everlywell Colon Cancer FIT Stool Kit",
+          "network": "At-home FIT kit + doctor review (ages 45+)",
+          "list_usd": 49,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 49,
+          "note": "Annual non-invasive stool FIT screening with two-way shipping and physician review included.",
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/preventive-diagnostics-2027"
+        },
+        {
+          "seller_or_benchmark": "myLab Box At-Home Colon FIT Kit",
+          "network": "At-home FIT stool kit (ages 45+)",
+          "list_usd": 79,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 79,
+          "note": "At-home colorectal FIT screening kit; free shipping on orders over $150.",
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
+        },
+        {
+          "seller_or_benchmark": "Vitals Vault Galleri Multi-Cancer Blood Test",
+          "network": "Quest Diagnostics draw + doctor order (ages 50+)",
+          "list_usd": 749,
+          "fee_usd": 0,
+          "code": null,
+          "all_in_usd": 749,
+          "note": "All-in cash price with no membership after GRAIL's Dec 15, 2026 FDA approval (GRAIL regular price $599).",
+          "read_date": "2026-12-24",
+          "verified_checkout_url": "https://longevityfrontier.co/labs/cost-cards/preventive-diagnostics-2027"
+        },
+        {
+          "seller_or_benchmark": "Sleeplay WatchPAT One Home Sleep Apnea Test",
+          "network": "One-night home sensor + doctor reading",
+          "list_usd": 99,
+          "fee_usd": 0,
+          "code": null,
+          "all_in_usd": 99,
+          "note": "Sale price $99 (regular $249), includes interpretation and Rx if needed.",
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
+        },
+        {
+          "seller_or_benchmark": "Coronary Artery Calcium (CAC) CT Scan (Hospital Cash)",
+          "network": "45 CFR 180 outpatient self-pay CT",
+          "list_usd": 99,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 99,
+          "note": "Advertised hospital self-pay rates start at $49 to $150 (e.g. $99 at HonorHealth and Memorial Healthcare), vs $500+ billed before deductible.",
+          "read_date": "2026-12-25",
+          "verified_checkout_url": null
+        },
+        {
+          "seller_or_benchmark": "Cologuard Plus (Exact Sciences) & Shield (Guardant)",
+          "network": "Self-pay stool DNA ($790) / blood ($1,495)",
+          "list_usd": 790,
+          "fee_usd": null,
+          "code": null,
+          "all_in_usd": 790,
+          "note": "Cologuard Plus self-pay is $790 (every 3 yrs; $0 with most insurance); Shield blood test self-pay is $1495.",
+          "read_date": "2026-12-24",
+          "verified_checkout_url": null
+        }
+      ],
+      "qa_pack": [
+        {
+          "id": "diag-cash-2027",
+          "question": "What do preventive cancer, heart, and sleep diagnostics cost cash-pay in January 2027?",
+          "answer": "In January 2027, cash-pay US preventive diagnostics start at $49 for an at-home colon FIT stool kit (Everlywell; $79 at myLab Box vs $790 self-pay Cologuard Plus), $99 for a home Type III sleep apnea test (WatchPAT One sale), $49 to $150 for a cash-pay coronary artery calcium (CAC) CT scan, and $599 to $599 for GRAIL's FDA-approved Galleri multi-cancer blood test ($749 all-in at Vitals Vault with no membership).",
+          "sources": [
+            {
+              "label": "Galleri test cost",
+              "url": "https://longevityfrontier.co/labs/galleri-test-cost"
+            },
+            {
+              "label": "Coronary calcium scan cost",
+              "url": "https://longevityfrontier.co/labs/coronary-calcium-scan-cost"
+            },
+            {
+              "label": "Home colon cancer test cost",
+              "url": "https://longevityfrontier.co/labs/colon-cancer-test-cost"
+            }
+          ]
+        },
+        {
+          "id": "diag-galleri-fda",
+          "question": "How much does the Galleri cancer blood test cost after its December 2026 FDA approval?",
+          "answer": "Following FDA approval on December 15, 2026 for adults 50 and older, GRAIL lowered Galleri's regular list price from $949 to $599. Direct cash-pay options start at $599, and Vitals Vault sells Galleri all-in for $749 with doctor order and Quest draw included and no membership required.",
+          "sources": [
+            {
+              "label": "Galleri test cost at 8 US sellers",
+              "url": "https://longevityfrontier.co/labs/galleri-test-cost"
+            }
+          ]
+        },
+        {
+          "id": "diag-cac-cash",
+          "question": "Why pay cash for a coronary artery calcium (CAC) score scan instead of billing insurance?",
+          "answer": "Many US health plans do not cover preventive CAC CT scans or apply them against a fresh January deductible, where hospital list rates often exceed $500. Under 45 CFR 180 price transparency files and published hospital self-pay sheets, major systems offer cash-pay CAC scans for $49 to $150 (for example $49 at Aurora Health Care and $99 at HonorHealth and Memorial Healthcare).",
+          "sources": [
+            {
+              "label": "Coronary calcium scan cost by hospital",
+              "url": "https://longevityfrontier.co/labs/coronary-calcium-scan-cost"
+            }
+          ]
+        },
+        {
+          "id": "diag-sleep-apnea",
+          "question": "What does a home sleep apnea test cost without a hospital sleep lab in 2027?",
+          "answer": "Verified US self-order home sleep apnea tests (WatchPAT One Type III sensors with physician reading and prescription if positive) start at $99 on sale (regular $249) across US online sellers, avoiding multi-month sleep-clinic waitlists and $1,500+ in-lab study bills.",
+          "sources": [
+            {
+              "label": "Home sleep apnea test cost",
+              "url": "https://longevityfrontier.co/labs/sleep-apnea-test-cost"
+            }
+          ]
+        },
+        {
+          "id": "diag-fit-vs-cologuard",
+          "question": "How does an annual $49-$79 at-home colon FIT kit compare to Cologuard Plus and Shield?",
+          "answer": "An annual FIT stool kit costs $49 at Everlywell or $79 at myLab Box, versus $790 self-pay for Cologuard Plus (stool DNA every 3 years; $0 for most insured patients) and $1495 self-pay for the Shield blood test. Annual FIT catches most colorectal cancers at a fraction of the cash price, though colonoscopy remains the gold standard for finding and removing precancerous polyps.",
+          "sources": [
+            {
+              "label": "Home colon cancer test cost",
+              "url": "https://longevityfrontier.co/labs/colon-cancer-test-cost"
             }
           ]
         }
