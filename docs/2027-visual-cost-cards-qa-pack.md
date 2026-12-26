@@ -1,0 +1,426 @@
+# Longevity Review 2027 Longevity Biomarker & Blood-Panel Real-Cost Visual Cards & Q&A Evidence Packs
+
+> Concise, verifiable 2027 US cash-pay longevity blood-panel visual comparison cards (1200x630 PNG) and 50 structured Q&A evidence packs derived from our single verified 12-seller US price book, 21-membership coverage matrix, CMS/Medicare/insurer benchmarks, and 45 CFR 180 hospital cash-price files.
+
+Prices verified: 2026-12-23. Cards: 10. Structured Q&As: 49. License: CC BY 4.0.
+
+- Interactive visual cards & live state pricing hub: https://longevityfrontier.co/labs/cost-cards
+- Live structured Q&A pack (Markdown): https://longevityfrontier.co/data/2027-cost-qa-packs.md
+- Live structured Q&A pack (JSON): https://longevityfrontier.co/data/2027-cost-qa-packs.json
+- Interactive 68-test US lab price comparison: https://longevityfrontier.co/labs/tests
+- Zero-auth Remote MCP Server: https://longevityfrontier.co/api/mcp
+
+## Index of 10 Visual Real-Cost Comparison Cards (2027)
+
+| Card | Verified 2027 Headline | Visual Card PNG (1200x630) | Interactive Evidence Page |
+| :--- | :--- | :--- | :--- |
+| 2027 5-Test Longevity Blood Panel Real-Cost Comparison | 5-Test Longevity Panel: $46 to $272 All-In | [PNG](https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel) |
+| 2027 Biological Age Test Real Cost: PhenoAge Blood vs DNA Kits | Biological Age: $40.50 Blood PhenoAge vs $299-$499 DNA | [PNG](https://longevityfrontier.co/data/cost-cards/phenoage-biological-age.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/phenoage-biological-age) |
+| 2027 ApoB, Lp(a) & hs-CRP Heart Panel Real-Cost Comparison | ApoB + Lp(a) Heart Panel: $62.33 to $303.45 | [PNG](https://longevityfrontier.co/data/cost-cards/apob-lpa-heart-panel.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel) |
+| 2027 Blood-Test Memberships vs Pay-Per-Test DIY Real Cost | Memberships ($199-$399/yr) vs DIY ($62.10) | [PNG](https://longevityfrontier.co/data/cost-cards/membership-vs-diy-2027.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/membership-vs-diy-2027) |
+| 2027 Fresh HSA/FSA & Reset-Deductible Blood Test Cost Comparison | Same 5 Tests: $62.10 Online vs $390 Hospital Cash | [PNG](https://longevityfrontier.co/data/cost-cards/hsa-fsa-reset-deductible-2027.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/hsa-fsa-reset-deductible-2027) |
+| 2027 Metabolic & Fasting Insulin Blood Panel Cost Comparison | Metabolic & Insulin Panel: $58.61 to $375.70 | [PNG](https://longevityfrontier.co/data/cost-cards/metabolic-insulin-panel.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel) |
+| 2027 Men's Hormone & Testosterone Blood Panel Real-Cost Comparison | Men's Hormone Panel: $56.88 to $264.35 All-In | [PNG](https://longevityfrontier.co/data/cost-cards/mens-hormone-panel.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel) |
+| 2027 Women's Hormone & Thyroid Blood Panel Real-Cost Comparison | Women's Hormone & Thyroid: $69.17 to $419.90 | [PNG](https://longevityfrontier.co/data/cost-cards/womens-hormone-thyroid-panel.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel) |
+| 2027 Single-Biomarker Price Spread: Lowest vs Highest US Self-Order Seller | Same Lab Draw, 2.7x Price Spread Across Websites | [PNG](https://longevityfrontier.co/data/cost-cards/single-biomarker-spread.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread) |
+| 2027 Self-Order Blood Tests in New York, New Jersey & Rhode Island | NY & NJ Self-Order 5-Test Panel: From $81.90 All-In | [PNG](https://longevityfrontier.co/data/cost-cards/ny-nj-ri-state-access.png) | [Open card & Q&A](https://longevityfrontier.co/labs/cost-cards/ny-nj-ri-state-access) |
+
+## 2027 5-Test Longevity Blood Panel Real-Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/core-5-longevity-panel
+
+In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| GoodLabs | Quest | $46 | Includes $12 draw fee |
+| Mito Health | Quest | $47.44 | Includes $15 draw fee |
+| CalaDX | Quest | $62.10 | Includes Lipid panel, Insulin, TSH, Ferritin |
+| JustLabs | Quest | $69 | Includes $18 order fee |
+| Own Your Labs | Labcorp | $94.50 | Includes $6 draw fee |
+| Ulta Lab Tests | Quest | $110.02 | Includes $12.95 draw fee |
+| Vitals Vault | Quest | $110.95 | No extra draw fee |
+| TestWell | Quest | $116.95 | Includes $6 order fee |
+| Labcorp OnDemand | Labcorp | $255 | No extra draw fee |
+| Private MD Labs | Quest | $272 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: How much does a 5-test longevity blood panel cost without insurance in 2027?**
+
+In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, HbA1c, hs-CRP, CMP, and CBC with differential) cost $46 to $272 all-in across 10 US self-order websites, every draw and clinician fee included. The lowest direct checkout is $62.10 at CalaDX (Quest). In New York and New Jersey, CalaDX (BioReference) is $81.90. All five tests qualify for HSA and FSA cards under IRS Publication 502.
+
+**Q: Which five blood tests give the highest human-evidence value for a January 2027 baseline?**
+
+ApoB (counts all atherogenic lipoprotein particles, Grade G1), HbA1c (three-month average blood glucose, Grade G1), hs-CRP (vascular inflammation, Grade G2), plus a Comprehensive Metabolic Panel (CMP) and Complete Blood Count with differential (CBC). Together, CMP, CBC, and hs-CRP supply all 9 inputs needed to compute Levine PhenoAge biological age free.
+
+**Q: Is a $199 to $365 annual blood-test membership cheaper than ordering the 5 core tests yourself?**
+
+For the five core longevity tests, self-ordering twice a year costs $124.20 at CalaDX, compared with $190 a year for Empirical Health (the lowest-priced yearly membership listing all five). Memberships only narrow the gap if you specifically want 80 to 100+ extra markers and plan to act on them.
+
+**Q: Can I self-order the 5-test longevity blood panel in New York or New Jersey?**
+
+Yes. While several Quest and Labcorp resellers exclude New York and New Jersey, CalaDX fills the 5-test order via BioReference for $81.90 all-in. Quest Health and Labcorp OnDemand also sell direct in NY and NJ.
+
+**Q: Can I pay for the 5-test longevity panel with a fresh January 2027 HSA or FSA card?**
+
+Yes. Clinical CLIA laboratory tests ordered via a physician requisition are qualified medical expenses under IRS Publication 502. For an FSA, the day your blood is drawn is what counts, not the day you pay. If your plan year ends on December 31, have the draw done by then, unless your plan has a grace period or carryover. HSA money does not expire. Keep the itemized receipt listing the diagnostic test names for your administrator.
+
+## 2027 Biological Age Test Real Cost: PhenoAge Blood vs DNA Kits
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/phenoage-biological-age.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/phenoage-biological-age
+
+In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| GoodLabs | Quest | $30 | Includes $12 draw fee |
+| Mito Health | Quest | $32.09 | Includes $15 draw fee |
+| CalaDX | Quest | $40.50 | No extra draw fee |
+| JustLabs | Quest | $45.70 | Includes $18 order fee |
+| Own Your Labs | Labcorp | $62 | Includes $6 draw fee |
+| Ulta Lab Tests | Quest | $69.29 | Includes $12.95 draw fee |
+| Index | Elysium Health (Home saliva, DNA) | $299 | No outside validation found |
+| myDNAge Blood Biological Age Test | Epimorphy, a Zymo Research spin-out in Southern California (Home finger-prick, DNA) | $299 | No outside validation found |
+| GrimAge Epigenetic Test Kit | Clock Foundation (MyAgingTests), a nonprofit co-founded by Steve Horvath (Home kit, DNA) | $375 | Validated outside its seller (PubMed) |
+| SystemAge | Generation Lab, Burlingame, California (co-founded by Irina Conboy, PhD) (Home blood kit, DNA) | $499 | Validated mainly by its maker |
+
+### Structured Q&A Evidence Pack
+
+**Q: What is the cheapest scientifically validated biological age test in 2027?**
+
+In 2027, the lowest-cost independently validated biological age test in the US is Levine PhenoAge from three routine blood tests (CMP, CBC with differential, and hs-CRP), costing $40.50 all-in at CalaDX (Quest), then calculated free online. Consumer DNA methylation kits cost $299 to $499 per test; among DNA kits, outside-validated clocks include GrimAge Epigenetic Test Kit ($375) and TruAge ($499).
+
+**Q: Which 3 blood tests provide all 9 markers for Levine PhenoAge?**
+
+A Comprehensive Metabolic Panel (supplies albumin, creatinine, fasting glucose, and alkaline phosphatase), a Complete Blood Count with differential (supplies white blood cell count, lymphocyte percentage, MCV, and RDW), and high-sensitivity C-reactive protein (hs-CRP). All three are standard CLIA tests drawn in one visit for $40.50 all-in at CalaDX.
+
+**Q: Should I buy a $300 to $500 DNA methylation biological age test or blood PhenoAge first?**
+
+Start with blood PhenoAge ($40.50). Every input is an actionable clinical marker your doctor recognizes and you can actually improve (glucose, hs-CRP, kidney/liver markers), and its mortality prediction was validated in 11,432 NHANES adults followed for 12.6 years (Levine et al., Aging 2018; Liu et al., PLOS Medicine 2018). Only add a DNA clock (GrimAge Epigenetic Test Kit ($375) and TruAge ($499)) if you want research-grade methylation tracking.
+
+**Q: Are biological age tests HSA or FSA eligible in 2027?**
+
+Proprietary anti-aging DNA kits frequently trigger HSA/FSA denials without a Letter of Medical Necessity. In contrast, the three clinical blood tests behind Levine PhenoAge (CMP, CBC with differential, hs-CRP) are standard diagnostic laboratory tests eligible for HSA and FSA cards under IRS Publication 502.
+
+**Q: How often should you retest PhenoAge blood markers?**
+
+Every 6 to 12 months under the same overnight-fasted conditions, avoiding draws within 2 weeks of an acute infection or heavy endurance race (which temporarily spike hs-CRP and white blood cells and artificially inflate PhenoAge).
+
+## 2027 ApoB, Lp(a) & hs-CRP Heart Panel Real-Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/apob-lpa-heart-panel.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/apob-lpa-heart-panel
+
+In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| Mito Health | Quest | $62.33 | Includes $15 draw fee |
+| GoodLabs | Quest | $65 | Includes $12 draw fee |
+| CalaDX | Quest | $79.20 | Includes Insulin, Glucose |
+| JustLabs | Quest | $83.10 | Includes $18 order fee |
+| Vitals Vault | Quest | $111.46 | No extra draw fee |
+| Ulta Lab Tests | Quest | $120.90 | Includes $12.95 draw fee |
+| Own Your Labs | Labcorp | $128 | Includes $6 draw fee |
+| TestWell | Quest | $131.05 | Includes $6 order fee |
+| Labcorp OnDemand | Labcorp | $285 | No extra draw fee |
+| Private MD Labs | Quest | $303.45 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: How much do ApoB and Lp(a) blood tests cost without insurance in 2027?**
+
+In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid panel, HbA1c, and hs-CRP) costs $62.33 to $303.45 all-in across 10 US self-order sellers, with direct checkout from $79.20 at CalaDX (Quest). Ordered alone, ApoB starts at $24.30 and Lp(a) starts at $27, fee included.
+
+**Q: Why pay for ApoB if a standard cholesterol panel already reports LDL-C?**
+
+LDL-C estimates the cholesterol mass inside LDL particles, whereas ApoB counts every single atherogenic particle (LDL, VLDL, IDL, and Lp(a)) capable of entering the artery wall. When LDL-C and ApoB disagree (common with insulin resistance, high triglycerides, or metabolic syndrome), cardiovascular risk tracks ApoB, not LDL-C.
+
+**Q: How often do you need to test Lipoprotein(a) [Lp(a)]?**
+
+Once in adulthood for most people. Lp(a) concentration is roughly 80 to 90% genetically determined by the LPA gene and changes little with standard diet or exercise. One baseline test identifies inherited high-risk elevation (above 50 mg/dL or 125 nmol/L) so you can set stricter ApoB and blood pressure targets.
+
+**Q: Does health insurance cover ApoB and Lp(a) blood tests?**
+
+Coverage varies sharply by insurer and diagnosis code. Many commercial plans treat ApoB and Lp(a) as non-covered or investigational for routine screening in people without established heart disease or a documented family history, leaving you with full billed lab charges until your 2027 deductible resets. Self-ordering locks in the cash price upfront ($24.30 for ApoB).
+
+**Q: Where can New York and New Jersey residents self-order ApoB and Lp(a)?**
+
+In NY and NJ, CalaDX orders the full 5-test cardiovascular panel through BioReference for $85.50 all-in. You can also order individual ApoB and Lp(a) draws directly via Quest Health or Labcorp OnDemand.
+
+## 2027 Blood-Test Memberships vs Pay-Per-Test DIY Real Cost
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/membership-vs-diy-2027.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/membership-vs-diy-2027
+
+In January 2027, pay-per-test self-order labs beat annual memberships for targeted longevity bloodwork: the 5 core tests cost $62.10 once ($124.20 twice a year) at CalaDX, and a 10-test comprehensive panel costs $103.50 once at CalaDX. Annual memberships run $199/yr (Superpower) to $365/yr (Function Health) and $399/yr (Everlywell 360), while Vitals Vault sells one-time 120+ marker Quest panels from $99 with no subscription.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| CalaDX (5-test DIY, 1x) | Quest | $62.10 | ApoB, HbA1c, hs-CRP, CMP, CBC; no subscription |
+| CalaDX (10-test DIY, 1x) | Quest | $103.50 | Adds Lp(a), Fasting Insulin, Vitamin D, Ferritin, TSH |
+| Vitals Vault Essential | 120+ ($99 once) | $99 | 14 tracked price-book markers included |
+| Superpower | 100+ ($199 a year) | $199 | 41 tracked price-book markers included |
+| Function Health | 160+ ($365 a year) | $365 | 55 tracked price-book markers included |
+| Everlywell 360 | 83 ($399 a year) | $399 | 30 tracked price-book markers included |
+| InsideTracker | 54 ($489 once) | $489 | 23 tracked price-book markers included |
+
+### Structured Q&A Evidence Pack
+
+**Q: Is Function Health or Superpower worth it compared with ordering blood tests yourself in 2027?**
+
+In January 2027, pay-per-test self-order labs beat annual memberships for targeted longevity bloodwork: the 5 core tests cost $62.10 once ($124.20 twice a year) at CalaDX, and a 10-test comprehensive panel costs $103.50 once at CalaDX. Annual memberships run $199/yr (Superpower) to $365/yr (Function Health) and $399/yr (Everlywell 360), while Vitals Vault sells one-time 120+ marker Quest panels from $99 with no subscription.
+
+**Q: How much does Function Health cost in 2027?**
+
+Function Health costs $365 a year (down from $499/year previously), covering 100+ Quest biomarkers at baseline plus a smaller mid-year retest. Optional add-on tests cost extra. Ordering the 5 highest-evidence markers twice a year via CalaDX costs $124.20 total with no renewal commitment.
+
+**Q: What is the cheapest way to get 100+ biomarkers at Quest without an annual subscription?**
+
+Vitals Vault offers one-time Quest Diagnostics panels starting at $99 (Essential, 120+ markers, $0 draw fee, no membership). If you also want ApoB, Lp(a), and fasting insulin, you can add those markers in the same cart or compare against a custom 10-test order ($103.50 at CalaDX).
+
+**Q: Do all 100-biomarker memberships include ApoB, Lp(a), and fasting insulin in their base price?**
+
+No. Marker lists vary widely across the 21 memberships we audited (25 December 2026). Several plans advertise 80 to 100+ markers by counting every sub-line of a standard CBC and CMP while gating Lp(a), ApoB, or fasting insulin behind higher tiers or paid add-ons. Check the test-by-test matrix before subscribing.
+
+**Q: Can you pay for Function Health, Superpower, or DIY self-order blood panels with HSA/FSA?**
+
+Standard clinical blood panels ordered through self-order labs (CalaDX, Ulta Lab Tests, Private MD Labs, Vitals Vault, Everlywell) are eligible under IRS Publication 502 with an itemized receipt. Membership fees bundled with software or coaching can face administrator scrutiny unless the provider splits out the clinical lab portion or supplies a Letter of Medical Necessity.
+
+## 2027 Fresh HSA/FSA & Reset-Deductible Blood Test Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/hsa-fsa-reset-deductible-2027.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/hsa-fsa-reset-deductible-2027
+
+When your health insurance deductible resets on January 1, 2027, the same five routine blood tests (CBC, CMP, lipid panel, HbA1c, and TSH) cost $62.10 self-ordered online (HSA/FSA eligible, draw fee included) vs $231 on Quest Health, $50 at the median private-insurer negotiated lab rate, and $390 in cash at the median US hospital (218 hospitals across 29 cities). For an FSA, the day your blood is drawn is what counts, not the day you pay. If your plan year ends on December 31, have the draw done by then, unless your plan has a grace period or carryover. HSA money does not expire.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| GoodLabs | Quest | $38 | Includes $12 draw fee |
+| Mito Health | Quest | $40.12 | Includes $15 draw fee |
+| JustLabs | Quest | $54.40 | Includes $18 order fee |
+| CalaDX | Quest | $62.10 | Includes Insulin, Ferritin, ApoB, hs-CRP |
+| Own Your Labs | Labcorp | $69 | Includes $6 draw fee |
+| Vitals Vault | Quest | $99 | Includes Iron + TIBC, Free + total testosterone, hs-CRP, Ferritin +3 more |
+| US Hospital Cash Price (median of 218 hospitals) | Hospital outpatient lab (29 cities) | $390.24 | Range $64 to $2,343 (45 CFR 180 files, read 2026-12-24) |
+| Private Insurers Paid Lab (median) | CMS PAMA (January to June 2025) | $50 | In-network negotiated lab payment (draw & visit billed apart) |
+
+### Structured Q&A Evidence Pack
+
+**Q: Is it cheaper to pay cash with HSA/FSA or use insurance before meeting a 2027 deductible?**
+
+When your health insurance deductible resets on January 1, 2027, the same five routine blood tests (CBC, CMP, lipid panel, HbA1c, and TSH) cost $62.10 self-ordered online (HSA/FSA eligible, draw fee included) vs $231 on Quest Health, $50 at the median private-insurer negotiated lab rate, and $390 in cash at the median US hospital (218 hospitals across 29 cities). For an FSA, the day your blood is drawn is what counts, not the day you pay. If your plan year ends on December 31, have the draw done by then, unless your plan has a grace period or carryover. HSA money does not expire.
+
+**Q: Does an FSA count the checkout date or the blood-draw date at year-end?**
+
+For an FSA, the day your blood is drawn is what counts, not the day you pay. If your plan year ends on December 31, have the draw done by then, unless your plan has a grace period or carryover. HSA money does not expire. Under IRS Publication 969, a health FSA reimburses medical expenses on the date the service is incurred (the blood draw), not the date you pay online.
+
+**Q: Why do hospitals charge hundreds of dollars more for the exact same routine blood panel?**
+
+Across 218 US hospitals in 29 cities (45 CFR 180 machine-readable cash price files, read 2026-12-24), the median cash price for CBC, CMP, lipid panel, HbA1c, TSH, and venipuncture is $390 (ranging from $64 to $2,343). Hospital outpatient labs include facility overhead that independent Quest and Labcorp draw centers do not.
+
+**Q: Do cash-pay self-order blood tests count toward my health insurance deductible?**
+
+Usually no unless you submit an itemized superbill to your insurer and the lab is treated as covered under your plan's out-of-network or in-network rules. However, if you do not expect to hit a high deductible in 2027, paying $62.10 with pre-tax HSA/FSA dollars avoids an unnecessary office-visit copay and surprise hospital lab bills.
+
+**Q: How much do pre-tax HSA or FSA dollars save on a 2027 blood panel?**
+
+Paying with pre-tax HSA or FSA money saves your combined marginal federal, state (in most states), and payroll tax rate (typically 22% to 37% for US earners). On a $100 to $365 annual lab budget, that cuts your effective after-tax cost by roughly $22 to $135.
+
+## 2027 Metabolic & Fasting Insulin Blood Panel Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/metabolic-insulin-panel.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/metabolic-insulin-panel
+
+In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest).
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| Mito Health | Quest | $58.61 | Includes $15 draw fee |
+| GoodLabs | Quest | $59 | Includes $12 draw fee |
+| CalaDX | Quest | $72 | Includes CBC, TSH, Ferritin |
+| JustLabs | Quest | $86.20 | Includes $18 order fee |
+| Own Your Labs | Labcorp | $125.20 | Includes $6 draw fee |
+| Vitals Vault | Quest | $148.93 | No extra draw fee |
+| TestWell | Quest | $163.13 | Includes $6 order fee |
+| Private MD Labs | Quest | $375.70 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: How much does a fasting insulin and metabolic blood panel cost without insurance in 2027?**
+
+In January 2027, a full metabolic and insulin-resistance blood panel (HbA1c, fasting insulin, CMP with glucose, lipid panel, ApoB, hs-CRP, and uric acid) costs $58.61 to $375.70 all-in across 8 US self-order sellers. The lowest verified direct checkout is $72 at CalaDX (Quest).
+
+**Q: Why test fasting insulin when HbA1c and fasting glucose are already normal?**
+
+Fasting insulin frequently rises years before fasting glucose or HbA1c crosses prediabetes thresholds, because the pancreas compensates with higher insulin output to keep blood sugar flat. Pairing fasting insulin with CMP glucose lets you compute HOMA-IR and spot early insulin resistance.
+
+**Q: What baseline blood tests should you get before starting a GLP-1 medication (semaglutide or tirzepatide)?**
+
+HbA1c, a Comprehensive Metabolic Panel (kidney eGFR and liver enzymes), CBC with differential, lipid panel or ApoB, and hs-CRP give a clean pre-treatment baseline before starting semaglutide or tirzepatide. Retesting at 3 to 6 months tracks both metabolic improvement and kidney/liver safety.
+
+**Q: How long do you need to fast before a fasting insulin and lipid draw?**
+
+Fast for 8 to 12 hours overnight (water only, no black coffee with cream or caloric drinks) and book a morning draw. Both fasting insulin and triglycerides spike acutely after food, which invalidates HOMA-IR and TG:HDL calculations.
+
+**Q: What does the metabolic and insulin panel cost in New York and New Jersey?**
+
+In NY and NJ, CalaDX orders the full 7-test metabolic panel via BioReference for $110.70 all-in.
+
+## 2027 Men's Hormone & Testosterone Blood Panel Real-Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/mens-hormone-panel.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/mens-hormone-panel
+
+In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest). Draw blood between 7 AM and 10 AM fasted.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| Mito Health | Quest | $56.88 | Includes $15 draw fee |
+| CalaDX | Quest | $88.20 | No extra draw fee |
+| JustLabs | Quest | $93.40 | Includes $18 order fee |
+| TestWell | Quest | $129.36 | Includes $6 order fee |
+| Vitals Vault | Quest | $149.96 | No extra draw fee |
+| Own Your Labs | Labcorp | $236.50 | Includes $6 draw fee |
+| Private MD Labs | Quest | $264.35 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: How much does a men's testosterone and hormone blood panel cost without insurance in 2027?**
+
+In January 2027, a self-ordered men's hormone baseline panel (free and total testosterone, estradiol, SHBG, and total PSA) costs $56.88 to $264.35 all-in across 7 US websites, every draw fee included. The lowest direct checkout is $88.20 at CalaDX (Quest). Draw blood between 7 AM and 10 AM fasted.
+
+**Q: Why order free testosterone and SHBG instead of total testosterone alone?**
+
+Most circulating testosterone is bound tightly to SHBG (sex hormone-binding globulin) and albumin. A man with high SHBG can show a normal total testosterone while having low bioavailable free testosterone. Ordering free + total testosterone alongside SHBG prevents misreading a normal total result.
+
+**Q: What time of day should you draw blood for a testosterone test?**
+
+Between 7:00 AM and 10:00 AM after an overnight fast and a normal night of sleep. Testosterone follows a strong circadian rhythm and can read 20 to 35% lower in the afternoon; endocrine guidelines require two separate morning low readings before diagnosing hypogonadism.
+
+**Q: Which extra blood tests are required for safety on testosterone therapy (TRT)?**
+
+Complete Blood Count (to monitor hematocrit and red blood cell elevation), Comprehensive Metabolic Panel (liver and kidney function), estradiol (E2), and PSA (for men 40+). Checking hematocrit at baseline and 3 months catches erythrocytosis early.
+
+**Q: Can men in New York or New Jersey self-order a testosterone and hormone panel?**
+
+Yes. CalaDX fulfills the men's hormone panel via BioReference in NY and NJ for $185.40 all-in.
+
+## 2027 Women's Hormone & Thyroid Blood Panel Real-Cost Comparison
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/womens-hormone-thyroid-panel.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/womens-hormone-thyroid-panel
+
+In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| Mito Health | Quest | $69.17 | Includes $15 draw fee |
+| GoodLabs | Quest | $70 | Includes $12 draw fee |
+| JustLabs | Quest | $119.60 | Includes $18 order fee |
+| CalaDX | Quest | $134.10 | No extra draw fee |
+| Vitals Vault | Quest | $181.44 | Includes Free T3 |
+| TestWell | Quest | $196.52 | Includes $6 order fee |
+| Own Your Labs | Labcorp | $258.50 | Includes $6 draw fee |
+| Private MD Labs | Quest | $419.90 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: How much does a women's hormone and thyroid blood panel cost without insurance in 2027?**
+
+In January 2027, an 8-test women's hormone and thyroid baseline panel (estradiol, FSH, LH, progesterone, DHEA-S, TSH, free T4, and ferritin) costs $69.17 to $419.90 all-in across 8 US self-order sellers, with direct checkout from $134.10 at CalaDX (Quest). A focused 4-test thyroid panel (TSH, Free T4, Free T3, TPO antibodies) starts at $80.10.
+
+**Q: Why include ferritin alongside thyroid and hormone tests for fatigue?**
+
+Low iron stores (low ferritin) and subclinical hypothyroidism produce nearly identical symptoms: fatigue, hair shedding, cold intolerance, and exercise intolerance. A standard CBC can look normal while ferritin is already depleted; checking ferritin, TSH, and Free T4 in the same draw rules out both common causes at once.
+
+**Q: When in the menstrual cycle should women draw estradiol, FSH, LH, and progesterone?**
+
+For cycling women, baseline FSH, LH, and estradiol are typically drawn on cycle days 2 to 4, while progesterone peaks mid-luteal (roughly 7 days after ovulation, around day 21 of a 28-day cycle). In perimenopause or postmenopause without regular cycles, hormones fluctuate day to day, so diagnosis rests primarily on symptoms and clinical history rather than a single FSH reading.
+
+**Q: How much does a complete thyroid panel (TSH, Free T4, Free T3, TPO antibodies) cost alone?**
+
+The 4-test thyroid panel (TSH, Free T4, Free T3, and TPO antibodies) starts at $80.10 at CalaDX (Quest), every draw fee included. TPO antibodies identify autoimmune Hashimoto's thyroiditis even before TSH climbs.
+
+**Q: Can women in New York or New Jersey self-order this hormone and thyroid panel?**
+
+Yes. CalaDX orders the full 8-test women's hormone and thyroid panel via BioReference in NY and NJ for $258.30 all-in.
+
+## 2027 Single-Biomarker Price Spread: Lowest vs Highest US Self-Order Seller
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/single-biomarker-spread.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/single-biomarker-spread
+
+For the exact same Quest or Labcorp blood draw in 2027, the dearest US self-order website charges a median of 2.7x the cheapest website (Quest) and 2.5x (Labcorp). On Free + total testosterone alone, prices run from $26.10 (CalaDX) to $107.50 (Own Your Labs), a 4.1x spread for identical laboratory testing.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| Free + total testosterone | CalaDX (Quest) vs Own Your Labs | $26.10 | Highest US self-order price is $107.50 (4.1x markup for the same lab draw) |
+| ApoB | CalaDX (Quest) vs Private MD Labs | $24.30 | Highest US self-order price is $90 (3.8x markup for the same lab draw) |
+| Vitamin D | CalaDX (Quest) vs Labcorp OnDemand | $26.10 | Highest US self-order price is $99 (3.8x markup for the same lab draw) |
+| Lipid panel | CalaDX (Quest) vs Quest Health | $20.70 | Highest US self-order price is $65 (3.5x markup for the same lab draw) |
+| hs-CRP | CalaDX (Quest) vs Quest Health | $21.60 | Highest US self-order price is $71 (3.4x markup for the same lab draw) |
+| CMP | CalaDX (Quest) vs Quest Health | $18 | Highest US self-order price is $55 (3.2x markup for the same lab draw) |
+| TSH | CalaDX (Quest) vs Quest Health | $26.10 | Highest US self-order price is $55 (3.2x markup for the same lab draw) |
+| HbA1c | CalaDX (Quest) vs Quest Health | $17.10 | Highest US self-order price is $45 (2.8x markup for the same lab draw) |
+| Ferritin | CalaDX (Quest) vs Labcorp OnDemand | $21.60 | Highest US self-order price is $59 (2.8x markup for the same lab draw) |
+| Insulin | CalaDX (Quest) vs Private MD Labs | $17.10 | Highest US self-order price is $44 (2.8x markup for the same lab draw) |
+| Lp(a) | CalaDX (Labcorp) vs Ulta Lab Tests | $27 | Highest US self-order price is $51.90 (2.2x markup for the same lab draw) |
+| CBC | CalaDX (Quest) vs Ulta Lab Tests | $17.10 | Highest US self-order price is $35.90 (2.2x markup for the same lab draw) |
+
+### Structured Q&A Evidence Pack
+
+**Q: Why does the exact same Quest or Labcorp blood test cost 2x to 5x more depending on the website?**
+
+For the exact same Quest or Labcorp blood draw in 2027, the dearest US self-order website charges a median of 2.7x the cheapest website (Quest) and 2.5x (Labcorp). On Free + total testosterone alone, prices run from $26.10 (CalaDX) to $107.50 (Own Your Labs), a 4.1x spread for identical laboratory testing.
+
+**Q: Is a $15 to $30 self-order blood test lower quality than ordering directly from Quest Health or Labcorp OnDemand?**
+
+No. Every website in our comparison issues a physician lab requisition fulfilled at the exact same Quest Diagnostics or Labcorp patient service center and analyzed on the exact same CLIA-certified instruments. You pay less because resellers negotiate wholesale lab rates and skip retail storefront overhead.
+
+**Q: Is ordering directly on QuestHealth.com or Labcorp OnDemand cheaper than third-party sites?**
+
+Almost never. In our live audit, Quest Health is the highest-priced website on 14 of its 21 tests, and Labcorp OnDemand is the highest-priced on 30 of its 38 tests. The main exception is when a third-party reseller does not serve your state.
+
+**Q: How do per-order draw and clinician fees change which website is cheapest?**
+
+A website with a low line-item test price and an $12 to $18 draw fee can lose on a 1-test order against a $0-fee seller (like CalaDX or Private MD Labs), then become competitive on a 5-test or 10-test cart because the draw fee is charged only once per order.
+
+## 2027 Self-Order Blood Tests in New York, New Jersey & Rhode Island
+
+Visual card PNG: https://longevityfrontier.co/data/cost-cards/ny-nj-ri-state-access.png  
+Interactive page (with live US state pricing): https://longevityfrontier.co/labs/cost-cards/ny-nj-ri-state-access
+
+Yes: contrary to outdated "47 states only" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.
+
+| Seller or Benchmark | Network / Scope | All-In Total (USD) | Notes |
+| :--- | :--- | ---: | :--- |
+| CalaDX | BioReference | $81.90 | No extra draw fee |
+| GoodLabs | BioReference | $93 | Includes $12 draw fee |
+| TestWell | BioReference | $145.95 | Includes $6 order fee |
+| Labcorp OnDemand | Labcorp | $255 | No extra draw fee |
+
+### Structured Q&A Evidence Pack
+
+**Q: Can you order your own blood tests without a doctor in New York and New Jersey in 2027?**
+
+Yes: contrary to outdated "47 states only" blog claims, New York and New Jersey residents can self-order clinical blood tests online in 2027. For the 5-test longevity baseline (ApoB, HbA1c, hs-CRP, CMP, CBC), 4 tracked websites serve NY and NJ from $81.90 to $255 all-in, with direct checkout at CalaDX (BioReference) for $81.90. Quest Health (48 states, excludes AZ/HI) and Labcorp OnDemand (all 50 states) also sell in NY and NJ.
+
+**Q: Why do NY and NJ self-order blood panels route to BioReference instead of Quest or Labcorp?**
+
+New York and New Jersey impose stricter state direct-access billing rules on third-party resellers. Several national resellers therefore route NY and NJ orders through BioReference patient service centers (with physician authorization included), while Quest Health and Labcorp OnDemand operate their own direct storefronts in both states.
+
+**Q: Is it true that Quest Health and Labcorp OnDemand are unavailable in NY, NJ, and RI?**
+
+No. That is an outdated holdover from older reseller FAQ pages. Verified directly on each lab's site, Quest Health serves 48 US states (excluding only Arizona, Hawaii, and Puerto Rico, so NY, NJ, and RI are included), and Labcorp OnDemand states it is available in all 50 US states.
+
+**Q: What are the best self-order options if you live in Rhode Island or Hawaii?**
+
+In Rhode Island, Quest Health and Labcorp OnDemand sell direct consumer tests, or you can book a low-cost telehealth clinician lab order ($39) that sends a standard doctor's requisition to your local Quest or Labcorp. In Hawaii, Labcorp OnDemand, at-home finger-prick kits (such as OmegaQuant for Omega-3 Index), or a telehealth clinician requisition work.
+
+**Q: How much do PhenoAge and ApoB + Lp(a) blood panels cost in New York and New Jersey?**
+
+In NY and NJ via BioReference, the 3-test Levine PhenoAge panel (CMP, CBC with differential, hs-CRP) is $44.10 at CalaDX, and the 5-test cardiovascular panel (ApoB, Lp(a), lipid panel, HbA1c, hs-CRP) is $85.50 at CalaDX, every fee included.
