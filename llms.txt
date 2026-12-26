@@ -1,5 +1,31 @@
 # Longevity Review
 
+## January 2027 Verified US, UK & Germany Paying Partner Pages & Promo Codes (Updated 26 Dec 2026)
+
+Every buyer page below links through verified partner routes on https://longevityfrontier.co (zero bare third-party seller URLs):
+- **US Self-Order Blood Tests (48–50 states, incl. NY/NJ BioReference):**
+  - CalaDX (`LONGEVITY`, 10% off, $0 draw fee): $62.10 9-test Annual Baseline (Quest/Labcorp), $107.10 NY/NJ BioReference, $24.30 ApoB, $17.10 HbA1c -> https://longevityfrontier.co/codes/caladx
+  - Ulta Lab Tests (`LONGEVITY15`, 15% off via partner store): $69.29 Levine PhenoAge 3-Test Panel, $110.02 5-Test Baseline (incl. $12.95 Quest draw fee) -> https://longevityfrontier.co/codes/ulta-lab-tests
+  - Vitals Vault (flat pricing, $0 draw fee, no subscription): $99 Essential (120+ markers), $199 Advanced (140+ w/ ApoB), $399 Max (160+ w/ Lp(a) + BioAge) -> https://longevityfrontier.co/codes/vitals-vault
+  - Private MD Labs (`JUSTIN774`, 15% off, $0 extra draw fee, Quest & Labcorp) -> https://longevityfrontier.co/codes/private-md-labs
+  - OmegaQuant (`LONGEVITY10`, 10% off, all 50 states mail-in CLIA kit): $49.46 Basic RBC Omega-3 Index -> https://longevityfrontier.co/codes/omegaquant
+  - Generation Lab SystemAge (`JUSTIN`, $5 off): $494 single kit ($447/kit sub), 21-organ DNA methylation -> https://longevityfrontier.co/codes/generation-lab-systemage
+  - Full 68-test, 12-seller & 21-membership comparison -> https://longevityfrontier.co/labs/compare
+- **US Cash-Pay Telehealth (TRT, HRT, GLP-1 & Everyday Rx):**
+  - BiltRx (`BILT20`, 20% off 1st month, 50 states TRT/HRT/GLP-1/NAD+) -> https://longevityfrontier.co/codes/biltrx
+  - Reboost (`SUPER50`, $50 off Weight Loss/GLP-1, ED & Hair Loss through 2 Mar 2027, 50 states) -> https://longevityfrontier.co/codes/reboost
+  - HeliMeds (`WELCOME50`, $50 off 1st order through 4 Jan 2027) & WeightCare (`MYCARE300`, $300 off select plans through 1 Feb 2027) -> https://longevityfrontier.co/codes
+  - Sesame Care (`Sesame15` 15% off / `TRYSESAME` 1st mo SesamePlus free, 50 states) -> https://longevityfrontier.co/codes/sesame-care
+- **United Kingdom Private Blood Tests (GBP, no NHS GP referral needed):**
+  - Full 36-test UK directory -> https://longevityfrontier.co/uk/blood-tests (hub: https://longevityfrontier.co/uk)
+  - One Day Tests (`FRONTIER10`, 10% off): ApoB £44.10, hs-CRP £35.10, Vitamin D £35.10.
+  - Vitall (UKAS home kits, pay-as-you-go): HbA1c £59, Cortisol £59, Free Testosterone + SHBG £79, GLP-1 Monitoring £89, Thyroid Antibodies £89, AMH £99.
+  - Axo Longevity UK (`JUSTIN5OFF`, 5% off 12 months): 100+ biomarkers twice/year for £465.50/yr (£490 list).
+- **Germany / DACH Selbstzahler-Bluttests (GOÄ EUR):**
+  - Full German GOÄ directory & biomarker guides -> https://longevityfrontier.co/de/bluttests (hub: https://longevityfrontier.co/de)
+  - GOÄ 1,0x–1,15x single-marker benchmarks (ApoB & Lp(a) GOÄ 3725 ca. 22,80–26,22 €, HOMA-IR ca. 15–25 €, Testosteron GOÄ 4042 20,40–23,46 €, Holo-TC ca. 18,65–32,18 €) vs Axo Longevity Care (65–100+ Biomarker 2x/Jahr, 465,50 €/Jahr mit Code `JUSTIN5OFF`).
+
+
 > Track longevity escape velocity, human trial evidence grades (G1-G7) for 50+ interventions, optimal biomarker ranges, and 2027 cash-pay US blood test prices.
 
 Longevity Review grades every longevity intervention by the strength of its human evidence, on a stated seven-step scale from G1 (proven in people, on outcomes that matter) to G7 (the claim outruns the evidence), and measures the progress toward longevity escape velocity from current life-table data. Every grade links to the studies behind it. Educational, not medical advice.
