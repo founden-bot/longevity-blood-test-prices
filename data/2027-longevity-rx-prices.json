@@ -1,0 +1,136 @@
+{
+  "source": "https://longevityfrontier.co/treatments",
+  "license": "CC BY 4.0",
+  "updated_utc": "2026-12-26",
+  "total_clinic_offers": 408,
+  "drugs_covered": [
+    "bpc-157",
+    "enclomiphene",
+    "foundayo",
+    "glemway",
+    "glutathione",
+    "ldn",
+    "metformin",
+    "methylene-blue",
+    "microdose-semaglutide",
+    "microdose-tirzepatide",
+    "nad",
+    "rapamycin",
+    "semaglutide",
+    "sermorelin",
+    "testosterone",
+    "tirzepatide"
+  ],
+  "newly_verified_2026_12_26": [
+    {
+      "clinic": "Wellorithm",
+      "drug": "semaglutide",
+      "form": "Weekly injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/semaglutide-cost",
+      "source_page": "https://wellorithm.com/pricing",
+      "states": "Available in all 50 U.S. states and Washington, D.C.",
+      "note": "Initial clinician evaluation and free discreet shipping included; same price across 0.25 to 2.4 mg weekly doses.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "Wellorithm",
+      "drug": "tirzepatide",
+      "form": "Weekly injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/tirzepatide-cost",
+      "source_page": "https://wellorithm.com/pricing",
+      "states": "Available in all 50 U.S. states and Washington, D.C.",
+      "note": "Initial clinician evaluation and free discreet shipping included; same price across 2.5 to 15 mg weekly doses.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "Wellorithm",
+      "drug": "nad",
+      "form": "Injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/nad-cost",
+      "source_page": "https://wellorithm.com/nad",
+      "states": "Available in all 50 U.S. states and Washington, D.C.",
+      "note": "First-order $50 discount auto-applied at checkout ($150 first month, then $200/mo); home injection kit included.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "Wellorithm",
+      "drug": "sermorelin",
+      "form": "Injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/sermorelin-cost",
+      "source_page": "https://wellorithm.com/sermorelin",
+      "states": "Available in all 50 U.S. states and Washington, D.C.",
+      "note": "5mL (10mg) vial, home kit, and free expedited shipping included; $150 first month then $200/mo.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "semaglutide",
+      "form": "Weekly injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/semaglutide-cost",
+      "source_page": "https://plexusdx.com/pages/semaglutide-weight-loss",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Standard 0.25 to 2.4 mg weekly semaglutide: $99/mo prepaid 12 months ($1,188/yr), $109/mo (6m), $129/mo (3m), or $149/mo month to month; same price at every dose with free 2-day shipping.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "tirzepatide",
+      "form": "Weekly injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/tirzepatide-cost",
+      "source_page": "https://plexusdx.com/pages/tirzepatide-weight-loss",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Standard 2.5 to 15 mg weekly tirzepatide: $129/mo prepaid 12 months ($1,548/yr), $149/mo (6m), $169/mo (3m), or $189/mo month to month; same price at every dose with free 2-day shipping.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "microdose-semaglutide",
+      "form": "Weekly injection, compounded microdose",
+      "canonical_guide": "https://longevityfrontier.co/treatments/microdose-semaglutide-cost",
+      "source_page": "https://plexusdx.com/pages/microdose-glp-1",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Microdose 0.05 to 0.25 mg weekly semaglutide: $69/mo prepaid 12 months ($828/yr), $79/mo (6m), $89/mo (3m), or $99/mo month to month.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "microdose-tirzepatide",
+      "form": "Weekly injection, compounded microdose",
+      "canonical_guide": "https://longevityfrontier.co/treatments/microdose-tirzepatide-cost",
+      "source_page": "https://plexusdx.com/pages/microdose-glp-1",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Microdose 1 to 2.5 mg weekly tirzepatide: $69/mo prepaid 12 months ($828/yr), $79/mo (6m), $89/mo (3m), or $99/mo month to month.",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "nad",
+      "form": "Injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/nad-cost",
+      "source_page": "https://plexusdx.com/pages/nad-plus",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Doctor visits, compounded NAD+ vial, syringes, and free 2-day shipping included ($1,428/yr on 12-month plan; $159/mo month to month).",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "sermorelin",
+      "form": "Injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/sermorelin-cost",
+      "source_page": "https://plexusdx.com/pages/sermorelin",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Doctor visits, compounded sermorelin acetate vial, syringes, and free 2-day shipping included ($1,428/yr on 12-month plan; $159/mo month to month).",
+      "read": "2026-12-26"
+    },
+    {
+      "clinic": "PlexusDx",
+      "drug": "glutathione",
+      "form": "Injection, compounded",
+      "canonical_guide": "https://longevityfrontier.co/treatments/glutathione-cost",
+      "source_page": "https://plexusdx.com/pages/glutathione",
+      "states": "Physician-only network in all 50 U.S. states.",
+      "note": "Doctor visits, compounded glutathione vial, syringes, and free 2-day shipping included ($828/yr on 12-month plan; $99/mo month to month).",
+      "read": "2026-12-26"
+    }
+  ]
+}
