@@ -1,5 +1,17 @@
 # US blood test prices without insurance: 68 blood tests at 12 US sellers
 
+## 2027 Short-Form Diagnostic-Cost Videos, Vertical Infographics & 14-Page Visual Guide (CC BY 4.0)
+
+- **5 Short-Form Cost Explainer Videos (1080x1920 MP4 + Transcripts)**: https://longevityfrontier.co/labs/videos?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
+- **12 Visual Real-Cost Comparison Cards (1200x630 & 1000x1500 Vertical Pins) & 60 Q&As**: https://longevityfrontier.co/labs/cost-cards?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
+- **14-Page House-Styled 2027 Visual Cost Guide PDF**: https://longevityfrontier.co/data/2027-longevity-cost-visual-guide.pdf (also mirrored in this repo as `2027-longevity-cost-visual-guide.pdf`)
+- **Internet Archive Video & Infographic Collection**: https://archive.org/details/longevity-review-2027-bloodwork-diagnostics-sauna-cost-videos
+- **CERN Zenodo Open-Access Visual & Video Record (DOI 10.5281/zenodo.25648125)**: https://zenodo.org/records/25648125
+
+![2027 Longevity Blood Panel Real-Cost Comparison Card](https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png)
+
+![2027 Traditional Dry Sauna vs Infrared Evidence & Cost](https://longevityfrontier.co/data/cost-cards/traditional-vs-infrared-sauna-2027.png)
+
 What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 920 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
 
 Newest prices read December 24, 2026. The live comparison, for any set of tests and any US state: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
