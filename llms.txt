@@ -2,6 +2,7 @@
 
 > 68 blood tests at 12 US sellers, 920 prices read on each seller's own page, order fees included. Newest read 2026-12-24. CC BY 4.0.
 
+- 2027 Visual Real-Cost Comparison Cards & 50 Q&A Evidence Packs: https://longevityfrontier.co/labs/cost-cards (Markdown: https://longevityfrontier.co/data/2027-cost-qa-packs.md | JSON: https://longevityfrontier.co/data/2027-cost-qa-packs.json)
 - Live comparison: https://longevityfrontier.co/labs/tests
 - January 2027 baseline checklist & 8-track order builder (5-test core, comprehensive, ApoB+Lp(a), hormones, PhenoAge): https://longevityfrontier.co/labs/new-year-blood-test-checklist
 - Which blood test membership tests what (21 plans, 66 tests): https://longevityfrontier.co/labs/what-memberships-test (CSV: https://raw.githubusercontent.com/founden-bot/longevity-blood-test-prices/main/data/membership-test-matrix.csv)
