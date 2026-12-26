@@ -4,6 +4,16 @@ What one blood test costs when you order it yourself in the US, with no doctor's
 
 Newest prices read December 24, 2026. The live comparison, for any set of tests and any US state: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
 
+## 2027 Visual Real-Cost Comparison Cards & Structured Q&A Evidence Packs
+
+Ten verifiable 1200x630 visual comparison cards (CC BY 4.0) and 49 structured Q&A evidence answers covering fresh January 2027 HSA/FSA funds, reset deductibles, the 5-test longevity baseline, Levine PhenoAge vs DNA methylation kits, ApoB + Lp(a) heart risk, 21 blood-test memberships vs DIY, metabolic/insulin panels, men's and women's hormones, single-test markups, and New York / New Jersey BioReference access:
+
+![Same Lab Draw, Price Spread Across US Websites (2027)](cards/single-biomarker-spread-2027.png)
+
+- **Visual cards hub & live state pricing**: [longevityfrontier.co/labs/cost-cards](https://longevityfrontier.co/labs/cost-cards)
+- **Full structured Q&A evidence pack (Markdown)**: [\`docs/2027-visual-cost-cards-qa-pack.md\`](docs/2027-visual-cost-cards-qa-pack.md) (live: [longevityfrontier.co/data/2027-cost-qa-packs.md](https://longevityfrontier.co/data/2027-cost-qa-packs.md))
+- **Structured Q&A & card data (JSON)**: [\`data/2027-cost-qa-packs-public.json\`](data/2027-cost-qa-packs-public.json) (live: [longevityfrontier.co/data/2027-cost-qa-packs.json](https://longevityfrontier.co/data/2027-cost-qa-packs.json))
+
 ## Short answers
 
 - **How much does an ApoB test cost without insurance?** From $24 with the fee (GoodLabs, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
