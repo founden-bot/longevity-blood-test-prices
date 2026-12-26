@@ -1,5 +1,14 @@
 # US blood test prices without insurance: 68 blood tests at 12 US sellers
 
+## January 2027 US, UK & Germany Verified Cash-Pay Prices & Promo Codes
+
+- **Full US, UK & Germany Verified Benchmark & Promo Codes (26 Dec 2026):** [`docs/january-2027-us-uk-de-verified-codes-and-prices.md`](docs/january-2027-us-uk-de-verified-codes-and-prices.md)
+  - **US Blood Tests:** CalaDX 9-Test Baseline **$62.10** / ApoB **$24.30** with `LONGEVITY` ([audit & order guide](https://longevityfrontier.co/codes/caladx)), Ulta Lab Tests PhenoAge **$69.29** with `LONGEVITY15` ([guide](https://longevityfrontier.co/codes/ulta-lab-tests)), Vitals Vault **$99** for 120+ Quest markers ([guide](https://longevityfrontier.co/codes/vitals-vault)), Private MD Labs 15% off with `JUSTIN774` ([guide](https://longevityfrontier.co/codes/private-md-labs)), OmegaQuant **$49.46** with `LONGEVITY10` ([guide](https://longevityfrontier.co/codes/omegaquant)), Generation Lab SystemAge **$494** with `JUSTIN` ([guide](https://longevityfrontier.co/codes/generation-lab-systemage)).
+  - **US Cash-Pay Telehealth:** BiltRx 20% off 1st month with `BILT20` ([guide](https://longevityfrontier.co/codes/biltrx)), Reboost $50 off with `SUPER50` ([guide](https://longevityfrontier.co/codes/reboost)), HeliMeds $50 off with `WELCOME50`, WeightCare $300 off with `MYCARE300`, Sesame Care 15% off with `Sesame15` ([guide](https://longevityfrontier.co/codes/sesame-care)).
+  - **United Kingdom (GBP CSV):** [`data/uk-private-blood-test-prices-2027.csv`](data/uk-private-blood-test-prices-2027.csv) · ApoB **£44.10**, hs-CRP **£35.10**, HbA1c **£59**, Free Testosterone **£79**, Axo Longevity UK 100+ markers **£465.50/yr** with `JUSTIN5OFF` ([UK GBP directory](https://longevityfrontier.co/uk/blood-tests)).
+  - **Germany / DACH (GOÄ EUR CSV):** [`data/de-selbstzahler-bluttests-goae-2027.csv`](data/de-selbstzahler-bluttests-goae-2027.csv) · GOÄ 1,0x to 1,15x Selbstzahler-Kosten für ApoB, Lp(a), HOMA-IR, Testosteron, Holo-TC, Vitamin D & Axo Longevity Care **465,50 €/Jahr** mit `JUSTIN5OFF` ([GOÄ-Vergleich](https://longevityfrontier.co/de/bluttests)).
+
+
 ## 2027 Short-Form Diagnostic-Cost Videos, Vertical Infographics & 14-Page Visual Guide (CC BY 4.0)
 
 - **5 Short-Form Cost Explainer Videos (1080x1920 MP4 + Transcripts)**: https://longevityfrontier.co/labs/videos?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
