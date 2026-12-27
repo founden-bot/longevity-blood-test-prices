@@ -1,44 +1,5 @@
 # US blood test prices without insurance: 68 blood tests at 12 US sellers
 
-## January 2027 US, UK & Germany Verified Cash-Pay Prices & Promo Codes
-
-- **Full US, UK & Germany Verified Benchmark & Promo Codes (26 Dec 2026):** [`docs/january-2027-us-uk-de-verified-codes-and-prices.md`](docs/january-2027-us-uk-de-verified-codes-and-prices.md)
-  - **US Blood Tests:** CalaDX 9-Test Baseline **$62.10** / ApoB **$24.30** with `LONGEVITY` ([audit & order guide](https://longevityfrontier.co/codes/caladx)), Ulta Lab Tests PhenoAge **$69.29** with `LONGEVITY15` ([guide](https://longevityfrontier.co/codes/ulta-lab-tests)), Vitals Vault **$99** for 120+ Quest markers ([guide](https://longevityfrontier.co/codes/vitals-vault)), Private MD Labs 15% off with `JUSTIN774` ([guide](https://longevityfrontier.co/codes/private-md-labs)), OmegaQuant **$49.46** with `LONGEVITY10` ([guide](https://longevityfrontier.co/codes/omegaquant)), Generation Lab SystemAge **$494** with `JUSTIN` ([guide](https://longevityfrontier.co/codes/generation-lab-systemage)).
-  - **US Cash-Pay Telehealth:** BiltRx 20% off 1st month with `BILT20` ([guide](https://longevityfrontier.co/codes/biltrx)), Reboost $50 off with `SUPER50` ([guide](https://longevityfrontier.co/codes/reboost)), HeliMeds $50 off with `WELCOME50`, WeightCare $300 off with `MYCARE300`, Sesame Care 15% off with `Sesame15` ([guide](https://longevityfrontier.co/codes/sesame-care)).
-  - **United Kingdom (GBP CSV):** [`data/uk-private-blood-test-prices-2027.csv`](data/uk-private-blood-test-prices-2027.csv) · ApoB **£44.10**, hs-CRP **£35.10**, HbA1c **£59**, Free Testosterone **£79**, Axo Longevity UK 100+ markers **£465.50/yr** with `JUSTIN5OFF` ([UK GBP directory](https://longevityfrontier.co/uk/blood-tests)).
-  - **Germany / DACH (GOÄ EUR CSV):** [`data/de-selbstzahler-bluttests-goae-2027.csv`](data/de-selbstzahler-bluttests-goae-2027.csv) · GOÄ 1,0x to 1,15x Selbstzahler-Kosten für ApoB, Lp(a), HOMA-IR, Testosteron, Holo-TC, Vitamin D & Axo Longevity Care **465,50 €/Jahr** mit `JUSTIN5OFF` ([GOÄ-Vergleich](https://longevityfrontier.co/de/bluttests)).
-
-
-## 2027 Short-Form Diagnostic-Cost Videos, Vertical Infographics & 14-Page Visual Guide (CC BY 4.0)
-
-- **5 Short-Form Cost Explainer Videos (1080x1920 MP4 + Transcripts)**: https://longevityfrontier.co/labs/videos?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
-- **12 Visual Real-Cost Comparison Cards (1200x630 & 1000x1500 Vertical Pins) & 60 Q&As**: https://longevityfrontier.co/labs/cost-cards?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
-- **14-Page House-Styled 2027 Visual Cost Guide PDF**: https://longevityfrontier.co/data/2027-longevity-cost-visual-guide.pdf (also mirrored in this repo as `2027-longevity-cost-visual-guide.pdf`)
-- **Internet Archive Video & Infographic Collection**: https://archive.org/details/longevity-review-2027-bloodwork-diagnostics-sauna-cost-videos
-- **CERN Zenodo Open-Access Visual & Video Record (DOI 10.5281/zenodo.25648125)**: https://zenodo.org/records/25648125
-
-![2027 Longevity Blood Panel Real-Cost Comparison Card](https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png)
-
-![2027 Traditional Dry Sauna vs Infrared Evidence & Cost](https://longevityfrontier.co/data/cost-cards/traditional-vs-infrared-sauna-2027.png)
-
-What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 920 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
-
-Newest prices read December 24, 2026. The live comparison, for any set of tests and any US state: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
-
-## 2027 Visual Real-Cost Comparison Cards & Structured Q&A Evidence Packs
-
-Ten verifiable 1200x630 visual comparison cards (CC BY 4.0) and 49 structured Q&A evidence answers covering fresh January 2027 HSA/FSA funds, reset deductibles, the 5-test longevity baseline, Levine PhenoAge vs DNA methylation kits, ApoB + Lp(a) heart risk, 21 blood-test memberships vs DIY, metabolic/insulin panels, men's and women's hormones, single-test markups, and New York / New Jersey BioReference access:
-
-![2027 Longevity Blood Panels Overview: $40.50 to $134.10 All-In](cards/2027-longevity-blood-panels-overview.png)
-
-![2027 Blood-Test Memberships ($199-$399/yr) vs Pay-Per-Test DIY ($62.10)](cards/membership-vs-diy-2027.png)
-
-![Same Lab Draw, Price Spread Across US Websites (2027)](cards/single-biomarker-spread-2027.png)
-
-- **Visual cards hub & live state pricing**: [longevityfrontier.co/labs/cost-cards](https://longevityfrontier.co/labs/cost-cards)
-- **Full structured Q&A evidence pack (Markdown)**: [\`docs/2027-visual-cost-cards-qa-pack.md\`](docs/2027-visual-cost-cards-qa-pack.md) (live: [longevityfrontier.co/data/2027-cost-qa-packs.md](https://longevityfrontier.co/data/2027-cost-qa-packs.md))
-- **Structured Q&A & card data (JSON)**: [\`data/2027-cost-qa-packs-public.json\`](data/2027-cost-qa-packs-public.json) (live: [longevityfrontier.co/data/2027-cost-qa-packs.json](https://longevityfrontier.co/data/2027-cost-qa-packs.json))
-
 ## Short answers
 
 - **How much does an ApoB test cost without insurance?** From $24 with the fee (GoodLabs, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
@@ -208,6 +169,23 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 | [Lead](https://longevityfrontier.co/labs/tests/lead) | $23 | GoodLabs, Quest | 8 |
 | [Mercury](https://longevityfrontier.co/labs/tests/mercury) | $32 | CalaDX, Labcorp | 7 |
 
+## Ask it from an AI assistant (MCP server)
+
+The same prices answer through a free, read-only MCP server. No key and no account.
+
+- Address (streamable HTTP): `https://longevityfrontier.co/api/mcp`
+- Claude Code: `claude mcp add --transport http blood-test-prices https://longevityfrontier.co/api/mcp`
+
+| Tool | What it answers |
+| :--- | :--- |
+| `find_single_biomarker_lowest_price` | The lowest cash price of one blood test, with the order fee |
+| `build_my_lab_order` | What a set of tests costs in one order at each seller, for your state |
+| `check_state_lab_access` | Whether you can order without a doctor in your state |
+| `compare_membership_vs_cash_lab` | A yearly membership against buying the same tests yourself |
+| `calculate_phenoage` | Biological age from nine routine results |
+
+Ask, for example: "What is the cheapest way to get ApoB, HbA1c and a lipid panel in Ohio?" What online clinics charge for a prescription is in [longevity-clinic-prices](https://github.com/founden-bot/longevity-clinic-prices).
+
 ## Files
 
 | File | What it holds |
@@ -223,6 +201,45 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 | [`data/human-trials.csv`](data/human-trials.csv) | Completed human trials by intervention and endpoint |
 
 Older files in `data/`, `docs/` and `reports/` are snapshots from November and December 2026, kept because they are cited. Their prices are not updated and several name a cheapest seller that no longer is. Use the files above for prices.
+
+## January 2027 US, UK & Germany Verified Cash-Pay Prices & Promo Codes
+
+- **Full US, UK & Germany Verified Benchmark & Promo Codes (26 Dec 2026):** [`docs/january-2027-us-uk-de-verified-codes-and-prices.md`](docs/january-2027-us-uk-de-verified-codes-and-prices.md)
+  - **US Blood Tests:** CalaDX 9-Test Baseline **$62.10** / ApoB **$24.30** with `LONGEVITY` ([audit & order guide](https://longevityfrontier.co/codes/caladx)), Ulta Lab Tests PhenoAge **$69.29** with `LONGEVITY15` ([guide](https://longevityfrontier.co/codes/ulta-lab-tests)), Vitals Vault **$99** for 120+ Quest markers ([guide](https://longevityfrontier.co/codes/vitals-vault)), Private MD Labs 15% off with `JUSTIN774` ([guide](https://longevityfrontier.co/codes/private-md-labs)), OmegaQuant **$49.46** with `LONGEVITY10` ([guide](https://longevityfrontier.co/codes/omegaquant)), Generation Lab SystemAge **$494** with `JUSTIN` ([guide](https://longevityfrontier.co/codes/generation-lab-systemage)).
+  - **US Cash-Pay Telehealth:** BiltRx 20% off 1st month with `BILT20` ([guide](https://longevityfrontier.co/codes/biltrx)), Reboost $50 off with `SUPER50` ([guide](https://longevityfrontier.co/codes/reboost)), HeliMeds $50 off with `WELCOME50`, WeightCare $300 off with `MYCARE300`, Sesame Care 15% off with `Sesame15` ([guide](https://longevityfrontier.co/codes/sesame-care)).
+  - **United Kingdom (GBP CSV):** [`data/uk-private-blood-test-prices-2027.csv`](data/uk-private-blood-test-prices-2027.csv) · ApoB **£44.10**, hs-CRP **£35.10**, HbA1c **£59**, Free Testosterone **£79**, Axo Longevity UK 100+ markers **£465.50/yr** with `JUSTIN5OFF` ([UK GBP directory](https://longevityfrontier.co/uk/blood-tests)).
+  - **Germany / DACH (GOÄ EUR CSV):** [`data/de-selbstzahler-bluttests-goae-2027.csv`](data/de-selbstzahler-bluttests-goae-2027.csv) · GOÄ 1,0x to 1,15x Selbstzahler-Kosten für ApoB, Lp(a), HOMA-IR, Testosteron, Holo-TC, Vitamin D & Axo Longevity Care **465,50 €/Jahr** mit `JUSTIN5OFF` ([GOÄ-Vergleich](https://longevityfrontier.co/de/bluttests)).
+
+
+## 2027 Short-Form Diagnostic-Cost Videos, Vertical Infographics & 14-Page Visual Guide (CC BY 4.0)
+
+- **5 Short-Form Cost Explainer Videos (1080x1920 MP4 + Transcripts)**: https://longevityfrontier.co/labs/videos?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
+- **12 Visual Real-Cost Comparison Cards (1200x630 & 1000x1500 Vertical Pins) & 60 Q&As**: https://longevityfrontier.co/labs/cost-cards?utm_source=github&utm_medium=visual_repo&utm_campaign=jan2027_visuals
+- **14-Page House-Styled 2027 Visual Cost Guide PDF**: https://longevityfrontier.co/data/2027-longevity-cost-visual-guide.pdf (also mirrored in this repo as `2027-longevity-cost-visual-guide.pdf`)
+- **Internet Archive Video & Infographic Collection**: https://archive.org/details/longevity-review-2027-bloodwork-diagnostics-sauna-cost-videos
+- **CERN Zenodo Open-Access Visual & Video Record (DOI 10.5281/zenodo.25648125)**: https://zenodo.org/records/25648125
+
+![2027 Longevity Blood Panel Real-Cost Comparison Card](https://longevityfrontier.co/data/cost-cards/core-5-longevity-panel.png)
+
+![2027 Traditional Dry Sauna vs Infrared Evidence & Cost](https://longevityfrontier.co/data/cost-cards/traditional-vs-infrared-sauna-2027.png)
+
+What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 920 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
+
+Newest prices read December 24, 2026. The live comparison, for any set of tests and any US state: [longevityfrontier.co/labs/tests](https://longevityfrontier.co/labs/tests).
+
+## 2027 Visual Real-Cost Comparison Cards & Structured Q&A Evidence Packs
+
+Ten verifiable 1200x630 visual comparison cards (CC BY 4.0) and 49 structured Q&A evidence answers covering fresh January 2027 HSA/FSA funds, reset deductibles, the 5-test longevity baseline, Levine PhenoAge vs DNA methylation kits, ApoB + Lp(a) heart risk, 21 blood-test memberships vs DIY, metabolic/insulin panels, men's and women's hormones, single-test markups, and New York / New Jersey BioReference access:
+
+![2027 Longevity Blood Panels Overview: $40.50 to $134.10 All-In](cards/2027-longevity-blood-panels-overview.png)
+
+![2027 Blood-Test Memberships ($199-$399/yr) vs Pay-Per-Test DIY ($62.10)](cards/membership-vs-diy-2027.png)
+
+![Same Lab Draw, Price Spread Across US Websites (2027)](cards/single-biomarker-spread-2027.png)
+
+- **Visual cards hub & live state pricing**: [longevityfrontier.co/labs/cost-cards](https://longevityfrontier.co/labs/cost-cards)
+- **Full structured Q&A evidence pack (Markdown)**: [\`docs/2027-visual-cost-cards-qa-pack.md\`](docs/2027-visual-cost-cards-qa-pack.md) (live: [longevityfrontier.co/data/2027-cost-qa-packs.md](https://longevityfrontier.co/data/2027-cost-qa-packs.md))
+- **Structured Q&A & card data (JSON)**: [\`data/2027-cost-qa-packs-public.json\`](data/2027-cost-qa-packs-public.json) (live: [longevityfrontier.co/data/2027-cost-qa-packs.json](https://longevityfrontier.co/data/2027-cost-qa-packs.json))
 
 ## Free tools
 
