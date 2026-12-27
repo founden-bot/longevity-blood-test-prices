@@ -24,6 +24,42 @@ A blood count, metabolic panel, lipid panel, HbA1c and TSH, bought one by one in
 
 For the same test drawn at Quest, the dearest website asks 2.7 times what the cheapest asks (median of 65 tests). Quest Health, the laboratory's own website, is dearer than every other website for 14 of its 21 tests. Method, chart and every test: [blood test price study](https://longevityfrontier.co/labs/blood-test-price-study).
 
+## What a blood test membership costs, and what it tests
+
+25 plans from 18 companies, checked on December 25, 2026 for the 66 tests compared here. The last column is one order of the listed tests at the website that asks least for all of them, fee included, without a code. It buys the results only: a plan can add a doctor's review, an app or tests outside this comparison. Splitting the order over two websites can cost less.
+
+The cheapest plan with both ApoB and Lp(a) on its list is Empirical Health, $190 a year. Those two tests ordered on their own cost $42.58 at Mito Health (Quest).
+
+| Plan | Price | Tests on its list | Often asked for, not on its list | The same tests in one order |
+| :--- | :--- | ---: | :--- | ---: |
+| [10X Health](https://longevityfrontier.co/labs/10x-health-review) | $599 once | 31 | Reverse T3, AMH, Cystatin C, uACR | $274.77 (Mito Health) |
+| [CalaDX Annual Baseline](https://longevityfrontier.co/labs/caladx-review) | $69 once | 10 | Lp(a), Homocysteine, Vitamin D, Vitamin B12 | $74.30 (Mito Health) |
+| [CalaDX 9th Life](https://longevityfrontier.co/labs/caladx-review) | $349 once | 28 | Lp(a), Homocysteine, Vitamin B12, Reverse T3 | $278.15 (Mito Health) |
+| [Empirical Health](https://longevityfrontier.co/labs/empirical-health-review) | $190 a year | 18 | Homocysteine, Free + total testosterone, Free T3, Reverse T3 | $153.91 (Mito Health) |
+| [Everlywell 360](https://longevityfrontier.co/labs/everlywell-360-review) | $399 a year | 30 | ApoB, Free + total testosterone, Reverse T3, Progesterone | $424.50 (JustLabs) |
+| [Function Health](https://longevityfrontier.co/labs/function-health-cost-and-review) | $365 a year | 55 | uACR, Magnesium RBC, DHT, APOE gene | no website sells them all |
+| [Hims Labs](https://longevityfrontier.co/labs/hims-labs-review) | $349 a year | 37 | Reverse T3, Cystatin C, uACR, Magnesium RBC | $329.24 (Mito Health) |
+| [Hundred Health](https://longevityfrontier.co/labs/hundred-health-review) | $199 a year | 23 | Reverse T3, AMH, Magnesium RBC, DHT | $185.72 (Mito Health) |
+| [Immortals](https://longevityfrontier.co/labs/immortals-review) | $365 a year | 40 | Vitamin B12, Reverse T3, Progesterone, IGF-1 | $636 (JustLabs) |
+| [InsideTracker](https://longevityfrontier.co/labs/insidetracker-review) | $489 once | 23 | Lp(a), Homocysteine, Free T4, Free T3 | $193.34 (Mito Health) |
+| [Levels Basic](https://longevityfrontier.co/labs/levels-review) | $99 once plus $80 a year | 8 | Lp(a), Homocysteine, Vitamin D, Vitamin B12 | $62.33 (Mito Health) |
+| [Levels Comprehensive](https://longevityfrontier.co/labs/levels-review) | $399 once plus $80 a year | 36 | Vitamin B12, Free T3, Reverse T3, Progesterone | $350.45 (Mito Health) |
+| [Marek Health Comprehensive](https://longevityfrontier.co/labs/marek-health-review) | $495 once | 33 | Lp(a), Reverse T3, AMH, Cystatin C | $276.60 (Mito Health) |
+| [Mito Health Essential](https://longevityfrontier.co/labs/mito-health-review) | $86.97 once plus $9 a month | 16 | Lp(a), Insulin, Homocysteine, Vitamin B12 | $142.68 (Mito Health) |
+| [Mito Health Core](https://longevityfrontier.co/labs/mito-health-review) | $197.59 once plus $9 a month | 33 | Reverse T3, TPO antibodies, Progesterone, IGF-1 | $276.62 (Mito Health) |
+| [Mito Health Pro](https://longevityfrontier.co/labs/mito-health-review) | $318.58 once plus $9 a month | 37 | Reverse T3, TPO antibodies, Progesterone, uACR | $360.34 (Mito Health) |
+| [Oura Health Panels](https://longevityfrontier.co/labs/oura-health-panels-review) | $99 a test plus an Oura ring | 9 | Homocysteine, Vitamin D, Vitamin B12, Ferritin | $77.43 (Mito Health) |
+| [Rythm Health](https://longevityfrontier.co/labs/rythm-health-review) | $99 per kit | 16 | Lp(a), Insulin, HbA1c, Homocysteine | $155 (GoodLabs) |
+| [Superpower](https://longevityfrontier.co/labs/superpower-health-review) | $199 a year | 41 | Reverse T3, uACR, Magnesium RBC, Zinc | $1,110.09 (TestWell) |
+| [Ultrahuman Blood Vision Essential](https://longevityfrontier.co/labs/ultrahuman-blood-vision-review) | $99.99 every 6 months | 11 | ApoB, Lp(a), Vitamin B12, Ferritin | $85.20 (Mito Health) |
+| [Ultrahuman Blood Vision Annual](https://longevityfrontier.co/labs/ultrahuman-blood-vision-review) | $329.99 a year | 38 | Vitamin B12, Reverse T3, Progesterone, IGF-1 | $367.34 (Mito Health) |
+| [Vitals Vault Essential](https://longevityfrontier.co/labs/vitals-vault-review) | $99 once | 14 | ApoB, Lp(a), Insulin, Homocysteine | $119.07 (Mito Health) |
+| [Vitals Vault Advanced](https://longevityfrontier.co/labs/vitals-vault-review) | $199 once | 20 | Lp(a), Insulin, Homocysteine, Free T4 | $165.33 (Mito Health) |
+| [Vitals Vault Max](https://longevityfrontier.co/labs/vitals-vault-review) | $399 once | 31 | Free T4, Free T3, Reverse T3, TPO antibodies | $288.73 (Mito Health) |
+| [WHOOP Advanced Labs](https://longevityfrontier.co/labs/whoop-advanced-labs-review) | $199 a year | 24 | Free T4, Free T3, Reverse T3, TPO antibodies | $212.33 (Mito Health) |
+
+Which test is on which list: [what memberships test](https://longevityfrontier.co/labs/what-memberships-test).
+
 ## The same kind of check-up at a hospital, by city
 
 US law makes hospitals publish their cash prices. These are the totals for a blood count, metabolic panel, lipid panel, HbA1c and TSH with the draw at 218 hospitals in 29 cities, read December 24, 2026. The middle hospital asks $390.
