@@ -40,7 +40,7 @@
             }
           ],
           "code": {
-            "code": "LONGEVITY15",
+            "code": "Archived discount",
             "discount": "15% off"
           },
           "states": "Not stated by the provider; confirm at checkout.",
@@ -145,7 +145,7 @@
             }
           ],
           "code": {
-            "code": "LONGEVITY15",
+            "code": "Archived discount",
             "discount": "15% off"
           },
           "states": "Not stated by the provider; confirm at checkout.",
@@ -1203,7 +1203,7 @@
       "provider": "Ulta Lab Tests",
       "what": "ApoB",
       "price_usd": 36.95,
-      "providers_words": "The ApoB test, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 at checkout for 15% off.",
+      "providers_words": "The ApoB test, run by Quest Diagnostics from a blood draw at a Quest lab. Use code Archived discount at checkout for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-06",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-apolipoprotein-b-test",
@@ -1215,7 +1215,7 @@
       "provider": "Ulta Lab Tests",
       "what": "ApoB, Lp(a), lipids, HbA1c, hs-CRP panel",
       "price_usd": 127,
-      "providers_words": "One-click Quest Diagnostics cardiometabolic bundle of 5 tests (10 biomarkers): ApoB, Lipoprotein(a) [Lp(a)], standard Lipid Panel, HbA1c, and hs-CRP. Use code LONGEVITY15 at checkout for 15% off.",
+      "providers_words": "One-click Quest Diagnostics cardiometabolic bundle of 5 tests (10 biomarkers): ApoB, Lipoprotein(a) [Lp(a)], standard Lipid Panel, HbA1c, and hs-CRP. Use code Archived discount at checkout for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-05",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-cardiometabolic-apob-panel",
@@ -1287,7 +1287,7 @@
       "provider": "Ulta Lab Tests",
       "what": "CMP, CBC and hs-CRP panel",
       "price_usd": 66.28,
-      "providers_words": "One-click Quest Diagnostics bundle of all 3 Levine PhenoAge tests (55 biomarkers): CMP, CBC with differential and platelets, and hs-CRP (saves $16.57 vs $82.85 a la carte). Use code LONGEVITY15 at checkout for 15% off.",
+      "providers_words": "One-click Quest Diagnostics bundle of all 3 Levine PhenoAge tests (55 biomarkers): CMP, CBC with differential and platelets, and hs-CRP (saves $16.57 vs $82.85 a la carte). Use code Archived discount at checkout for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-05",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-o-mega-enterprise-longevity-review-phenoage-biological-age-panel",
@@ -1779,7 +1779,7 @@
       "provider": "Ulta Lab Tests",
       "what": "HbA1c",
       "price_usd": 22.95,
-      "providers_words": "The HbA1c test, from a blood draw at the lab. Use code LONGEVITY15 at checkout for 15% off.",
+      "providers_words": "The HbA1c test, from a blood draw at the lab. Use code Archived discount at checkout for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-06",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-a1c-test",
@@ -1791,7 +1791,7 @@
       "provider": "Ulta Lab Tests",
       "what": "Metabolic panel (CMP)",
       "price_usd": 22.95,
-      "providers_words": "The metabolic panel, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 for 15% off.",
+      "providers_words": "The metabolic panel, run by Quest Diagnostics from a blood draw at a Quest lab. Use code Archived discount for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-06",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-comprehensive-metabolic-panel-test-cmp",
@@ -2019,7 +2019,7 @@
       "provider": "Ulta Lab Tests",
       "what": "Blood count (before and on treatment)",
       "price_usd": 22.95,
-      "providers_words": "The blood count, run by Quest Diagnostics from a blood draw at a Quest lab. Use code LONGEVITY15 for 15% off.",
+      "providers_words": "The blood count, run by Quest Diagnostics from a blood draw at a Quest lab. Use code Archived discount for 15% off.",
       "read_on": "Ulta Lab Tests's own page for this test",
       "read": "2026-12-06",
       "page": "https://longevityfrontier.co/labs/price-index#lab-ulta-complete-blood-count-with-differential-and-platelets-cbc-test",

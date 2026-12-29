@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. [See current prices](https://longevityfrontier.co/labs/tests).
+
 # Longevity Review longevity lab and telehealth price index
 
 > US list prices for self-order longevity blood tests and telehealth programs (GLP-1, testosterone, rapamycin, metformin, NAD+), each read from the provider's own page, and the full 12-month cost of each goal at each provider, ranked lowest first.
@@ -18,7 +20,7 @@ Page: https://longevityfrontier.co/labs/cost-calculator/heart
 
 | Rank | Provider | Route | 12-month cost | Code | Order |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Ulta Lab Tests | Cardiometabolic panel, then ApoB | $163.95 | LONGEVITY15 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=price_data_ulta |
+| 1 | Ulta Lab Tests | Cardiometabolic panel, then ApoB | $163.95 | Archived discount | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=price_data_ulta |
 | 2 | Private MD Labs | ApoB and Lp(a), Quest or Labcorp | $288 | JUSTIN774 | https://longevityfrontier.co/go/lab/privatemdlabs/apob-test?at=price_data_privatemdlabs |
 | 3 | Vitals Vault | 160+ marker panel with ApoB and Lp(a) | $598 |  | https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_vitalsvault |
 | 4 | Everlywell | ApoB, all-in price (Does not include Lp(a)) | $100 |  | https://longevityfrontier.co/go/lab/everlywell/12914?at=price_data_everlywell |
@@ -31,7 +33,7 @@ Page: https://longevityfrontier.co/labs/cost-calculator/bioage
 
 | Rank | Provider | Route | 12-month cost | Code | Order |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Ulta Lab Tests | PhenoAge 3-test panel | $132.56 | LONGEVITY15 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=price_data_ulta |
+| 1 | Ulta Lab Tests | PhenoAge 3-test panel | $132.56 | Archived discount | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=price_data_ulta |
 | 2 | Private MD Labs | CBC with CMP, plus hs-CRP | $260 | JUSTIN774 | https://longevityfrontier.co/go/lab/privatemdlabs/cbc-cmp?at=price_data_privatemdlabs |
 | 3 | Everlywell | Everlywell 360, 83 tests | $399 |  | https://longevityfrontier.co/go/lab/everlywell/360?at=price_data_everlywell |
 | 4 | Vitals Vault | 160+ marker panel with biological age | $798 |  | https://longevityfrontier.co/go/lab/vitalsvault/labs?at=price_data_vitalsvault |

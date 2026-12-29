@@ -51,7 +51,7 @@
           "General risk < 90 mg/dL; high-risk prevention < 65 to 70 mg/dL (ESC/EAS & NLA).",
           "$31.41",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "Lipoprotein(a) [Lp(a)]",
@@ -60,7 +60,7 @@
           "< 75 nmol/L; values >= 125 nmol/L (>= 50 mg/dL) prompt stricter ApoB lowering with your clinician.",
           "$33.11",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "High-Sensitivity CRP (hs-CRP)",
@@ -69,7 +69,7 @@
           "Persistently < 1.0 mg/L when measured free of acute infection or recent injury.",
           "$31.41",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "Hemoglobin A1c (HbA1c)",
@@ -78,7 +78,7 @@
           "Typically 4.8% to 5.4% alongside normal fasting glucose and red blood cell turnover.",
           "$19.51",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "Fasting Insulin (HOMA-IR)",
@@ -87,7 +87,7 @@
           "Most metabolically sensitive adults sit under 6 to 8 uIU/mL (HOMA-IR < 1.5); track trends at the same lab.",
           "$23.76",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "Omega-3 & Omega-6 Fatty Acids",
@@ -96,7 +96,7 @@
           "Observational cardiovascular low-risk band >= 8% EPA+DHA.",
           "$50.96",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ],
         [
           "Standard Lipid Panel (Cholesterol & Triglycerides)",
@@ -105,7 +105,7 @@
           "Non-HDL-C < 100 to 130 mg/dL and triglycerides < 100 mg/dL, confirmed alongside ApoB.",
           "$19.51",
           "ulta-lab-tests",
-          "LONGEVITY15"
+          "Archived discount"
         ]
       ]
     },

@@ -14,9 +14,9 @@ Using verified December 2026 cash-pay pricing from our [Open Price Index](https:
 
 | Panel / Route | Biomarkers Covered | Format | Verified Cash Price | Draw Fee / Code |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ulta Lab Tests 3-Test PhenoAge Bundle** | CMP, CBC w/ diff, hs-CRP (all 9 PhenoAge inputs) | Nationwide draw | **$69.29 net** ($56.34 + $12.95 draw) | 15% off with `LONGEVITY15` |
+| **Ulta Lab Tests 3-Test PhenoAge Bundle** | CMP, CBC w/ diff, hs-CRP (all 9 PhenoAge inputs) | Nationwide draw | **$69.29 net** ($56.34 + $12.95 draw) | 15% off with archived discount |
 | **Vitals Vault Essential** | 120+ clinical biomarkers | Nationwide draw | **$99 flat** | $0 draw fee, no subscription |
-| **Ulta Lab Tests 5-Test Baseline** | ApoB, HbA1c, hs-CRP, CMP, CBC (57 markers) | Nationwide draw | **$110.02 net** ($97.07 + $12.95 draw) | 15% off with `LONGEVITY15` |
+| **Ulta Lab Tests 5-Test Baseline** | ApoB, HbA1c, hs-CRP, CMP, CBC (57 markers) | Nationwide draw | **$110.02 net** ($97.07 + $12.95 draw) | 15% off with archived discount |
 | **Vitals Vault Advanced** | 140+ biomarkers incl. ApoB & fasting insulin | Nationwide draw | **$199 flat** | $0 draw fee, no subscription |
 | **Private MD Labs (Standalone & Custom)** | ApoB, Lp(a), HbA1c, CBC+CMP, Cystatin C | Nationwide draw | **15% off list** | Code `JUSTIN774` |
 | **OmegaQuant Omega-3 Index** | RBC EPA+DHA % (CLIA dried blood spot) | At-home finger-prick | **From $54.95** | $0 draw fee |

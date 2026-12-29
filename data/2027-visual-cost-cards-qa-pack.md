@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. [See current prices](https://longevityfrontier.co/labs/tests).
+
 # Longevity Review 2027 Longevity Biomarker & Blood-Panel Real-Cost Visual Cards & Q&A Evidence Packs
 
 > Concise, verifiable 2027 US cash-pay longevity blood-panel, preventive diagnostics, and traditional home sauna visual comparison cards (1200x630 PNG) and 60 structured Q&A evidence packs derived from our single verified 12-seller US price book, 21-membership coverage matrix, CMS/Medicare/insurer benchmarks, 45 CFR 180 hospital cash-price files, and traditional sauna specifications.
@@ -42,7 +44,7 @@ In January 2027, the five evidence-backed longevity baseline blood tests (ApoB, 
 | CalaDX | Quest | $69 | $0 | LONGEVITY (10% off) | $62.10 | https://longevityfrontier.co/go/lab/caladx/cart~baseline-panel?at=card_core5_caladx |
 | JustLabs | Quest | $51 | $18 |  | $69 |  |
 | Own Your Labs | Labcorp | $88.50 | $6 |  | $94.50 |  |
-| Ulta Lab Tests | Quest | $114.20 | $12.95 | LONGEVITY15 (15% off) | $110.02 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-5-test-baseline-panel?at=card_core5_ulta |
+| Ulta Lab Tests | Quest | $114.20 | $12.95 | Archived discount (15% off) | $110.02 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-5-test-baseline-panel?at=card_core5_ulta |
 | Vitals Vault | Quest | $110.95 | $0 |  | $110.95 | https://longevityfrontier.co/go/lab/vitalsvault/cart~apob~hba1c~hs-crp~cmp~cbc-with-differential?at=card_core5_vitalsvault |
 | TestWell | Quest | $110.95 | $6 |  | $116.95 |  |
 | Labcorp OnDemand | Labcorp | $255 | $0 |  | $255 |  |
@@ -85,7 +87,7 @@ In 2027, the lowest-cost independently validated biological age test in the US i
 | CalaDX | Quest | $45 | $0 | LONGEVITY (10% off) | $40.50 | https://longevityfrontier.co/go/lab/caladx/cart~cmp~cbc~hscrp?at=card_pheno_caladx |
 | JustLabs | Quest | $27.70 | $18 |  | $45.70 |  |
 | Own Your Labs | Labcorp | $56 | $6 |  | $62 |  |
-| Ulta Lab Tests | Quest | $66.28 | $12.95 | LONGEVITY15 (15% off) | $69.29 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=card_pheno_ulta |
+| Ulta Lab Tests | Quest | $66.28 | $12.95 | Archived discount (15% off) | $69.29 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-phenoage-biological-age-panel?at=card_pheno_ulta |
 | Index | Elysium Health (Home saliva, DNA) | $299 | $0 |  | $299 |  |
 | myDNAge Blood Biological Age Test | Epimorphy, a Zymo Research spin-out in Southern California (Home finger-prick, DNA) | $299 | $0 |  | $299 |  |
 | GrimAge Epigenetic Test Kit | Clock Foundation (MyAgingTests), a nonprofit co-founded by Steve Horvath (Home kit, DNA) | $375 | $0 |  | $375 |  |
@@ -128,7 +130,7 @@ In January 2027, a full cardiovascular longevity blood panel (ApoB, Lp(a), lipid
 | CalaDX | Quest | $88 | $0 | LONGEVITY (10% off) | $79.20 | https://longevityfrontier.co/go/lab/caladx/cart~blood-sugar-essentials~apob~lpa~hscrp?at=card_heart_caladx |
 | JustLabs | Quest | $65.10 | $18 |  | $83.10 |  |
 | Vitals Vault | Quest | $111.46 | $0 |  | $111.46 | https://longevityfrontier.co/go/lab/vitalsvault/cart~lipid-panel_lpa~apob~hba1c~hs-crp?at=card_heart_vitalsvault |
-| Ulta Lab Tests | Quest | $127 | $12.95 | LONGEVITY15 (15% off) | $120.90 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=card_heart_ulta |
+| Ulta Lab Tests | Quest | $127 | $12.95 | Archived discount (15% off) | $120.90 | https://longevityfrontier.co/go/lab/ulta/o-mega-enterprise-longevity-review-cardiometabolic-apob-panel?at=card_heart_ulta |
 | Own Your Labs | Labcorp | $122 | $6 |  | $128 |  |
 | TestWell | Quest | $125.05 | $6 |  | $131.05 |  |
 | Labcorp OnDemand | Labcorp | $285 | $0 |  | $285 |  |
@@ -402,7 +404,7 @@ A website with a low line-item test price and an $12 to $18 draw fee can lose on
 
 **Q: Where do verified 2027 lab discount codes actually apply?**
 
-CalaDX code LONGEVITY takes 10% off tests at CalaDX ($0 draw fee). Private MD Labs code JUSTIN774 takes 15% off at Private MD Labs. Ulta Lab Tests code LONGEVITY15 takes 15% off full-price tests through our Ulta partner pages (it does not apply on Ulta's main retail storefront). Codes apply to tests, not draw fees.
+CalaDX code LONGEVITY takes 10% off tests at CalaDX ($0 draw fee). Private MD Labs code JUSTIN774 takes 15% off at Private MD Labs. Ulta Lab Tests code Archived discount takes 15% off full-price tests through our Ulta partner pages (it does not apply on Ulta's main retail storefront). Codes apply to tests, not draw fees.
 
 ## 2027 Self-Order Blood Tests in New York, New Jersey & Rhode Island
 

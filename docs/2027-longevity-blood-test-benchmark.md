@@ -7,7 +7,7 @@ Published by **[Longevity Review](https://longevityfrontier.co)** | Interactive 
 ## Key 2027 Cash-Pay Findings (Verified December 2026)
 
 1. **Core cardiovascular + aging blood work costs $54.40 to $199 DIY vs $199 to $489/year memberships.**
-   - **Morgan Levine PhenoAge 9-marker panel** (CMP + CBC w/ Diff + hs-CRP): **$54.40 to $66.28** list (+ $12.95 draw) at Ulta Lab Tests (code `LONGEVITY15`), or included inside Vitals Vault Essential ($99 flat, $0 draw fee).
+   - **Morgan Levine PhenoAge 9-marker panel** (CMP + CBC w/ Diff + hs-CRP): **$54.40 to $66.28** list (+ $12.95 draw) at Ulta Lab Tests (historical discount), or included inside Vitals Vault Essential ($99 flat, $0 draw fee).
    - **5-Test Longevity Baseline** (ApoB, HbA1c, hs-CRP, CMP, CBC w/ Diff): **$110.02 net** (+ $12.95 draw) at Ulta Lab Tests, or **$199 flat** ($0 draw fee) via Vitals Vault Advanced (140+ markers including ApoB & Fasting Insulin).
    - **Cardiometabolic ApoB + Lp(a) Panel**: **$120.90 net** (+ $12.95 draw) at Ulta Lab Tests.
 2. **At-Home CLIA Finger-Prick Kits (Zero Clinic Visit, $0 Draw Fee):**

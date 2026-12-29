@@ -27,7 +27,7 @@
     ]
   },
   "verified_promo_codes": {
-    "Ulta Lab Tests": "LONGEVITY15 (15% off partner panels & Quest draws, 47 states)",
+    "Ulta Lab Tests": "Archived discount (15% off partner panels & Quest draws, 47 states)",
     "Private MD Labs": "JUSTIN774 (15% off Quest/Labcorp, $0 draw fee, 47 states)",
     "Effecty": "SAVEMORE (verified telehealth discount)"
   },
@@ -60,7 +60,7 @@
     {
       "slug": "ulta-lab-tests-vs-private-md-labs",
       "url": "https://longevityfrontier.co/compare/ulta-lab-tests-vs-private-md-labs",
-      "annual_savings": "15% off both (LONGEVITY15 vs JUSTIN774)"
+      "annual_savings": "15% off both (Archived discount vs JUSTIN774)"
     },
     {
       "slug": "omegaquant-vs-standard-lipid-panel",

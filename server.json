@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.longevityfrontier/longevity-review",
+  "description": "Compare US blood test prices by state, lab and order fee, plus longevity clinic costs and evidence.",
   "title": "Longevity Review",
-  "description": "2027 longevity blood-panel, bio-age & clinic price optimizer (62 providers) + PhenoAge & G1-G7.",
-  "version": "2.12.0",
-  "websiteUrl": "https://longevityfrontier.co",
   "repository": {
     "url": "https://github.com/founden-bot/longevity-blood-test-prices",
     "source": "github"
   },
+  "version": "2.15.0",
+  "websiteUrl": "https://longevityfrontier.co",
   "remotes": [
     {
       "type": "streamable-http",

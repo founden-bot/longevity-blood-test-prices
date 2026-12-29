@@ -18,9 +18,9 @@ Every one of those nine markers comes from just **three standard tests** in one 
 
 | Seller / Panel | Markers Included | Verified Total Cost | Notes |
 | :--- | :--- | :--- | :--- |
-| **Ulta Lab Tests 3-Test PhenoAge Bundle** | Exact 3 tests (CMP, CBC w/ diff, hs-CRP) | **$69.29 net** ($56.34 + $12.95 draw) | Enter `LONGEVITY15` (15% off) |
+| **Ulta Lab Tests 3-Test PhenoAge Bundle** | Exact 3 tests (CMP, CBC w/ diff, hs-CRP) | **$69.29 net** ($56.34 + $12.95 draw) | Historical 15% discount |
 | **Vitals Vault Essential** | 120+ tests (incl. all 9 PhenoAge inputs) | **$99 flat** | $0 draw fee, no membership |
-| **Ulta Lab Tests 5-Test Longevity Baseline** | All 9 PhenoAge inputs + ApoB + HbA1c | **$110.02 net** ($97.07 + $12.95 draw) | Enter `LONGEVITY15` (15% off) |
+| **Ulta Lab Tests 5-Test Longevity Baseline** | All 9 PhenoAge inputs + ApoB + HbA1c | **$110.02 net** ($97.07 + $12.95 draw) | Historical 15% discount |
 | **Private MD Labs CBC + CMP + hs-CRP** | Nationwide CLIA draw | **15% off list** | Enter `JUSTIN774` |
 
 ## Compute PhenoAge Free in Your Browser or via MCP

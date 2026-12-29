@@ -11,11 +11,11 @@
 
 Across 47 open direct-access US states (including California, Texas, Florida, Illinois, Massachusetts, Washington, Colorado, Georgia, and Arizona), self-ordered CLIA venous blood draws run on uniform national pricing regardless of metro area:
 
-- **Lowest standalone ApoB:** $29.00 flat at Walk-In Lab (direct Labcorp draw) or $30.80 net at Ulta Lab Tests (`LONGEVITY15`).
+- **Lowest standalone ApoB:** $29.00 flat at Walk-In Lab (direct Labcorp draw) or $30.80 net at Ulta Lab Tests (archived discount).
 - **Lowest standalone Lp(a) nmol/L:** $29.75 net at Private MD Labs (`JUSTIN774`, $0 draw fee).
 - **Lowest standalone Fasting Insulin:** $25.50 net at Private MD Labs (`JUSTIN774`, $0 draw fee).
-- **Lowest 9-marker Levine PhenoAge bundle:** $69.29 net at Ulta Lab Tests (`LONGEVITY15`).
-- **Lowest 5-Test Longevity Baseline (ApoB + HbA1c + hs-CRP + CMP + CBC):** $110.02 net at Ulta Lab Tests (`LONGEVITY15`).
+- **Lowest 9-marker Levine PhenoAge bundle:** $69.29 net at Ulta Lab Tests (archived discount).
+- **Lowest 5-Test Longevity Baseline (ApoB + HbA1c + hs-CRP + CMP + CBC):** $110.02 net at Ulta Lab Tests (archived discount).
 - **Lowest 140+ comprehensive sweep (incl. ApoB, Insulin, Hormones):** $199.00 flat at Vitals Vault ($0 draw fee).
 
 ## Automatic NY, NJ, and RI Direct-Access Compliance Routing

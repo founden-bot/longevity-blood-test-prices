@@ -1,3 +1,5 @@
+> Snapshot from December 2026. Its prices are not updated and the cheapest seller has changed for several tests. [See current prices](https://longevityfrontier.co/labs/tests).
+
 # January 2027 US, UK & Germany Verified Cash-Pay Blood Test & Longevity Clinic Prices and Promo Codes
 
 Open-data buyer reference compiled and verified by [Longevity Review](https://longevityfrontier.co) (26 December 2026). Licensed CC BY 4.0. All checkout steps, draw-fee breakdowns, and live partner pages are maintained at `https://longevityfrontier.co`.
@@ -7,7 +9,7 @@ Open-data buyer reference compiled and verified by [Longevity Review](https://lo
 | Seller | Verified Code | Discount | Example All-In Net Price (incl. Draw Fee) | Coverage | Full Audit & Order Guide |
 | --- | --- | --- | --- | --- | --- |
 | **CalaDX** | `LONGEVITY` | 10% off | **$62.10** 9-Test Annual Baseline (Quest/Labcorp); **$107.10** NY/NJ BioReference; **$24.30** ApoB; **$17.10** HbA1c ($0 draw fee) | 48 US states (incl. NY & NJ) | [CalaDX Promo Code LONGEVITY](https://longevityfrontier.co/codes/caladx) |
-| **Ulta Lab Tests** | `LONGEVITY15` | 15% off | **$69.29** PhenoAge 3-Test Panel; **$110.02** 5-Test Baseline (57 markers), incl. $12.95 Quest draw fee | 47 US states | [Ulta Lab Tests Code LONGEVITY15](https://longevityfrontier.co/codes/ulta-lab-tests) |
+| **Ulta Lab Tests** | archived discount | 15% off | **$69.29** PhenoAge 3-Test Panel; **$110.02** 5-Test Baseline (57 markers), incl. $12.95 Quest draw fee | 47 US states | [Ulta Lab Tests Code Archived discount](https://longevityfrontier.co/codes/ulta-lab-tests) |
 | **Vitals Vault** | None needed (flat) | $0 draw fee | **$99** Essential (120+ markers), **$199** Advanced (140+ w/ ApoB), **$399** Max (160+ w/ Lp(a) + BioAge) | 46 US states | [Vitals Vault 2027 Pricing](https://longevityfrontier.co/codes/vitals-vault) |
 | **Private MD Labs** | `JUSTIN774` | 15% off | **$48.45** CBC+CMP, **$51.85** Lp(a) ($0 extra draw fee, Quest & Labcorp) | 47 US states | [Private MD Labs Code JUSTIN774](https://longevityfrontier.co/codes/private-md-labs) |
 | **OmegaQuant** | `LONGEVITY10` | 10% off | **$49.46** Basic, **$71.96** Plus, **$89.96** Complete RBC Omega-3 Index ($0 draw fee, mail-in) | All 50 US states (incl. NY/NJ/RI) | [OmegaQuant Code LONGEVITY10](https://longevityfrontier.co/codes/omegaquant) |
