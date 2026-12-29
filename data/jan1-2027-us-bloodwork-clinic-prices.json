@@ -1,0 +1,178 @@
+{
+  "title": "January 1, 2027 US Cash-Pay Bloodwork & Physician-Led Longevity Clinic Cost Index",
+  "publisher": "Longevity Review (O-mega Enterprise, Inc.)",
+  "website": "https://longevityfrontier.co",
+  "verified_date": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "bloodwork_benchmark": [
+    {
+      "seller": "CalaDX",
+      "panel": "Annual Baseline Panel (9 tests: ApoB, HbA1c, hs-CRP, CMP, CBC w/ diff, lipids, fasting insulin, TSH, ferritin)",
+      "lab_network": "Quest Diagnostics",
+      "states": "48 US states (excl. HI, RI); NY/NJ available via BioReference ($107.10 w/ 10% US discount)",
+      "list_price_usd": 69.0,
+      "draw_fee_usd": 0.0,
+      "discount_note": "10% off for eligible US visitors via Longevity Review",
+      "net_all_in_usd": 62.1,
+      "hsa_fsa": "Itemized receipt provided",
+      "url": "https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "CalaDX",
+      "panel": "PhenoAge 3-Test Cart (CMP, CBC w/ diff, hs-CRP)",
+      "lab_network": "Quest Diagnostics",
+      "states": "48 US states (excl. HI, RI)",
+      "list_price_usd": 45.0,
+      "draw_fee_usd": 0.0,
+      "discount_note": "Includes $9/extra-test multi-test off + 10% US visitor discount",
+      "net_all_in_usd": 40.5,
+      "hsa_fsa": "Itemized receipt provided",
+      "url": "https://longevityfrontier.co/labs/phenoage?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "CalaDX",
+      "panel": "ApoB + Lp(a) Heart Pair",
+      "lab_network": "Quest Diagnostics",
+      "states": "48 US states (excl. HI, RI)",
+      "list_price_usd": 53.0,
+      "draw_fee_usd": 0.0,
+      "discount_note": "Includes $9 multi-test off + 10% US visitor discount",
+      "net_all_in_usd": 47.7,
+      "hsa_fsa": "Itemized receipt provided",
+      "url": "https://longevityfrontier.co/codes/caladx?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-caladx"
+    },
+    {
+      "seller": "Ulta Lab Tests",
+      "panel": "PhenoAge Biological Age Panel",
+      "lab_network": "Quest Diagnostics",
+      "states": "US (excl. NY, NJ, RI)",
+      "list_price_usd": 66.28,
+      "draw_fee_usd": 12.95,
+      "discount_note": "20% off full-price tests with code LONGEVITY20; draw fee once per order",
+      "net_all_in_usd": 65.97,
+      "hsa_fsa": "Eligible",
+      "url": "https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "Ulta Lab Tests",
+      "panel": "5-Test Baseline Panel (ApoB, HbA1c, hs-CRP, CMP, CBC)",
+      "lab_network": "Quest Diagnostics",
+      "states": "US (excl. NY, NJ, RI)",
+      "list_price_usd": 114.2,
+      "draw_fee_usd": 12.95,
+      "discount_note": "20% off with code LONGEVITY20; draw fee once per order",
+      "net_all_in_usd": 104.31,
+      "hsa_fsa": "Eligible",
+      "url": "https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "Ulta Lab Tests",
+      "panel": "Hormone & TRT Baseline Panel",
+      "lab_network": "Quest Diagnostics",
+      "states": "US (excl. NY, NJ, RI)",
+      "list_price_usd": 158.0,
+      "draw_fee_usd": 12.95,
+      "discount_note": "20% off with code LONGEVITY20; draw fee once per order",
+      "net_all_in_usd": 139.35,
+      "hsa_fsa": "Eligible",
+      "url": "https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "Vitals Vault",
+      "panel": "Comprehensive 120 to 160+ Biomarker One-Time Panels",
+      "lab_network": "Quest Diagnostics",
+      "states": "US self-order states",
+      "list_price_usd": 99.0,
+      "draw_fee_usd": 0.0,
+      "discount_note": "One-time purchase $99 to $399, no subscription required",
+      "net_all_in_usd": 99.0,
+      "hsa_fsa": "Eligible",
+      "url": "https://longevityfrontier.co/labs/compare?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    },
+    {
+      "seller": "Everlywell",
+      "panel": "At-Home HbA1c ($49) / Standalone ApoB ($50) / hs-CRP ($56) / 360 Annual ($399/yr)",
+      "lab_network": "Quest Diagnostics / CLIA mail-in",
+      "states": "US (excl. NY, NJ, RI, HI)",
+      "list_price_usd": 50.0,
+      "draw_fee_usd": 15.0,
+      "discount_note": "$15 clinician fee per single-test order; Everlywell 360 is $399/yr",
+      "net_all_in_usd": 65.0,
+      "hsa_fsa": "Eligible",
+      "url": "https://longevityfrontier.co/labs/compare?utm_source=opendata&utm_medium=dataset&utm_campaign=jan1-2027-bloodwork"
+    }
+  ],
+  "longevity_clinics_human_studied_only": [
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "Semaglutide (0.25mg-2.5mg, approx. 3-month vial)",
+      "cash_price_usd": 499.0,
+      "period": "approx. 3 months (~$166/mo)",
+      "human_evidence": "Published human RCTs for weight loss, HbA1c, and cardiovascular events (SELECT)",
+      "baseline_lab_note": "Confirm physician evaluation, state coverage, and required CLIA baseline bloodwork before enrollment; standalone labs are separate.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "Tirzepatide (2mg-15mg, approx. 3-month vial)",
+      "cash_price_usd": 699.0,
+      "period": "approx. 3 months (~$233/mo)",
+      "human_evidence": "Published phase 3 human RCTs (SURMOUNT) for dual GLP-1/GIP weight and metabolic reduction",
+      "baseline_lab_note": "Confirm physician evaluation, state coverage, and required CLIA baseline bloodwork before enrollment.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "Sermorelin (9mg vial)",
+      "cash_price_usd": 199.0,
+      "period": "approx. 4 weeks",
+      "human_evidence": "Published human endocrine trials (unlike tesamorelin, sermorelin can be compounded)",
+      "baseline_lab_note": "Confirm IGF-1/baseline CLIA bloodwork with prescribing clinician.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "Enclomiphene (8mg-50mg capsule)",
+      "cash_price_usd": 199.0,
+      "period": "approx. 30 days",
+      "human_evidence": "Published human trials (NCT01532414, NCT01739595, n=332): raises endogenous testosterone, NOT fertility-safe (14% lost >=50% sperm count vs 3.5% placebo)",
+      "baseline_lab_note": "Order baseline Total/Free Testosterone, LH, FSH, Estradiol before starting.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "NAD+ (500mg vial)",
+      "cash_price_usd": 199.0,
+      "period": "approx. 4 weeks",
+      "human_evidence": "Published human NAD+ precursor/infusion pharmacokinetic studies; long-term survival outcomes unproven",
+      "baseline_lab_note": "Confirm physician evaluation and state availability.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "Methylene Blue (5mg capsule)",
+      "cash_price_usd": 199.0,
+      "period": "approx. 30 days",
+      "human_evidence": "Published human pharmacokinetic and cognitive pilot studies; screen SSRI/serotonergic interactions and G6PD status",
+      "baseline_lab_note": "Confirm medication interaction review with prescribing clinician.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    },
+    {
+      "clinic": "Bowery Clinic",
+      "pharmacy_type": "Licensed US 503A pharmacies, online physician guidance",
+      "therapy": "BPC-157 (800mcg troche/vial)",
+      "cash_price_usd": 149.0,
+      "period": "approx. 4 weeks",
+      "human_evidence": "Limited human pilot data only; large randomized human longevity trials absent",
+      "baseline_lab_note": "Confirm physician evaluation and state availability.",
+      "url": "https://boweryclinic.com/?via=PaDljz"
+    }
+  ]
+}
