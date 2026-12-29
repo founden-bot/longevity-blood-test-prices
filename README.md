@@ -1,5 +1,32 @@
 # US blood test prices without insurance: 69 blood tests at 12 US sellers
 
+## January 1, 2027 Cash-Pay Bloodwork & Physician-Led Longevity Clinic Update
+
+*Verified December 29, 2026 | Release [`v2027.01-jan1-bloodwork-clinics`](https://github.com/founden-bot/longevity-blood-test-prices/releases/tag/v2027.01-jan1-bloodwork-clinics) | Zenodo DOI [`10.5281/zenodo.25742264`](https://doi.org/10.5281/zenodo.25742264)*
+
+### 1. Cash-Pay Baseline Bloodwork (Quest & Labcorp, All Fees Included)
+- **CalaDX Annual Baseline Panel (9 tests: ApoB, HbA1c, hs-CRP, CMP, CBC w/ diff, lipid panel, fasting insulin, TSH, ferritin)**: **$62.10 all-in** at Quest ($0 draw fee, 48 US states excl. HI/RI; NY/NJ via BioReference $107.10) with the 10% US reader discount via [Longevity Review's New Year Blood Test Checklist](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork).
+- **CalaDX PhenoAge 3-Test Cart (CMP + CBC w/ diff + hs-CRP)**: **$40.50 all-in** at Quest -> pair with the [Free Levine PhenoAge Calculator](https://longevityfrontier.co/labs/phenoage?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork).
+- **CalaDX ApoB + Lp(a) Heart Pair**: **$47.70 all-in** at Quest ([CalaDX 48-state guide](https://longevityfrontier.co/codes/caladx?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-caladx)).
+- **Ulta Lab Tests (`LONGEVITY20`, 20% off + $12.95 draw fee once per order)**: PhenoAge $65.97, 5-Test Baseline $104.31, Cardiometabolic & ApoB $114.55, Hormone & TRT Baseline $139.35 ([Ulta panels](https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork)).
+- **Vitals Vault**: 120 to 160+ Quest biomarkers $99 to $399 one-time ($0 draw fee).
+- **Full 69-Test Matrix**: https://longevityfrontier.co/labs/tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork
+
+### 2. Physician-Led US Longevity & GLP-1 Telehealth Clinic Cash Pricing (Human-Studied Therapies Only)
+Standalone baseline bloodwork comes first; a telehealth clinic never replaces a low-cost independent CLIA draw. Verified December 29, 2026 cash pricing at **[Bowery Clinic](https://boweryclinic.com/?via=PaDljz)** (licensed US 503A pharmacies, online physician guidance):
+- **Semaglutide (approx. 3-month vial)**: $499 (~$166/mo)
+- **Tirzepatide (approx. 3-month vial)**: $699 (~$233/mo)
+- **Sermorelin (9mg vial, ~4 weeks)**: $199
+- **Enclomiphene (8mg-50mg capsule, ~30 days)**: $199 *(not fertility-safe; 14% lost >=50% sperm count vs 3.5% placebo in NCT01532414/NCT01739595)*
+- **NAD+ (500mg vial, ~4 weeks)**: $199 | **Methylene Blue (5mg capsule, ~30 days)**: $199 | **BPC-157 (800mcg troche/vial, ~4 weeks)**: $149
+
+*Machine-readable files*: [`data/jan1-2027-us-bloodwork-clinic-prices.json`](data/jan1-2027-us-bloodwork-clinic-prices.json), [`data/jan1-2027-us-bloodwork-clinic-prices.csv`](data/jan1-2027-us-bloodwork-clinic-prices.csv), [`reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf`](reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf).
+
+*Some of the links are from our partners. We might earn a commission if you click one.*
+
+---
+
+
 What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 931 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
 
 Newest prices read December 28, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests) or [price a January baseline](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=january-bloodwork-2027). For a repeat draw, match the test method and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
