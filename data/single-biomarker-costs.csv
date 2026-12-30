@@ -70,6 +70,10 @@ ana,"Antinuclear antibody screen, with titer and pattern",ANA,Inflammation and i
 rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,Inflammation and immunity,15,Anabolic Insights,Quest,15,0,38,8,4.71,5.67,2026-12-30,https://longevityfrontier.co/labs/tests/rheumatoid-factor
 anti-ccp,Anti-CCP antibodies (rheumatoid arthritis),Anti-CCP,Inflammation and immunity,28,CalaDX,Labcorp,28,0,47,5,,,2026-12-29,https://longevityfrontier.co/labs/tests/anti-ccp
 celiac-blood-test,Celiac disease antibodies (tTG-IgA) with total IgA,Celiac test,Inflammation and immunity,55.99,TestWell,Quest,49.99,6,294,7,17.04,20.83,2026-12-29,https://longevityfrontier.co/labs/tests/celiac-blood-test
+mmr-titer,"Measles, mumps and rubella immunity (MMR titer)",MMR titer,Inflammation and immunity,66,Private MD Labs,Quest,66,0,412.79,7,,,2026-12-30,https://longevityfrontier.co/labs/tests/mmr-titer
+varicella-titer,Chickenpox immunity (varicella titer),Varicella titer,Inflammation and immunity,26.12,Mito Health,Labcorp,14.62,11.5,71,7,,,2026-12-30,https://longevityfrontier.co/labs/tests/varicella-titer
+hepatitis-b-titer,"Hepatitis B immunity (surface antibody, with a number)",Hepatitis B titer,Inflammation and immunity,25.49,Mito Health,Labcorp,13.99,11.5,89,5,,,2026-12-30,https://longevityfrontier.co/labs/tests/hepatitis-b-titer
+tb-blood-test,Tuberculosis blood test (QuantiFERON-TB Gold Plus),TB blood test,Inflammation and immunity,85.3,Mito Health,Quest,70.3,15,240,8,,,2026-12-30,https://longevityfrontier.co/labs/tests/tb-blood-test
 alzheimers-blood-test,Alzheimer's blood test (p-tau217),p-tau217,Brain and memory,203,GoodLabs,Labcorp,195,8,282,3,,,2026-12-28,https://longevityfrontier.co/labs/tests/alzheimers-blood-test
 apoe-gene-test,"APOE gene test (e2, e3, e4)",APOE gene,Brain and memory,120.84,Mito Health,Quest,105.84,15,228.9,5,,,2026-12-28,https://longevityfrontier.co/labs/tests/apoe-gene-test
 lead,Lead in blood,Lead,Metals,23,GoodLabs,Quest,11,12,59,9,9.69,12.11,2026-12-28,https://longevityfrontier.co/labs/tests/lead

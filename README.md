@@ -1,6 +1,6 @@
-# US blood test prices without insurance: 75 blood tests at 13 US sellers
+# US blood test prices without insurance: 79 blood tests at 13 US sellers
 
-What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 1180 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
+What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 1210 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
 
 Newest prices read December 30, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests) or [price a January baseline](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=january-bloodwork-2027). For a repeat draw, match the test method and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
 
@@ -229,6 +229,10 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 | [Rheumatoid factor](https://longevityfrontier.co/labs/tests/rheumatoid-factor) | $15 | Anabolic Insights, Quest | 8 |
 | [Anti-CCP](https://longevityfrontier.co/labs/tests/anti-ccp) | $28 | CalaDX, Labcorp | 5 |
 | [Celiac test](https://longevityfrontier.co/labs/tests/celiac-blood-test) | $55.99 | TestWell, Quest | 7 |
+| [MMR titer](https://longevityfrontier.co/labs/tests/mmr-titer) | $66 | Private MD Labs, Quest | 7 |
+| [Varicella titer](https://longevityfrontier.co/labs/tests/varicella-titer) | $26.12 | Mito Health, Labcorp | 7 |
+| [Hepatitis B titer](https://longevityfrontier.co/labs/tests/hepatitis-b-titer) | $25.49 | Mito Health, Labcorp | 5 |
+| [TB blood test](https://longevityfrontier.co/labs/tests/tb-blood-test) | $85.30 | Mito Health, Quest | 8 |
 
 ### Brain and memory
 
@@ -287,7 +291,7 @@ Older files in `data/`, `docs/` and `reports/` are snapshots from November and D
 
 ## Cite
 
-> Longevity Review. *US blood test prices without insurance: 75 blood tests at 13 US sellers*. Read December 30, 2026. https://longevityfrontier.co/labs/tests. CC BY 4.0.
+> Longevity Review. *US blood test prices without insurance: 79 blood tests at 13 US sellers*. Read December 30, 2026. https://longevityfrontier.co/labs/tests. CC BY 4.0.
 
 An archived snapshot of the December 2026 benchmark is at [doi.org/10.5281/zenodo.25409271](https://doi.org/10.5281/zenodo.25409271).
 
