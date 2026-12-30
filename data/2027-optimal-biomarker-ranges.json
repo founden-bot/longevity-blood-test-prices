@@ -34,7 +34,7 @@
       "name": "ApoB",
       "standard": "<90-100 mg/dL",
       "optimal": "<60-80 mg/dL (<50 high risk)",
-      "cheapest_cash": "$25.46 net (Ulta LONGEVITY15) / $29 Labcorp (Walk-In Lab)"
+      "cheapest_cash": "$25.46 net (Ulta, reader code) / $29 Labcorp (Walk-In Lab)"
     },
     {
       "slug": "lpa-once-in-a-lifetime-test",
@@ -48,7 +48,7 @@
       "name": "hs-CRP",
       "standard": "<3.0 mg/L",
       "optimal": "<0.5-1.0 mg/L",
-      "cheapest_cash": "$24.61 net (Ulta LONGEVITY15) / $69.29 PhenoAge Bundle"
+      "cheapest_cash": "$24.61 net (Ulta, reader code) / $69.29 PhenoAge Bundle"
     },
     {
       "slug": "fasting-insulin-homa-ir-cost",
@@ -62,7 +62,7 @@
       "name": "HbA1c",
       "standard": "<5.7%",
       "optimal": "4.8-5.2%",
-      "cheapest_cash": "$21.21 net (Ulta LONGEVITY15) / $49 Everlywell at-home"
+      "cheapest_cash": "$21.21 net (Ulta, reader code) / $49 Everlywell at-home"
     },
     {
       "slug": "free-vs-total-testosterone-shbg",
@@ -111,7 +111,7 @@
       "name": "Vitamin D (25-OH)",
       "standard": "30-100 ng/mL",
       "optimal": "40-60 ng/mL",
-      "cheapest_cash": "15% off Ulta LONGEVITY15 / Private MD Labs JUSTIN774"
+      "cheapest_cash": "15% off at Ulta with a reader code / Private MD Labs JUSTIN774"
     }
   ]
 }

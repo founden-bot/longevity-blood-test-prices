@@ -1,5 +1,17 @@
-# US blood test prices without insurance: 69 blood tests at 12 US sellers
+# US blood test prices without insurance: 75 blood tests at 13 US sellers
 
+What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 1180 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
+
+Newest prices read December 30, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests) or [price a January baseline](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=january-bloodwork-2027). For a repeat draw, match the test method and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
+
+## Short answers
+
+- **How much does an ApoB test cost without insurance?** From $19 with the fee (Anabolic Insights, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
+- **How much do the blood tests for biological age (PhenoAge) cost?** $30 for the three tests it needs, a metabolic panel, a blood count with differential and hs-CRP, in one order at GoodLabs (Quest). [Free calculator](https://longevityfrontier.co/labs/phenoage)
+- **How much does a yearly longevity panel cost?** $46 for ApoB, HbA1c, hs-CRP, a metabolic panel and a blood count in one order at GoodLabs (Quest). [What to order and why](https://longevityfrontier.co/labs/longevity-blood-panel-cost)
+- **Is the test worth buying?** Each test's page says so, with the studies behind the answer. For some the answer is no.
+
+<!-- kept -->
 ## January 1, 2027 Cash-Pay Bloodwork & Physician-Led Longevity Clinic Update
 
 *Verified December 29, 2026 | Release [`v2027.01-jan1-bloodwork-clinics`](https://github.com/founden-bot/longevity-blood-test-prices/releases/tag/v2027.01-jan1-bloodwork-clinics) | Zenodo DOI [`10.5281/zenodo.25742264`](https://doi.org/10.5281/zenodo.25742264)*
@@ -8,9 +20,9 @@
 - **CalaDX Annual Baseline Panel (9 tests: ApoB, HbA1c, hs-CRP, CMP, CBC w/ diff, lipid panel, fasting insulin, TSH, ferritin)**: **$62.10 all-in** at Quest ($0 draw fee, 48 US states excl. HI/RI; NY/NJ via BioReference $107.10) with the 10% US reader discount via [Longevity Review's New Year Blood Test Checklist](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork).
 - **CalaDX PhenoAge 3-Test Cart (CMP + CBC w/ diff + hs-CRP)**: **$40.50 all-in** at Quest -> pair with the [Free Levine PhenoAge Calculator](https://longevityfrontier.co/labs/phenoage?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork).
 - **CalaDX ApoB + Lp(a) Heart Pair**: **$47.70 all-in** at Quest ([CalaDX 48-state guide](https://longevityfrontier.co/codes/caladx?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-caladx)).
-- **Ulta Lab Tests (`LONGEVITY20`, 20% off + $12.95 draw fee once per order)**: PhenoAge $65.97, 5-Test Baseline $104.31, Cardiometabolic & ApoB $114.55, Hormone & TRT Baseline $139.35 ([Ulta panels](https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork)).
+- **Ulta Lab Tests (20% reader discount in, the code is on our page; $12.95 draw fee once per order)**: PhenoAge $65.97, 5-Test Baseline $104.31, Cardiometabolic & ApoB $114.55, Hormone & TRT Baseline $139.35 ([Ulta panels](https://longevityfrontier.co/codes/ulta-lab-tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork)).
 - **Vitals Vault**: 120 to 160+ Quest biomarkers $99 to $399 one-time ($0 draw fee).
-- **Full 69-Test Matrix**: https://longevityfrontier.co/labs/tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork
+- **Every test we compare**: https://longevityfrontier.co/labs/tests?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-bloodwork
 
 ### 2. Physician-Led US Longevity & GLP-1 Telehealth Clinic Cash Pricing (Human-Studied Therapies Only)
 Standalone baseline bloodwork comes first; a telehealth clinic never replaces a low-cost independent CLIA draw. Verified December 29, 2026 cash pricing at **[Bowery Clinic](https://boweryclinic.com/?via=PaDljz)** (licensed US 503A pharmacies, online physician guidance):
@@ -23,20 +35,7 @@ Standalone baseline bloodwork comes first; a telehealth clinic never replaces a 
 *Machine-readable files*: [`data/jan1-2027-us-bloodwork-clinic-prices.json`](data/jan1-2027-us-bloodwork-clinic-prices.json), [`data/jan1-2027-us-bloodwork-clinic-prices.csv`](data/jan1-2027-us-bloodwork-clinic-prices.csv), [`reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf`](reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf).
 
 *Some of the links are from our partners. We might earn a commission if you click one.*
-
----
-
-
-What one blood test costs when you order it yourself in the US, with no doctor's visit and no insurance. 931 prices, each read on the seller's own page, with the order or draw fee that is added at checkout and what private insurers and Medicare pay a laboratory for the same test. Published by [Longevity Review](https://longevityfrontier.co) under [CC BY 4.0](LICENSE).
-
-Newest prices read December 28, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests) or [price a January baseline](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=january-bloodwork-2027). For a repeat draw, match the test method and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
-
-## Short answers
-
-- **How much does an ApoB test cost without insurance?** From $24 with the fee (GoodLabs, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
-- **How much do the blood tests for biological age (PhenoAge) cost?** $30 for the three tests it needs, a metabolic panel, a blood count with differential and hs-CRP, in one order at GoodLabs (Quest). [Free calculator](https://longevityfrontier.co/labs/phenoage)
-- **How much does a yearly longevity panel cost?** $46 for ApoB, HbA1c, hs-CRP, a metabolic panel and a blood count in one order at GoodLabs (Quest). [What to order and why](https://longevityfrontier.co/labs/longevity-blood-panel-cost)
-- **Is the test worth buying?** Each test's page says so, with the studies behind the answer. For some the answer is no.
+<!-- /kept -->
 
 ## A routine checkup at Quest, by website
 
@@ -45,6 +44,7 @@ A blood count, metabolic panel, lipid panel, HbA1c and TSH, bought one by one in
 | Website | CBC | CMP | Lipid panel | HbA1c | TSH | Order fee | Total |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | GoodLabs | $4 | $5 | $8 | $4 | $5 | $12 | $38 |
+| Anabolic Insights | $7 | $7 | $10 | $9 | $7 | $0 | $40 |
 | Mito Health | $3.78 | $4.99 | $7.42 | $4.01 | $4.92 | $15 | $40.12 |
 | JustLabs | $5.70 | $8.50 | $7.90 | $6.80 | $7.50 | $18 | $54.40 |
 | CalaDX | $19 | $11 | $14 | $10 | $20 | $0 | $74 |
@@ -53,11 +53,11 @@ A blood count, metabolic panel, lipid panel, HbA1c and TSH, bought one by one in
 | Private MD Labs | $29 | $37 | $48 | $29 | $41 | $0 | $184 |
 | Quest Health | $29 | $49 | $59 | $39 | $49 | $6 | $231 |
 
-For the same test drawn at Quest, the dearest website asks 2.7 times what the cheapest asks (median of 66 tests). Quest Health, the laboratory's own website, is dearer than every other website for 14 of its 20 tests. Method, chart and every test: [blood test price study](https://longevityfrontier.co/labs/blood-test-price-study).
+For the same test drawn at Quest, the dearest website asks 3.6 times what the cheapest asks (median of 74 tests). Quest Health, the laboratory's own website, is dearer than every other website for 16 of its 25 tests. Method, chart and every test: [blood test price study](https://longevityfrontier.co/labs/blood-test-price-study).
 
 ## What a blood test membership costs, and what it tests
 
-25 plans from 18 companies, checked on December 25, 2026 for the 66 tests compared here. The last column is one order of the listed tests at the website that asks least for all of them, fee included, without a code. It buys the results only: a plan can add a doctor's review, an app or tests outside this comparison. Splitting the order over two websites can cost less.
+26 plans from 19 companies, checked on December 25, 2026 for the 66 tests compared here. The last column is one order of the listed tests at the website that asks least for all of them, fee included, without a code. It buys the results only: a plan can add a doctor's review, an app or tests outside this comparison. Splitting the order over two websites can cost less.
 
 The cheapest plan with both ApoB and Lp(a) on its list is Empirical Health, $190 a year. Those two tests ordered on their own cost $42.58 at Mito Health (Quest).
 
@@ -68,11 +68,12 @@ The cheapest plan with both ApoB and Lp(a) on its list is Empirical Health, $190
 | [CalaDX 9th Life](https://longevityfrontier.co/labs/caladx-review) | $349 once | 28 | Lp(a), Homocysteine, Vitamin B12, Reverse T3 | $278.15 (Mito Health) |
 | [Empirical Health](https://longevityfrontier.co/labs/empirical-health-review) | $190 a year | 18 | Homocysteine, Free + total testosterone, Free T3, Reverse T3 | $153.91 (Mito Health) |
 | [Everlywell 360](https://longevityfrontier.co/labs/everlywell-360-review) | $399 a year | 30 | ApoB, Free + total testosterone, Reverse T3, Progesterone | $424.50 (JustLabs) |
-| [Function Health](https://longevityfrontier.co/labs/function-health-cost-and-review) | $365 a year | 55 | uACR, Magnesium RBC, DHT, APOE gene | no website sells them all |
+| [Function Health](https://longevityfrontier.co/labs/function-health-cost-and-review) | $365 a year | 55 | uACR, Magnesium RBC, DHT, APOE gene | $2,185.20 (Ulta Lab Tests) |
 | [Hims Labs](https://longevityfrontier.co/labs/hims-labs-review) | $349 a year | 37 | Reverse T3, Cystatin C, uACR, Magnesium RBC | $329.24 (Mito Health) |
 | [Hundred Health](https://longevityfrontier.co/labs/hundred-health-review) | $199 a year | 23 | Reverse T3, AMH, Magnesium RBC, DHT | $185.72 (Mito Health) |
 | [Immortals](https://longevityfrontier.co/labs/immortals-review) | $365 a year | 40 | Vitamin B12, Reverse T3, Progesterone, IGF-1 | $636 (JustLabs) |
 | [InsideTracker](https://longevityfrontier.co/labs/insidetracker-review) | $489 once | 23 | Lp(a), Homocysteine, Free T4, Free T3 | $193.34 (Mito Health) |
+| [Insyght Health](https://longevityfrontier.co/labs/insyght-health-review) | $199 a year | 26 | Homocysteine, Vitamin B12, Free T4, Free T3 | $362.50 (JustLabs) |
 | [Levels Basic](https://longevityfrontier.co/labs/levels-review) | $99 once plus $80 a year | 8 | Lp(a), Homocysteine, Vitamin D, Vitamin B12 | $62.33 (Mito Health) |
 | [Levels Comprehensive](https://longevityfrontier.co/labs/levels-review) | $399 once plus $80 a year | 36 | Vitamin B12, Free T3, Reverse T3, Progesterone | $350.45 (Mito Health) |
 | [Marek Health Comprehensive](https://longevityfrontier.co/labs/marek-health-review) | $495 once | 33 | Lp(a), Reverse T3, AMH, Cystatin C | $276.60 (Mito Health) |
@@ -137,91 +138,97 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [ApoB](https://longevityfrontier.co/labs/tests/apob-blood-test) | $24 | GoodLabs, Quest | 10 |
-| [Lp(a)](https://longevityfrontier.co/labs/tests/lipoprotein-a-test) | $24 | GoodLabs, Labcorp | 10 |
-| [Lipid panel](https://longevityfrontier.co/labs/tests/lipid-panel-cholesterol-test) | $18.50 | Own Your Labs, Labcorp | 10 |
-| [hs-CRP](https://longevityfrontier.co/labs/tests/hs-crp-test) | $21 | GoodLabs, Quest | 11 |
-| [Homocysteine](https://longevityfrontier.co/labs/homocysteine-test) | $25 | GoodLabs, Quest | 10 |
-| [ApoA1](https://longevityfrontier.co/labs/tests/apolipoprotein-a1) | $28.80 | Own Your Labs, Labcorp | 6 |
-| [Lp-PLA2](https://longevityfrontier.co/labs/tests/lp-pla2) | $48 | GoodLabs, Quest | 6 |
-| [Oxidized LDL](https://longevityfrontier.co/labs/tests/oxidized-ldl) | $48 | JustLabs, Quest | 7 |
-| [TMAO](https://longevityfrontier.co/labs/tests/tmao) | $40 | GoodLabs, Labcorp | 5 |
-| [Fibrinogen](https://longevityfrontier.co/labs/tests/fibrinogen) | $22 | GoodLabs, Quest | 6 |
+| [ApoB](https://longevityfrontier.co/labs/tests/apob-blood-test) | $19 | Anabolic Insights, Quest | 11 |
+| [Lp(a)](https://longevityfrontier.co/labs/tests/lipoprotein-a-test) | $24 | GoodLabs, Labcorp | 11 |
+| [NMR LipoProfile](https://longevityfrontier.co/labs/tests/nmr-lipoprofile) | $50 | GoodLabs, Quest | 7 |
+| [Lipid panel](https://longevityfrontier.co/labs/tests/lipid-panel-cholesterol-test) | $10 | Anabolic Insights, Quest | 11 |
+| [hs-CRP](https://longevityfrontier.co/labs/tests/hs-crp-test) | $19 | Anabolic Insights, Labcorp | 12 |
+| [Homocysteine](https://longevityfrontier.co/labs/homocysteine-test) | $18 | Anabolic Insights, Quest | 11 |
+| [ApoA1](https://longevityfrontier.co/labs/tests/apolipoprotein-a1) | $24 | Anabolic Insights, Quest | 8 |
+| [Lp-PLA2](https://longevityfrontier.co/labs/tests/lp-pla2) | $48 | GoodLabs, Quest | 7 |
+| [Oxidized LDL](https://longevityfrontier.co/labs/tests/oxidized-ldl) | $48 | JustLabs, Quest | 8 |
+| [TMAO](https://longevityfrontier.co/labs/tests/tmao) | $40 | GoodLabs, Labcorp | 7 |
+| [Fibrinogen](https://longevityfrontier.co/labs/tests/fibrinogen) | $22 | GoodLabs, Quest | 7 |
+| [MTHFR gene](https://longevityfrontier.co/labs/tests/mthfr-gene-test) | $83 | GoodLabs, Labcorp | 4 |
 
 ### Blood sugar and organs
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [HbA1c](https://longevityfrontier.co/labs/tests/a1c-test) | $16 | GoodLabs, Quest | 10 |
-| [Insulin](https://longevityfrontier.co/labs/tests/fasting-insulin-test) | $16 | GoodLabs, Quest | 8 |
-| [Glucose](https://longevityfrontier.co/labs/tests/fasting-glucose) | $17.92 | Mito Health, Quest | 6 |
-| [Uric acid](https://longevityfrontier.co/labs/uric-acid-test) | $14 | GoodLabs, Labcorp | 9 |
-| [C-peptide](https://longevityfrontier.co/labs/tests/c-peptide) | $30 | GoodLabs, Quest | 7 |
-| [CMP](https://longevityfrontier.co/labs/tests/cmp-blood-test) | $17 | GoodLabs, Quest | 10 |
-| [CBC](https://longevityfrontier.co/labs/tests/cbc-blood-test) | $16 | GoodLabs, Quest | 10 |
-| [Liver panel](https://longevityfrontier.co/labs/tests/hepatic-liver-panel) | $16 | GoodLabs, Quest | 7 |
-| [GGT](https://longevityfrontier.co/labs/tests/ggt) | $15 | GoodLabs, Labcorp | 9 |
-| [Cystatin C](https://longevityfrontier.co/labs/tests/cystatin-c) | $29 | GoodLabs, Labcorp | 8 |
-| [uACR](https://longevityfrontier.co/labs/tests/uacr-kidney-urine) | $20 | GoodLabs, Labcorp | 9 |
-| [CK](https://longevityfrontier.co/labs/tests/creatine-kinase) | $18 | GoodLabs, Quest | 5 |
-| [Lipase](https://longevityfrontier.co/labs/tests/lipase) | $16 | GoodLabs, Labcorp | 8 |
-| [Leptin](https://longevityfrontier.co/labs/tests/leptin) | $33 | CalaDX, Labcorp | 9 |
+| [HbA1c](https://longevityfrontier.co/labs/tests/a1c-test) | $9 | Anabolic Insights, Quest | 11 |
+| [Insulin](https://longevityfrontier.co/labs/tests/fasting-insulin-test) | $7 | Anabolic Insights, Quest | 9 |
+| [Glucose](https://longevityfrontier.co/labs/tests/fasting-glucose) | $5 | Anabolic Insights, Quest | 8 |
+| [Uric acid](https://longevityfrontier.co/labs/uric-acid-test) | $9.50 | Anabolic Insights, Quest | 11 |
+| [C-peptide](https://longevityfrontier.co/labs/tests/c-peptide) | $21 | Anabolic Insights, Labcorp | 9 |
+| [CMP](https://longevityfrontier.co/labs/tests/cmp-blood-test) | $7 | Anabolic Insights, Quest | 11 |
+| [CBC](https://longevityfrontier.co/labs/tests/cbc-blood-test) | $7 | Anabolic Insights, Quest | 11 |
+| [Blood type](https://longevityfrontier.co/labs/tests/blood-type-test) | $19.99 | Anabolic Insights, Quest | 9 |
+| [Liver panel](https://longevityfrontier.co/labs/tests/hepatic-liver-panel) | $9.95 | Anabolic Insights, Quest | 8 |
+| [GGT](https://longevityfrontier.co/labs/tests/ggt) | $9 | Anabolic Insights, Labcorp | 10 |
+| [Cystatin C](https://longevityfrontier.co/labs/tests/cystatin-c) | $24 | Anabolic Insights, Labcorp | 9 |
+| [uACR](https://longevityfrontier.co/labs/tests/uacr-kidney-urine) | $16 | Anabolic Insights, Labcorp | 10 |
+| [CK](https://longevityfrontier.co/labs/tests/creatine-kinase) | $6 | Anabolic Insights, Quest | 7 |
+| [Lipase](https://longevityfrontier.co/labs/tests/lipase) | $12 | Anabolic Insights, Quest | 10 |
+| [Leptin](https://longevityfrontier.co/labs/tests/leptin) | $33 | CalaDX, Labcorp | 11 |
 
 ### Iron, vitamins and minerals
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [Ferritin](https://longevityfrontier.co/labs/tests/ferritin-test) | $21 | GoodLabs, Quest | 9 |
-| [Iron + TIBC](https://longevityfrontier.co/labs/tests/iron-tibc) | $19 | GoodLabs, Quest | 6 |
-| [Vitamin D](https://longevityfrontier.co/labs/tests/vitamin-d-test) | $26 | GoodLabs, Quest | 10 |
-| [Vitamin B12](https://longevityfrontier.co/labs/tests/vitamin-b12) | $22 | GoodLabs, Quest | 10 |
-| [Folate](https://longevityfrontier.co/labs/tests/folate) | $18 | GoodLabs, Quest | 7 |
-| [Magnesium RBC](https://longevityfrontier.co/labs/tests/magnesium-rbc) | $16 | GoodLabs, Labcorp | 7 |
-| [Zinc](https://longevityfrontier.co/labs/tests/zinc) | $21 | GoodLabs, Labcorp | 9 |
-| [Copper](https://longevityfrontier.co/labs/tests/copper) | $22 | GoodLabs, Labcorp | 7 |
-| [Iodine](https://longevityfrontier.co/labs/tests/iodine) | $41 | CalaDX, Labcorp | 8 |
-| [MMA](https://longevityfrontier.co/labs/tests/methylmalonic-acid) | $32 | GoodLabs, Labcorp | 7 |
-| [Vitamin A](https://longevityfrontier.co/labs/tests/vitamin-a) | $21 | GoodLabs, Labcorp | 8 |
+| [Ferritin](https://longevityfrontier.co/labs/tests/ferritin-test) | $19 | Anabolic Insights, Labcorp | 10 |
+| [Iron + TIBC](https://longevityfrontier.co/labs/tests/iron-tibc) | $19 | GoodLabs, Quest | 8 |
+| [Vitamin D](https://longevityfrontier.co/labs/tests/vitamin-d-test) | $18 | Anabolic Insights, Quest | 11 |
+| [Vitamin B12](https://longevityfrontier.co/labs/tests/vitamin-b12) | $15 | Anabolic Insights, Quest | 11 |
+| [Folate](https://longevityfrontier.co/labs/tests/folate) | $15 | Anabolic Insights, Labcorp | 9 |
+| [Magnesium RBC](https://longevityfrontier.co/labs/tests/magnesium-rbc) | $16 | GoodLabs, Labcorp | 9 |
+| [Zinc](https://longevityfrontier.co/labs/tests/zinc) | $14 | Anabolic Insights, Quest | 11 |
+| [Copper](https://longevityfrontier.co/labs/tests/copper) | $22 | GoodLabs, Labcorp | 8 |
+| [Iodine](https://longevityfrontier.co/labs/tests/iodine) | $41 | CalaDX, Labcorp | 10 |
+| [MMA](https://longevityfrontier.co/labs/tests/methylmalonic-acid) | $32 | GoodLabs, Labcorp | 9 |
+| [Vitamin A](https://longevityfrontier.co/labs/tests/vitamin-a) | $21 | GoodLabs, Labcorp | 9 |
 | [Vitamin B1](https://longevityfrontier.co/labs/tests/vitamin-b1) | $32 | GoodLabs, Labcorp | 4 |
-| [Vitamin B6](https://longevityfrontier.co/labs/tests/vitamin-b6) | $40 | GoodLabs, Labcorp | 7 |
-| [Vitamin C](https://longevityfrontier.co/labs/tests/vitamin-c) | $28 | CalaDX, Labcorp | 8 |
+| [Vitamin B6](https://longevityfrontier.co/labs/tests/vitamin-b6) | $40 | GoodLabs, Labcorp | 8 |
+| [Vitamin C](https://longevityfrontier.co/labs/tests/vitamin-c) | $28 | CalaDX, Labcorp | 9 |
 
 ### Thyroid and hormones
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [TSH](https://longevityfrontier.co/labs/tests/tsh-test) | $17 | GoodLabs, Quest | 10 |
-| [Free T4](https://longevityfrontier.co/labs/tests/free-t4) | $18 | GoodLabs, Quest | 7 |
-| [Free T3](https://longevityfrontier.co/labs/tests/free-t3) | $22 | GoodLabs, Quest | 8 |
-| [TPO antibodies](https://longevityfrontier.co/labs/tests/tpo-antibodies) | $17 | GoodLabs, Quest | 8 |
-| [Thyroglobulin antibodies](https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies) | $17 | GoodLabs, Quest | 6 |
-| [Reverse T3](https://longevityfrontier.co/labs/tests/reverse-t3) | $26 | GoodLabs, Labcorp | 7 |
-| [Total testosterone](https://longevityfrontier.co/labs/tests/testosterone-test#total-only) | $23 | GoodLabs, Quest | 10 |
-| [Free + total testosterone](https://longevityfrontier.co/labs/tests/testosterone-test) | $27 | GoodLabs, Quest | 8 |
-| [DHT](https://longevityfrontier.co/labs/tests/dht) | $43 | GoodLabs, Labcorp | 6 |
-| [Estradiol](https://longevityfrontier.co/labs/tests/estradiol) | $20 | GoodLabs, Quest | 8 |
-| [Ultrasensitive estradiol](https://longevityfrontier.co/labs/tests/estradiol#estradiol-method) | $45 | CalaDX, Labcorp | 6 |
-| [SHBG](https://longevityfrontier.co/labs/tests/shbg) | $20 | GoodLabs, Quest | 7 |
-| [DHEA-S](https://longevityfrontier.co/labs/dhea-s-test) | $23 | GoodLabs, Quest | 8 |
-| [Progesterone](https://longevityfrontier.co/labs/tests/progesterone) | $21 | GoodLabs, Quest | 9 |
-| [Pregnenolone](https://longevityfrontier.co/labs/tests/pregnenolone) | $31 | GoodLabs, Labcorp | 5 |
-| [AMH](https://longevityfrontier.co/labs/tests/amh) | $40 | GoodLabs, Quest | 8 |
-| [FSH](https://longevityfrontier.co/labs/tests/fsh) | $17 | GoodLabs, Quest | 8 |
-| [LH](https://longevityfrontier.co/labs/tests/lh) | $17 | GoodLabs, Quest | 8 |
-| [Prolactin](https://longevityfrontier.co/labs/tests/prolactin) | $21 | GoodLabs, Quest | 8 |
-| [Cortisol](https://longevityfrontier.co/labs/tests/cortisol) | $20 | GoodLabs, Quest | 9 |
-| [PTH](https://longevityfrontier.co/labs/tests/pth) | $44 | GoodLabs, Quest | 7 |
-| [IGF-1](https://longevityfrontier.co/labs/igf-1-test) | $32 | GoodLabs, Labcorp | 8 |
-| [PSA](https://longevityfrontier.co/labs/tests/psa-total) | $19.85 | Mito Health, Quest | 9 |
+| [TSH](https://longevityfrontier.co/labs/tests/tsh-test) | $7 | Anabolic Insights, Quest | 11 |
+| [Free T4](https://longevityfrontier.co/labs/tests/free-t4) | $14 | Anabolic Insights, Quest | 9 |
+| [Free T3](https://longevityfrontier.co/labs/tests/free-t3) | $22 | GoodLabs, Quest | 10 |
+| [TPO antibodies](https://longevityfrontier.co/labs/tests/tpo-antibodies) | $7 | Anabolic Insights, Quest | 10 |
+| [Thyroglobulin antibodies](https://longevityfrontier.co/labs/tests/thyroglobulin-antibodies) | $17 | GoodLabs, Quest | 8 |
+| [Reverse T3](https://longevityfrontier.co/labs/tests/reverse-t3) | $26 | GoodLabs, Labcorp | 9 |
+| [Total testosterone](https://longevityfrontier.co/labs/tests/testosterone-test#total-only) | $14 | Anabolic Insights, Quest | 11 |
+| [Free + total testosterone](https://longevityfrontier.co/labs/tests/testosterone-test) | $18 | Anabolic Insights, Quest | 9 |
+| [DHT](https://longevityfrontier.co/labs/tests/dht) | $40 | Anabolic Insights, Quest | 8 |
+| [Estradiol](https://longevityfrontier.co/labs/tests/estradiol) | $20 | GoodLabs, Quest | 9 |
+| [Ultrasensitive estradiol](https://longevityfrontier.co/labs/tests/estradiol#estradiol-method) | $29 | Anabolic Insights, Quest | 7 |
+| [SHBG](https://longevityfrontier.co/labs/tests/shbg) | $14 | Anabolic Insights, Quest | 9 |
+| [DHEA-S](https://longevityfrontier.co/labs/dhea-s-test) | $14 | Anabolic Insights, Quest | 10 |
+| [Progesterone](https://longevityfrontier.co/labs/tests/progesterone) | $13 | Anabolic Insights, Quest | 11 |
+| [Pregnenolone](https://longevityfrontier.co/labs/tests/pregnenolone) | $31 | GoodLabs, Labcorp | 7 |
+| [AMH](https://longevityfrontier.co/labs/tests/amh) | $40 | GoodLabs, Quest | 10 |
+| [FSH](https://longevityfrontier.co/labs/tests/fsh) | $9.99 | Anabolic Insights, Quest | 10 |
+| [LH](https://longevityfrontier.co/labs/tests/lh) | $10 | Anabolic Insights, Quest | 10 |
+| [Prolactin](https://longevityfrontier.co/labs/tests/prolactin) | $13 | Anabolic Insights, Quest | 10 |
+| [Cortisol](https://longevityfrontier.co/labs/tests/cortisol) | $18 | Anabolic Insights, Labcorp | 11 |
+| [Aldosterone-renin ratio](https://longevityfrontier.co/labs/tests/aldosterone-renin-ratio) | $63 | GoodLabs, Quest | 6 |
+| [PTH](https://longevityfrontier.co/labs/tests/pth) | $44 | GoodLabs, Quest | 8 |
+| [IGF-1](https://longevityfrontier.co/labs/igf-1-test) | $32 | GoodLabs, Labcorp | 10 |
+| [PSA](https://longevityfrontier.co/labs/tests/psa-total) | $19.85 | Mito Health, Quest | 10 |
 
 ### Inflammation and immunity
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [CRP](https://longevityfrontier.co/labs/tests/crp) | $14 | GoodLabs, Labcorp | 6 |
-| [ESR (sed rate)](https://longevityfrontier.co/labs/tests/sed-rate) | $11 | GoodLabs, Labcorp | 7 |
-| [ANA](https://longevityfrontier.co/labs/tests/ana) | $18 | GoodLabs, Quest | 6 |
-| [Rheumatoid factor](https://longevityfrontier.co/labs/tests/rheumatoid-factor) | $18.88 | Mito Health, Quest | 6 |
+| [CRP](https://longevityfrontier.co/labs/tests/crp) | $14 | GoodLabs, Labcorp | 7 |
+| [ESR (sed rate)](https://longevityfrontier.co/labs/tests/sed-rate) | $11 | GoodLabs, Labcorp | 8 |
+| [ANA](https://longevityfrontier.co/labs/tests/ana) | $18 | GoodLabs, Quest | 8 |
+| [Rheumatoid factor](https://longevityfrontier.co/labs/tests/rheumatoid-factor) | $15 | Anabolic Insights, Quest | 8 |
+| [Anti-CCP](https://longevityfrontier.co/labs/tests/anti-ccp) | $28 | CalaDX, Labcorp | 5 |
+| [Celiac test](https://longevityfrontier.co/labs/tests/celiac-blood-test) | $55.99 | TestWell, Quest | 7 |
 
 ### Brain and memory
 
@@ -234,8 +241,8 @@ One test ordered alone, fee included, without any discount code. Fees are charge
 
 | Test | Lowest total | Where | Sellers compared |
 | :--- | ---: | :--- | ---: |
-| [Lead](https://longevityfrontier.co/labs/tests/lead) | $23 | GoodLabs, Quest | 8 |
-| [Mercury](https://longevityfrontier.co/labs/tests/mercury) | $32 | CalaDX, Labcorp | 7 |
+| [Lead](https://longevityfrontier.co/labs/tests/lead) | $23 | GoodLabs, Quest | 9 |
+| [Mercury](https://longevityfrontier.co/labs/tests/mercury) | $32 | CalaDX, Labcorp | 8 |
 
 ## Ask it from an AI assistant (MCP server)
 
@@ -280,7 +287,7 @@ Older files in `data/`, `docs/` and `reports/` are snapshots from November and D
 
 ## Cite
 
-> Longevity Review. *US blood test prices without insurance: 69 blood tests at 12 US sellers*. Read December 28, 2026. https://longevityfrontier.co/labs/tests. CC BY 4.0.
+> Longevity Review. *US blood test prices without insurance: 75 blood tests at 13 US sellers*. Read December 30, 2026. https://longevityfrontier.co/labs/tests. CC BY 4.0.
 
 An archived snapshot of the December 2026 benchmark is at [doi.org/10.5281/zenodo.25409271](https://doi.org/10.5281/zenodo.25409271).
 
