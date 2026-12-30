@@ -35,6 +35,13 @@ Standalone baseline bloodwork comes first; a telehealth clinic never replaces a 
 *Machine-readable files*: [`data/jan1-2027-us-bloodwork-clinic-prices.json`](data/jan1-2027-us-bloodwork-clinic-prices.json), [`data/jan1-2027-us-bloodwork-clinic-prices.csv`](data/jan1-2027-us-bloodwork-clinic-prices.csv), [`reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf`](reports/Longevity-Review-Jan1-2027-Bloodwork-and-Clinic-Cost-Brief.pdf).
 
 *Some of the links are from our partners. We might earn a commission if you click one.*
+
+### 3. December 30, 2026 Update: NAD+ Injection vs Nasal Spray, Sermorelin, Enclomiphene, Online Menopause HRT & January 2027 Deals
+- **NAD+ Injections vs Nasal Spray (20 US Clinics Paired Side-by-Side)**: [`data/nad-injection-vs-nasal-spray-2027.csv`](data/nad-injection-vs-nasal-spray-2027.csv) & [`docs/2027-nad-sermorelin-hrt-telehealth-cost-benchmark.md`](docs/2027-nad-sermorelin-hrt-telehealth-cost-benchmark.md). Compare all 68 clinics by state on [NAD+ Injection vs Nasal Spray Cost (2027)](https://longevityfrontier.co/labs/compare/nad-injection-vs-nad-nasal-spray-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx) and [NAD+ Injection Cost per Month](https://longevityfrontier.co/treatments/nad-injections-cost?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx).
+- **Sermorelin (73 US Clinic Plans) & Enclomiphene (22 Plans)**: Strut Health lozenges $891/yr, T-TIME sublingual tablets $1,035/yr, CoreAge Rx $1,188/yr, Oak from $147/mo. Live table: [Sermorelin Cost](https://longevityfrontier.co/treatments/sermorelin-cost?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx) and [Enclomiphene Cost](https://longevityfrontier.co/treatments/enclomiphene-cost?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx).
+- **Online Menopause HRT (All 50 States)**: Gala Health from $69/mo, Kora MD $83/mo ($249/3 mos), BiltRx from $99/mo, Chia $119-$149/mo. Live table: [Online Menopause HRT Cost](https://longevityfrontier.co/treatments/online-menopause-hrt-cost?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx).
+- **January 2027 Verified Deals Hub**: [January 2027 Blood Test & Longevity Deals](https://longevityfrontier.co/codes/new-year-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx).
+
 <!-- /kept -->
 
 ## A routine checkup at Quest, by website
