@@ -4,6 +4,18 @@ What one blood test costs when you order it yourself in the US, with no doctor's
 
 Newest prices read December 30, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests) or [price a January baseline](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=referral&utm_campaign=january-bloodwork-2027). For a repeat draw, match the test method and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
 
+<!-- menu-equivalence -->
+## Replacing a discontinued or renamed blood test bundle
+
+If your prior lab panel was discontinued, renamed, or moved (such as WellnessFX, Rupa Health closing January 20, 2027, QuestDirect to Quest Health, or Pixel by Labcorp to Labcorp OnDemand), verify that two public test menus match on exact tests, assay methods (for example standard vs ultrasensitive LC/MS estradiol, hs-CRP vs standard CRP, Cardio IQ 92145 vs NMR), collection format (venous draw vs finger-prick kit), and performing lab before comparing prices:
+
+- Interactive public menu equivalence checker (no results collected, no sign-in): https://longevityfrontier.co/labs/compare-test-menus
+- Side-by-side cash price comparison across 14 US sellers: https://longevityfrontier.co/labs/tests
+- Quest and Labcorp directory test code lookup: https://longevityfrontier.co/labs/test-code-lookup
+- 105 named US lab packages compared: https://longevityfrontier.co/labs/packages
+- Machine-readable CSVs in this repo: [`data/public-test-menu-equivalence-traps-2027.csv`](data/public-test-menu-equivalence-traps-2027.csv), [`data/quest-labcorp-test-number-crosswalk-2027.csv`](data/quest-labcorp-test-number-crosswalk-2027.csv), [`data/us-named-lab-packages-contents-2027.csv`](data/us-named-lab-packages-contents-2027.csv), and [`docs/compare-two-public-lab-test-menus.md`](docs/compare-two-public-lab-test-menus.md)
+<!-- /menu-equivalence -->
+
 ## Short answers
 
 - **How much does an ApoB test cost without insurance?** From $19 with the fee (Anabolic Insights, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
