@@ -1,1 +1,699 @@
-{"schema_version":"1.0.0","license":"CC-BY-4.0","publisher":"Longevity Review (O-mega Enterprise, Inc.)","checked_date":"2026-12-31","interactive_tool_url":"https://longevityfrontier.co/labs/biological-age-claim-check","dataset_url":"https://longevityfrontier.co/data/biological-age-claim-evidence.json","core_scientific_boundary":"No human clinical trial has yet proven that deliberately lowering any biological-age clock score extends human lifespan or prevents clinical aging outcomes. Predictive validity in observational cohorts is not surrogate-endpoint proof (Sehgal et al., Nature Medicine 2026, PMID 42629466; Moqri et al., Nature Medicine 2024, PMID 38355974; Waziry et al., Nature Aging 2023, PMID 37118425).","three_trust_criteria_borrus_2026":["Reliable principal-component (PC) or pace-of-aging clock responds (Higgins-Chen et al., Nature Aging 2022, PMID 36277076).","Mortality-trained or pace-of-aging clock responds rather than a first-generation chronological clock (Mavrommatis et al., Nature Communications 2025, PMID 41402269).","Multiple validated clocks move in the same direction, ideally corroborated by actionable clinical endpoints (Borrus et al., Aging Cell 2026, PMID 42850743)."],"clocks":[{"id":"phenoage-blood","name":"Levine PhenoAge (routine blood draw)","commercialExample":"Any certified lab (CMP + CBC + hs-CRP) + free calculator, or Life Extension ($105)","sampleType":"Venous fasting blood draw (9 routine clinical markers)","retailPriceLabel":"$42 to $105","validationTier":"outside","clockGeneration":"mortality","pcStabilized":false,"unit":"years","noiseFloor":2.5,"noiseSummary":"Clinical chemistry assays are standardized, but a single reading swings by 2 to 5+ years with an acute infection (hs-CRP spike), non-fasting glucose, dehydration, or heavy training.","validationSummary":"Built by university researchers from US NHANES data and independently confirmed in 11,432 adults followed 12.6 years for morbidity and mortality.","whatItCanSubstantiate":"Whether a sustained improvement in routine clinical risk markers (glucose, inflammation, albumin, RDW) lowered your predicted mortality-risk score across standardized draws.","whatItCannotSubstantiate":"Cellular or epigenetic aging reversal, or extra years of human lifespan; in the 2-year CALERIE calorie-restriction RCT, DNAm PhenoAge did not significantly change.","papers":["levine2018","liu2018","waziry2023","poganik2023"],"bioAgeTestAnchor":"/labs/biological-age-tests#phenoage-routine-blood","review_url":"https://longevityfrontier.co/labs/biological-age-tests#phenoage-routine-blood","paper_pmids":["29676998","30596641","37118425","37086720"]},{"id":"dunedinpace-truage","name":"DunedinPACE (pace-of-aging DNA test)","commercialExample":"TruDiagnostic TruAge ($499 one-off, $998/yr for 4)","sampleType":"At-home finger-prick blood (DNA methylation)","retailPriceLabel":"$499","validationTier":"outside","clockGeneration":"pace","pcStabilized":true,"unit":"pace","noiseFloor":0.04,"noiseSummary":"Built after excluding low-reliability CpG probes for high technical test-retest stability, yet short-interval biological variability across meals, stress, and immune shifts still limits reading tiny shifts (<0.03 to 0.04 units) in one individual.","validationSummary":"Developed by Duke, Columbia, and Otago researchers from 20-year Dunedin Study organ decline; validated in five external cohorts and slowed in both the CALERIE and DO-HEALTH randomized trials.","whatItCanSubstantiate":"Whether a sustained 6-to-24-month change in pace-of-aging methylation matches the direction seen in randomized human trials (2% to 3% in CALERIE; small shift in DO-HEALTH).","whatItCannotSubstantiate":"Proof of extended human lifespan or reversed biological age; rapid 8-week pace drops, or proprietary companion organ scores bundled in the same commercial report without outside validation.","papers":["belsky2022","waziry2023","bischoffFerrari2025","sehgal2026reliability","borrus2026"],"bioAgeTestAnchor":"/labs/biological-age-tests#truage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#truage","paper_pmids":["35029144","37118425","39900648","42525215","42850743"]},{"id":"grimage-clock-foundation","name":"GrimAge / PCGrimAge (mortality DNA clock)","commercialExample":"Clock Foundation MyAgingTests ($325 to $375) or academic PCGrimAge","sampleType":"At-home finger-prick or venous blood (DNA methylation)","retailPriceLabel":"$325 to $375","validationTier":"outside","clockGeneration":"mortality","pcStabilized":true,"unit":"years","noiseFloor":1.5,"noiseSummary":"Principal-component PCGrimAge cuts technical replicate spread from up to 9 years down to within 1.5 years (Higgins-Chen 2022) and stayed robust across lab conditions (Sehgal 2026), though raw non-PC GrimAge carries wider replicate noise.","validationSummary":"Mortality-trained epigenetic clock from UCLA researchers; outperformed first-generation clocks across 174 incident disease outcomes and mortality in 18,859 adults over 10 years.","whatItCanSubstantiate":"A mortality-linked methylation shift when a change exceeds ~1.5 years on PCGrimAge (larger on non-PC GrimAge) and aligns with other validated clocks and clinical risk markers.","whatItCannotSubstantiate":"Guaranteed lifespan extension from lowering the score; GrimAge did not significantly change over 2 years of calorie restriction in CALERIE, and COSMOS multivitamin shifts averaged only -0.113 years/year.","papers":["lu2019","higginsChen2022","mavrommatis2025","li2026cosmos","sehgal2026reliability"],"bioAgeTestAnchor":"/labs/biological-age-tests#grimage-test-kit","review_url":"https://longevityfrontier.co/labs/biological-age-tests#grimage-test-kit","paper_pmids":["30669119","36277076","41402269","41803341","42525215"]},{"id":"systemage-generation-lab","name":"SystemAge (21 organ-system DNA clock)","commercialExample":"Generation Lab SystemAge ($499 one-off, $447 subscribe)","sampleType":"At-home blood collection kit (460+ DNA methylation markers)","retailPriceLabel":"$499","validationTier":"maker","clockGeneration":"proprietary_organ","pcStabilized":false,"unit":"years","noiseFloor":3,"noiseSummary":"Independent test-retest biological reliability and multi-year replicate confidence intervals for the 21 individual commercial organ scores have not been published outside the maker's group.","validationSummary":"Co-founder Irina Conboy's UC Berkeley lab published method critiques and a methylation noise-barometer paper, but no independent prospective cohort study shows SystemAge's commercial organ scores predict human disease or mortality.","whatItCanSubstantiate":"Exploratory self-tracking across 21 proprietary organ subscores when cross-checked against standard clinical organ tests (ApoB, HbA1c, eGFR, liver enzymes, hs-CRP).","whatItCannotSubstantiate":"Independent proof that a supplement or protocol reversed organ aging, or that an organ score drop lowers clinical disease risk.","papers":["mei2023","mei2025","moqri2024","borrus2026"],"bioAgeTestAnchor":"/labs/biological-age-tests#systemage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#systemage","paper_pmids":["37702598","40560445","38355974","42850743"]},{"id":"tallyage-cheek","name":"TallyAge / CheekAge (cheek swab DNA test)","commercialExample":"Tally Health membership (no standalone retail price published)","sampleType":"At-home cheek swab (buccal cells)","retailPriceLabel":"Membership only","validationTier":"maker","clockGeneration":"mortality","pcStabilized":false,"unit":"years","noiseFloor":3,"noiseSummary":"Maker-authored papers do not establish independent short-interval buccal biological reliability across oral inflammation, diet, or swab composition shifts.","tissueMismatchNote":"Tissue mismatch: the commercial kit collects cheek swabs, whereas the maker's published mortality association (Shokhirev & Johnson 2025) was demonstrated in blood methylation datasets, not cheek cells.","validationSummary":"Both published CheekAge studies are authored by Tally Health employees; independent cohort replication on buccal samples is absent.","whatItCanSubstantiate":"A maker-modeled buccal methylation score that tracks some lifestyle correlates in company datasets.","whatItCannotSubstantiate":"Independent mortality-risk reduction or proof of systemic aging reversal from a cheek-swab score drop.","papers":["shokhirev2024","shokhirev2025","moqri2024","sehgal2026reliability"],"bioAgeTestAnchor":"/labs/biological-age-tests#tallyage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#tallyage","paper_pmids":["39411517","40050559","38355974","42525215"]},{"id":"glycanage-igg","name":"GlycanAge (IgG antibody glycan test)","commercialExample":"GlycanAge ($499 one-off, from $400 subscription)","sampleType":"At-home finger-prick blood (IgG antibody sugar chains, not DNA)","retailPriceLabel":"$499","validationTier":"maker","clockGeneration":"glycan","pcStabilized":false,"unit":"years","noiseFloor":3,"noiseSummary":"IgG glycosylation tracks chronic and acute inflammatory tone, menopause/hormone shifts, and weight changes; independent short-interval noise bounds across consumer retests are limited.","validationSummary":"Research comes primarily from the affiliated Genos laboratory (5,117-person European age correlation; n=26 CALERIE 2-year pilot with borderline p=0.051 vs baseline).","whatItCanSubstantiate":"Shifts in IgG-linked inflammatory glycosylation (for instance around weight loss, menopause hormone therapy, or chronic inflammation).","whatItCannotSubstantiate":"Organismal aging reversal or validated mortality reduction across independent clinical cohorts.","papers":["kristic2014","pribic2025","moqri2024"],"bioAgeTestAnchor":"/labs/biological-age-tests#glycanage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#glycanage","paper_pmids":["24325898","40750782","38355974"]},{"id":"elysium-index","name":"Elysium Index (saliva DNA test)","commercialExample":"Elysium Health Index ($299)","sampleType":"At-home saliva sample (DNA methylation)","retailPriceLabel":"$299","validationTier":"none","clockGeneration":"proprietary_organ","pcStabilized":true,"unit":"years","noiseFloor":2.5,"noiseSummary":"Cites the principal-component reliability method (Higgins-Chen 2022), which lowers technical noise, but saliva contains a shifting mix of epithelial and immune cells and Index has no published independent validation of its commercial scores.","validationSummary":"No published study validates Index's own commercial biological age, rate of aging, or nine organ-system scores against human disease or mortality.","whatItCanSubstantiate":"Nothing independently verifiable against published human mortality or clinical-trial endpoints.","whatItCannotSubstantiate":"Any claim that a score drop proves aging reversal, disease-risk reduction, or supplement efficacy.","papers":["higginsChen2022","sehgal2026reliability","moqri2024"],"bioAgeTestAnchor":"/labs/biological-age-tests#elysium-index","review_url":"https://longevityfrontier.co/labs/biological-age-tests#elysium-index","paper_pmids":["36277076","42525215","38355974"]},{"id":"mydnage-first-gen","name":"myDNAge / Horvath 2013 (1st-generation DNA clock)","commercialExample":"Epimorphy myDNAge ($299) or Horvath 2013 research clock","sampleType":"At-home finger-prick blood or saliva (DNA methylation)","retailPriceLabel":"$299","validationTier":"none","clockGeneration":"chronological","pcStabilized":false,"unit":"years","noiseFloor":4.5,"noiseSummary":"First-generation chronological clocks exhibit technical replicate deviations up to 9 years on the same DNA sample (Higgins-Chen 2022) and weak disease prediction compared with mortality/pace clocks (Mavrommatis 2025).","validationSummary":"No published validation of the commercial DNAge score; first-generation clocks were trained to guess chronological age rather than predict mortality or decline.","whatItCanSubstantiate":"Rough chronological age estimation; not reliable for judging whether an intervention slowed biological aging.","whatItCannotSubstantiate":"Aging reversal claims such as 2-to-4-year drops over 8 to 12 weeks, which sit inside single-sample technical noise and fail multi-clock confirmation.","papers":["higginsChen2022","mavrommatis2025","borrus2026"],"bioAgeTestAnchor":"/labs/biological-age-tests#mydnage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#mydnage","paper_pmids":["36277076","41402269","42850743"]},{"id":"proprietary-blood-score","name":"Proprietary blood-panel age score (InnerAge / Function Health)","commercialExample":"InsideTracker InnerAge 2.0 ($489) or Function Health Biological Age ($365/yr)","sampleType":"Venous blood draw (proprietary weighted formula)","retailPriceLabel":"$365 to $489","validationTier":"none","clockGeneration":"proprietary_blood","pcStabilized":false,"unit":"years","noiseFloor":3,"noiseSummary":"Formulas and replicate error margins are unpublished; as with any blood-based score, individual labs fluctuate with fasting state, training, hydration, and acute illness.","validationSummary":"Neither InsideTracker InnerAge 2.0 nor Function Health's homepage Biological Age has a published peer-reviewed validation showing its proprietary score predicts mortality.","whatItCanSubstantiate":"The underlying standard lab markers inside the panel (such as ApoB, HbA1c, hs-CRP, ferritin) are clinically actionable on their own, independent of the proprietary age label.","whatItCannotSubstantiate":"An independently checkable biological-age claim: the same routine blood draw can compute open, peer-reviewed Levine PhenoAge for free.","papers":["levine2018","liu2018","moqri2024"],"bioAgeTestAnchor":"/labs/biological-age-tests#insidetracker-innerage","review_url":"https://longevityfrontier.co/labs/biological-age-tests#insidetracker-innerage","paper_pmids":["29676998","30596641","38355974"]}],"reversing_ageing_claims":[{"id":"diet-lifestyle-8-week","shortLabel":"8-week diet & lifestyle (-3.2 yrs)","headlineClaim":"\"An 8-week diet, sleep, exercise, and supplement program reversed biological age by 3.23 years.\"","wherePeopleSeeIt":"Podcast clips, supplement ads, and longevity books citing Fitzgerald et al. (2021).","defaultClockId":"mydnage-first-gen","defaultScoreDrop":3.2,"defaultInterval":"under_3m","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":false,"studyReality":"Pilot RCT of 43 healthy men aged 50 to 72 using saliva and the first-generation Horvath 2013 clock. Treatment vs control differed by -3.23 years (p=0.018), while treatment vs own baseline was -1.96 years (p=0.066, not statistically significant). First-generation clocks have technical replicate deviations up to 9 years (Higgins-Chen 2022), and Borrus et al. (2026) showed single-clock pilot findings rarely hold across multiple validated clocks.","evidenceStatus":"pilot_unreplicated","papers":["fitzgerald2021","higginsChen2022","borrus2026"],"interventionPath":"/interventions/mediterranean-diet","interventionLabel":"Dietary pattern human evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=diet-lifestyle-8-week","paper_pmids":["33844651","36277076","42850743"]},{"id":"calorie-restriction-calerie","shortLabel":"Calorie restriction (CALERIE 2-yr RCT)","headlineClaim":"\"25% calorie restriction slowed the pace of biological aging by 2% to 3% over two years.\"","wherePeopleSeeIt":"Academic longevity coverage and TruDiagnostic / DunedinPACE marketing.","defaultClockId":"dunedinpace-truage","defaultScoreDrop":0.03,"defaultInterval":"12m_plus","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":false,"studyReality":"Post-hoc DNAm analysis of the 2-year CALERIE RCT (n=220 non-obese adults). Calorie restriction produced a small, statistically significant slowing on DunedinPACE, but did NOT significantly change PhenoAge or GrimAge in the same trial. The authors explicitly conclude that long-term trials tracking chronic disease and mortality are still required.","evidenceStatus":"rct_small_signal","papers":["waziry2023","belsky2022","sehgal2026response"],"interventionPath":"/interventions/caloric-restriction","interventionLabel":"Caloric restriction evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=calorie-restriction-calerie","paper_pmids":["37118425","35029144","42629466"]},{"id":"glp1-semaglutide-32-week","shortLabel":"Semaglutide / GLP-1 (-2 to -5 yrs in 32 wks)","headlineClaim":"\"Semaglutide reversed epigenetic biological age by 2 to 5 years in 32 weeks.\"","wherePeopleSeeIt":"2026 GLP-1 longevity headlines and telehealth marketing citing Corley et al. (2026).","defaultClockId":"grimage-clock-foundation","defaultScoreDrop":3.1,"defaultInterval":"6_to_12m","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":true,"studyReality":"Post-hoc exploratory epigenetic analysis (not prespecified) of a 32-week phase 2b RCT in 84 adults with HIV-associated lipohypertrophy (semaglutide n=45 vs placebo n=39). Multiple second- and third-generation clocks moved together (PhenoAge -4.9 yrs/yr, PCGrimAge -3.1, GrimAge V2 -2.3, DunedinPACE -0.09). The authors warn that post-hoc design, modest size, HIV-specific cohort, and 32-week follow-up limit generalizability to healthy adults.","evidenceStatus":"rct_posthoc_narrow","papers":["corley2026","borrus2026","moqri2024"],"interventionPath":"/interventions/glp1-agonists-semaglutide-tirzepatide","interventionLabel":"GLP-1 agonists evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=glp1-semaglutide-32-week","paper_pmids":["42156721","42850743","38355974"]},{"id":"omega3-multivitamin-rct","shortLabel":"Omega-3 / multivitamin (DO-HEALTH & COSMOS)","headlineClaim":"\"Daily omega-3 or a multivitamin slowed epigenetic biological aging in large RCTs.\"","wherePeopleSeeIt":"2025-2026 longevity news and supplement pages citing DO-HEALTH (n=777) or COSMOS (n=958).","defaultClockId":"grimage-clock-foundation","defaultScoreDrop":0.3,"defaultInterval":"12m_plus","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":true,"studyReality":"Two large multi-year RCTs show real, tiny group-level effects: DO-HEALTH (n=777, 3 years) found 1 g/day omega-3 slowed PhenoAge, GrimAge2, and DunedinPACE by 2.9 to 3.8 months total over 3 years; COSMOS (n=958, 2 years) found daily multivitamin slowed PCGrimAge by -0.113 yrs/yr and PCPhenoAge by -0.214 yrs/yr (cocoa extract had zero effect). Crucially, a 0.2 to 0.3 year change over 2-3 years is far smaller than single-person test noise (1.5+ years), so an individual buyer cannot detect it on a consumer kit, and the COSMOS authors state clinical relevance remains unproven.","evidenceStatus":"rct_small_signal","papers":["bischoffFerrari2025","li2026cosmos","higginsChen2022"],"interventionPath":"/interventions/omega-3-fatty-acids","interventionLabel":"Omega-3 fatty acids evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=omega3-multivitamin-rct","paper_pmids":["39900648","41803341","36277076"]},{"id":"thymus-triim-cocktail","shortLabel":"TRIIM thymus cocktail (-1.5 to -2.5 yrs)","headlineClaim":"\"A growth hormone, DHEA, and metformin cocktail reversed epigenetic aging by 1.5 to 2.5 years.\"","wherePeopleSeeIt":"Anti-aging clinic pitches and longevity forums citing Fahy et al. (2019).","defaultClockId":"grimage-clock-foundation","defaultScoreDrop":2,"defaultInterval":"12m_plus","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":true,"studyReality":"Uncontrolled open-label 1-year pilot in just 9 men (no placebo or control arm). Mean epigenetic age fell ~1.5 years from baseline (-2.5 years vs no-treatment expectation) and GrimAge fell ~2 years alongside immune cell composition shifts. Without a randomized control arm or clinical disease/mortality endpoints, it cannot establish aging reversal.","evidenceStatus":"pilot_unreplicated","papers":["fahy2019","sehgal2026reliability","moqri2024"],"interventionPath":"/interventions/metformin","interventionLabel":"Metformin evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=thymus-triim-cocktail","paper_pmids":["31496122","42525215","38355974"]},{"id":"protocol-stack-90-day","shortLabel":"Blueprint / supplement stack (90-day retest)","headlineClaim":"\"Buy a biological age kit, follow this stack or protocol for 90 days, and verify your age reversed.\"","wherePeopleSeeIt":"Influencer longevity protocols, Blueprint-style leaderboards, and D2C DNA kit ads.","defaultClockId":"systemage-generation-lab","defaultScoreDrop":2,"defaultInterval":"under_3m","defaultStandardized":true,"defaultNoAcuteStress":false,"defaultCorroborated":false,"studyReality":"A single 90-day consumer retest cannot prove a supplement stack reversed human aging. Even on validated PC clocks, replicate spread sits near 1.5 years and short-interval biological shifts from meals, training, stress, or mild illness are larger than the 2-to-4-month biological-age slowing seen in multi-year human RCTs (DO-HEALTH, COSMOS, CALERIE). If a baseline was taken during stress or elevated inflammation, returning to normal looks like age reversal (Poganik 2023).","evidenceStatus":"unproven_consumer_claim","papers":["poganik2023","sehgal2026reliability","borrus2026","sehgal2026response"],"interventionPath":"/protocols/bryan-johnson-blueprint","interventionLabel":"Bryan Johnson Blueprint graded element by element","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=protocol-stack-90-day","paper_pmids":["37086720","42525215","42850743","42629466"]},{"id":"custom-score-change","shortLabel":"Check my own or an advertised score drop","headlineClaim":"Test any claimed biological-age score drop against published reliability and human clinical evidence.","wherePeopleSeeIt":"Evaluating a retest result, a clinic brochure, or a friend's before-and-after screenshot.","defaultClockId":"phenoage-blood","defaultScoreDrop":2,"defaultInterval":"3_to_6m","defaultStandardized":true,"defaultNoAcuteStress":true,"defaultCorroborated":false,"studyReality":"A score change is only interpretable after four checks: outside validation of the clock itself, size relative to technical and biological noise, multi-clock or clinical marker agreement, and the surrogacy limit (no human trial has proved that lowering any biological-age clock extends lifespan).","evidenceStatus":"unproven_consumer_claim","papers":["higginsChen2022","sehgal2026reliability","sehgal2026response","borrus2026"],"interventionPath":"/interventions/epigenetic-clocks","interventionLabel":"Epigenetic clocks evidence grade","interactive_preset_url":"https://longevityfrontier.co/labs/biological-age-claim-check?claim=custom-score-change","paper_pmids":["36277076","42525215","42629466","42850743"]}],"papers":[{"id":"levine2018","pmid":"29676998","label":"Levine et al., Aging 2018","journal":"Aging (Albany NY)","year":2018,"href":"https://pubmed.ncbi.nlm.nih.gov/29676998/","keyFact":"Introduced PhenoAge from nine routine clinical blood markers plus chronological age, trained on mortality risk."},{"id":"liu2018","pmid":"30596641","label":"Liu et al., PLOS Medicine 2018","journal":"PLOS Medicine","year":2018,"href":"https://pubmed.ncbi.nlm.nih.gov/30596641/","keyFact":"Confirmed PhenoAge morbidity and mortality prediction across 11,432 NHANES IV adults over 12.6 years of follow-up."},{"id":"lu2019","pmid":"30669119","label":"Lu et al., Aging 2019","journal":"Aging (Albany NY)","year":2019,"href":"https://pubmed.ncbi.nlm.nih.gov/30669119/","keyFact":"Introduced DNAm GrimAge from methylation surrogates of plasma proteins and smoking; predicts lifespan and healthspan better than first-generation clocks."},{"id":"belsky2022","pmid":"35029144","label":"Belsky et al., eLife 2022","journal":"eLife","year":2022,"href":"https://pubmed.ncbi.nlm.nih.gov/35029144/","keyFact":"Built DunedinPACE from 20-year organ decline in the Dunedin Study, filtering out unreliable CpG probes; validated in five external cohorts."},{"id":"higginsChen2022","pmid":"36277076","label":"Higgins-Chen et al., Nature Aging 2022","journal":"Nature Aging","year":2022,"href":"https://pubmed.ncbi.nlm.nih.gov/36277076/","keyFact":"Showed technical noise creates up to 9-year deviations between replicates of traditional epigenetic clocks; principal-component (PC) retraining brings most replicates within 1.5 years."},{"id":"poganik2023","pmid":"37086720","label":"Poganik et al., Cell Metabolism 2023","journal":"Cell Metabolism","year":2023,"href":"https://pubmed.ncbi.nlm.nih.gov/37086720/","keyFact":"Demonstrated rapid, reversible biological-age spikes during major surgery, pregnancy, and severe COVID-19 that return to baseline upon recovery."},{"id":"waziry2023","pmid":"37118425","label":"Waziry et al., Nature Aging 2023 (CALERIE)","journal":"Nature Aging","year":2023,"href":"https://pubmed.ncbi.nlm.nih.gov/37118425/","keyFact":"2-year RCT (n=220, 25% calorie restriction) slowed DunedinPACE (small effect) but did not significantly change PhenoAge or GrimAge; long-term disease/mortality trials remain necessary."},{"id":"moqri2023","pmid":"37657418","label":"Moqri et al., Cell 2023","journal":"Cell","year":2023,"href":"https://pubmed.ncbi.nlm.nih.gov/37657418/","keyFact":"Biomarkers of Aging Consortium framework distinguishing predictive biomarkers from clinically validated surrogate endpoints."},{"id":"moqri2024","pmid":"38355974","label":"Moqri et al., Nature Medicine 2024","journal":"Nature Medicine","year":2024,"href":"https://pubmed.ncbi.nlm.nih.gov/38355974/","keyFact":"No consensus clinical validation yet qualifies omic biological-age clocks as surrogate endpoints for longevity interventions."},{"id":"mavrommatis2025","pmid":"41402269","label":"Mavrommatis et al., Nature Communications 2025","journal":"Nature Communications","year":2025,"href":"https://pubmed.ncbi.nlm.nih.gov/41402269/","keyFact":"Unbiased comparison of 14 clocks across 174 incident diseases and mortality (n=18,859, 10-year follow-up): second- and third-generation clocks clearly outperform first-generation clocks."},{"id":"sehgal2026reliability","pmid":"42525215","label":"Sehgal et al., Aging Cell 2026","journal":"Aging Cell","year":2026,"href":"https://pubmed.ncbi.nlm.nih.gov/42525215/","keyFact":"Across 18 epigenetic clocks, strong technical reproducibility did not predict biological reliability across short intervals with varying meals, stress, and immune cell composition."},{"id":"sehgal2026response","pmid":"42629466","label":"Sehgal et al., Nature Medicine 2026 (TranslAGE)","journal":"Nature Medicine","year":2026,"href":"https://pubmed.ncbi.nlm.nih.gov/42629466/","keyFact":"Harmonized 51 human longitudinal intervention studies across 16 clocks: mortality and pace clocks respond most consistently, while surrogate-endpoint qualification remains a future goal."},{"id":"borrus2026","pmid":"42850743","label":"Borrus et al., Aging Cell 2026","journal":"Aging Cell","year":2026,"href":"https://pubmed.ncbi.nlm.nih.gov/42850743/","keyFact":"Extending published single-clock intervention studies to extra clocks found no additional clocks reached significance; sets three trust criteria: PC-reliable clock, mortality/pace clock, and multi-clock agreement."},{"id":"fitzgerald2021","pmid":"33844651","label":"Fitzgerald et al., Aging 2021","journal":"Aging (Albany NY)","year":2021,"href":"https://pubmed.ncbi.nlm.nih.gov/33844651/","keyFact":"8-week diet/lifestyle pilot RCT (n=43 men 50-72) using saliva Horvath 2013 clock: -3.23 years vs control (p=0.018), -1.96 years vs own baseline (p=0.066)."},{"id":"fahy2019","pmid":"31496122","label":"Fahy et al., Aging Cell 2019 (TRIIM)","journal":"Aging Cell","year":2019,"href":"https://pubmed.ncbi.nlm.nih.gov/31496122/","keyFact":"Uncontrolled open-label 1-year pilot (n=9 men, GH + DHEA + metformin): -1.5 years mean epigenetic age vs baseline (-2.5 years vs no-treatment expectation); no control group or mortality outcome."},{"id":"bischoffFerrari2025","pmid":"39900648","label":"Bischoff-Ferrari et al., Nature Aging 2025 (DO-HEALTH)","journal":"Nature Aging","year":2025,"href":"https://pubmed.ncbi.nlm.nih.gov/39900648/","keyFact":"Post-hoc RCT analysis (n=777 older adults, 3 years): 1 g/day omega-3 slowed PhenoAge, GrimAge2, and DunedinPACE by 2.9 to 3.8 months over 3 years."},{"id":"li2026cosmos","pmid":"41803341","label":"Li et al., Nature Medicine 2026 (COSMOS)","journal":"Nature Medicine","year":2026,"href":"https://pubmed.ncbi.nlm.nih.gov/41803341/","keyFact":"Prespecified 2-year RCT analysis (n=958): daily multivitamin slowed PCGrimAge (-0.113 yrs/yr) and PCPhenoAge (-0.214 yrs/yr); cocoa extract had no effect; clinical aging relevance remains unproven."},{"id":"corley2026","pmid":"42156721","label":"Corley et al., Nature Communications 2026","journal":"Nature Communications","year":2026,"href":"https://pubmed.ncbi.nlm.nih.gov/42156721/","keyFact":"Post-hoc exploratory analysis of a 32-week phase 2b RCT in HIV-associated lipohypertrophy (n=84): semaglutide reduced PhenoAge (-4.9 yrs/yr), PCGrimAge (-3.1), GrimAge V2 (-2.3), OMICmAge (-2.2), and DunedinPACE (-0.09); generalizability limited."},{"id":"shokhirev2024","pmid":"39411517","label":"Shokhirev et al., Frontiers in Aging 2024","journal":"Frontiers in Aging","year":2024,"href":"https://pubmed.ncbi.nlm.nih.gov/39411517/","keyFact":"Maker-authored buccal DNAm clock (CheekAge) trained on 8,000+ cheek samples."},{"id":"shokhirev2025","pmid":"40050559","label":"Shokhirev & Johnson, GeroScience 2025","journal":"GeroScience","year":2025,"href":"https://pubmed.ncbi.nlm.nih.gov/40050559/","keyFact":"Maker-authored study linking CheekAge to disease and all-cause mortality using blood methylation datasets rather than cheek swabs."},{"id":"mei2023","pmid":"37702598","label":"Mei et al., Aging 2023","journal":"Aging (Albany NY)","year":2023,"href":"https://pubmed.ncbi.nlm.nih.gov/37702598/","keyFact":"Co-founder lab paper showing standard elastic-net clocks have low individual resolution and introducing a methylation noise-barometer method."},{"id":"mei2025","pmid":"40560445","label":"Mei et al., GeroScience 2025","journal":"GeroScience","year":2025,"href":"https://pubmed.ncbi.nlm.nih.gov/40560445/","keyFact":"Co-founder lab critique of linear age-clock assumptions; not a prospective independent mortality cohort validation of SystemAge organ scores."},{"id":"kristic2014","pmid":"24325898","label":"Kristic et al., J Gerontol 2014","journal":"Journals of Gerontology Series A","year":2014,"href":"https://pubmed.ncbi.nlm.nih.gov/24325898/","keyFact":"Genos-affiliated study showing three IgG glycans explained up to 58% of chronological age variance in 5,117 Europeans."},{"id":"pribic2025","pmid":"40750782","label":"Pribic et al., npj Aging 2025","journal":"npj Aging","year":2025,"href":"https://pubmed.ncbi.nlm.nih.gov/40750782/","keyFact":"Small pilot subset (n=26) of CALERIE Phase 2 reporting borderline IgG glycan shifts after 2 years of calorie restriction (p=0.051 vs baseline)."}]}
+{
+  "schema_version": "2.0.0",
+  "supersedes_version_1": "Correction, 1 January 2027. We withdrew the numerical cutoffs in version 1 of the data. Differences between repeat measurements of one sample cannot tell you how much your own result may vary between visits.",
+  "repeatability_note": "noiseFloor is null. The cited studies do not establish an individual change cutoff for these commercial tests. Repeated measurements of the same sample cannot establish variability between visits.",
+  "license": "CC-BY-4.0",
+  "publisher": "Longevity Review (O-mega Enterprise, Inc.)",
+  "checked_date": "2027-01-01",
+  "interactive_tool_url": "https://longevityfrontier.co/labs/biological-age-claim-check",
+  "buying_guide_url": "https://longevityfrontier.co/guides/biological-age-test-worth-it",
+  "dataset_url": "https://longevityfrontier.co/data/biological-age-claim-evidence.json",
+  "core_scientific_boundary": "No human clinical trial has yet proven that deliberately lowering any biological-age clock score extends human lifespan or prevents clinical aging outcomes. Predictive validity in observational cohorts is not surrogate-endpoint proof (Sehgal et al., Nature Medicine 2026, PMID 42629466; Moqri et al., Nature Medicine 2024, PMID 38355974; Waziry et al., Nature Aging 2023, PMID 37118425).",
+  "three_trust_criteria_borrus_2026": [
+    "Reliable principal-component (PC) or pace-of-aging clock responds (Higgins-Chen et al., Nature Aging 2022, PMID 36277076).",
+    "Mortality-trained or pace-of-aging clock responds rather than a first-generation chronological clock (Mavrommatis et al., Nature Communications 2025, PMID 41402269).",
+    "Multiple clocks move in the same direction (Borrus et al., Aging Cell 2026, PMID 42850743)."
+  ],
+  "clocks": [
+    {
+      "id": "phenoage-blood",
+      "name": "Levine PhenoAge (routine blood draw)",
+      "commercialExample": "CMP, CBC with differential and hs-CRP, plus a free calculator",
+      "sampleType": "Venous fasting blood draw (9 routine clinical markers)",
+      "retailPriceLabel": "Free with existing results",
+      "validationTier": "outside",
+      "clockGeneration": "mortality",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Routine blood results can vary between visits. A change in one input, such as C-reactive protein, changes the calculated age. DNA repeatability studies cannot tell you the expected variation of this blood formula.",
+      "validationSummary": "Built by university researchers from US NHANES data and independently confirmed in 11,432 adults followed 12.6 years for morbidity and mortality.",
+      "whatItCanSubstantiate": "An age estimate based on nine clinical results and your age at the draw. In large groups the score predicted mortality risk.",
+      "whatItCannotSubstantiate": "Extra years of life or reversal of cellular aging. The DNA version of PhenoAge used in CALERIE is a different measurement.",
+      "papers": [
+        "levine2018",
+        "liu2018",
+        "waziry2023",
+        "poganik2023"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#phenoage-routine-blood",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#phenoage-routine-blood",
+      "paper_pmids": [
+        "29676998",
+        "30596641",
+        "37118425",
+        "37086720"
+      ]
+    },
+    {
+      "id": "dunedinpace-truage",
+      "name": "DunedinPACE (pace-of-aging DNA test)",
+      "commercialExample": "TruDiagnostic TruAge ($499 once, $998 a year for 4)",
+      "sampleType": "At-home finger-prick blood (DNA methylation)",
+      "retailPriceLabel": "$499",
+      "validationTier": "outside",
+      "clockGeneration": "pace",
+      "pcStabilized": false,
+      "unit": "pace",
+      "noiseFloor": null,
+      "noiseSummary": "DunedinPACE filters out unreliable DNA sites. Testing a stored sample again is different from collecting another sample on another day.",
+      "validationSummary": "Developed by Duke, Columbia, and Otago researchers from 20-year Dunedin Study organ decline; validated in five external cohorts and slowed in both the CALERIE and DO-HEALTH randomized trials.",
+      "whatItCanSubstantiate": "An estimate of the pace of aging from blood DNA. CALERIE found a small average difference between groups.",
+      "whatItCannotSubstantiate": "Proof of extended human lifespan or reversed biological age; rapid 8-week pace drops, or proprietary companion organ scores bundled in the same commercial report without outside validation.",
+      "papers": [
+        "belsky2022",
+        "waziry2023",
+        "bischoffFerrari2025",
+        "sehgal2026reliability",
+        "borrus2026"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#truage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#truage",
+      "paper_pmids": [
+        "35029144",
+        "37118425",
+        "39900648",
+        "42525215",
+        "42850743"
+      ]
+    },
+    {
+      "id": "grimage-clock-foundation",
+      "name": "GrimAge / PCGrimAge (mortality DNA clock)",
+      "commercialExample": "Clock Foundation MyAgingTests ($325 to $375) or academic PCGrimAge",
+      "sampleType": "At-home finger-prick or venous blood (DNA methylation)",
+      "retailPriceLabel": "$325 to $375",
+      "validationTier": "outside",
+      "clockGeneration": "mortality",
+      "pcStabilized": true,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "GrimAge and its principal-component version use different calculations. Improved agreement on duplicate samples with a retrained clock does not set a minimum meaningful change for either kit.",
+      "validationSummary": "Mortality-trained epigenetic clock from UCLA researchers; outperformed first-generation clocks across 174 incident disease outcomes and mortality in 18,859 adults over 10 years.",
+      "whatItCanSubstantiate": "A DNA methylation score associated with mortality in groups. Check which version was used before comparing reports.",
+      "whatItCannotSubstantiate": "Guaranteed lifespan extension from lowering the score; GrimAge did not significantly change over 2 years of calorie restriction in CALERIE, and COSMOS multivitamin shifts averaged only -0.113 years/year.",
+      "papers": [
+        "lu2019",
+        "higginsChen2022",
+        "mavrommatis2025",
+        "li2026cosmos",
+        "sehgal2026reliability"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#grimage-test-kit",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#grimage-test-kit",
+      "paper_pmids": [
+        "30669119",
+        "36277076",
+        "41402269",
+        "41803341",
+        "42525215"
+      ]
+    },
+    {
+      "id": "systemage-generation-lab",
+      "name": "SystemAge (21 organ-system DNA clock)",
+      "commercialExample": "Generation Lab SystemAge ($499 one-off, $447 subscribe)",
+      "sampleType": "At-home blood collection kit (460+ DNA methylation markers)",
+      "retailPriceLabel": "$499",
+      "validationTier": "maker",
+      "clockGeneration": "proprietary_organ",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Independent test-retest biological reliability and multi-year replicate confidence intervals for the 21 individual commercial organ scores have not been published outside the maker's group.",
+      "validationSummary": "Co-founder Irina Conboy's UC Berkeley lab published method critiques and a methylation noise-barometer paper, but no independent prospective cohort study shows SystemAge's commercial organ scores predict human disease or mortality.",
+      "whatItCanSubstantiate": "A set of proprietary estimates derived from blood DNA. Each reflects the maker’s formula for that organ system.",
+      "whatItCannotSubstantiate": "Independent proof that a supplement or protocol reversed organ aging, or that an organ score drop lowers clinical disease risk.",
+      "papers": [
+        "mei2023",
+        "mei2025",
+        "moqri2024",
+        "borrus2026"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#systemage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#systemage",
+      "paper_pmids": [
+        "37702598",
+        "40560445",
+        "38355974",
+        "42850743"
+      ]
+    },
+    {
+      "id": "tallyage-cheek",
+      "name": "TallyAge / CheekAge (cheek swab DNA test)",
+      "commercialExample": "Tally Health membership (no standalone retail price published)",
+      "sampleType": "At-home cheek swab (buccal cells)",
+      "retailPriceLabel": "Membership only",
+      "validationTier": "maker",
+      "clockGeneration": "mortality",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Maker-authored papers do not establish independent short-interval buccal biological reliability across oral inflammation, diet, or swab composition shifts.",
+      "tissueMismatchNote": "Tissue mismatch. the commercial kit collects cheek swabs, whereas the maker's published mortality association (Shokhirev & Johnson 2025) was demonstrated in blood methylation datasets, not cheek cells.",
+      "validationSummary": "Both published CheekAge studies are authored by Tally Health employees; independent cohort replication on buccal samples is absent.",
+      "whatItCanSubstantiate": "A maker-modeled buccal methylation score that tracks some lifestyle correlates in company datasets.",
+      "whatItCannotSubstantiate": "Independent mortality-risk reduction or proof of systemic aging reversal from a cheek-swab score drop.",
+      "papers": [
+        "shokhirev2024",
+        "shokhirev2025",
+        "moqri2024",
+        "sehgal2026reliability"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#tallyage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#tallyage",
+      "paper_pmids": [
+        "39411517",
+        "40050559",
+        "38355974",
+        "42525215"
+      ]
+    },
+    {
+      "id": "glycanage-igg",
+      "name": "GlycanAge (IgG antibody glycan test)",
+      "commercialExample": "GlycanAge ($499 one-off, from $400 subscription)",
+      "sampleType": "At-home finger-prick blood (IgG antibody sugar chains, not DNA)",
+      "retailPriceLabel": "$499",
+      "validationTier": "maker",
+      "clockGeneration": "glycan",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "IgG glycosylation tracks chronic and acute inflammatory tone, menopause/hormone shifts, and weight changes; independent short-interval noise bounds across consumer retests are limited.",
+      "validationSummary": "Research comes primarily from the affiliated Genos laboratory (5,117-person European age correlation; n=26 CALERIE 2-year pilot with borderline p=0.051 vs baseline).",
+      "whatItCanSubstantiate": "Shifts in IgG-linked inflammatory glycosylation (for instance around weight loss, menopause hormone therapy, or chronic inflammation).",
+      "whatItCannotSubstantiate": "Organismal aging reversal or validated mortality reduction across independent clinical cohorts.",
+      "papers": [
+        "kristic2014",
+        "pribic2025",
+        "moqri2024"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#glycanage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#glycanage",
+      "paper_pmids": [
+        "24325898",
+        "40750782",
+        "38355974"
+      ]
+    },
+    {
+      "id": "elysium-index",
+      "name": "Elysium Index (saliva DNA test)",
+      "commercialExample": "Elysium Health Index ($299)",
+      "sampleType": "At-home saliva sample (DNA methylation)",
+      "retailPriceLabel": "$299",
+      "validationTier": "none",
+      "clockGeneration": "proprietary_organ",
+      "pcStabilized": true,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Cites the principal-component reliability method (Higgins-Chen 2022), which lowers technical noise, but saliva contains a shifting mix of epithelial and immune cells and Index has no published independent validation of its commercial scores.",
+      "validationSummary": "The cited research does not establish how well the commercial Index scores predict disease or death.",
+      "whatItCanSubstantiate": "How the seller’s formula scores chemical marks on DNA in the saliva sample.",
+      "whatItCannotSubstantiate": "Any claim that a score drop proves aging reversal, disease-risk reduction, or supplement efficacy.",
+      "papers": [
+        "higginsChen2022",
+        "sehgal2026reliability",
+        "moqri2024"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#elysium-index",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#elysium-index",
+      "paper_pmids": [
+        "36277076",
+        "42525215",
+        "38355974"
+      ]
+    },
+    {
+      "id": "mydnage-first-gen",
+      "name": "myDNAge / Horvath 2013 (1st-generation DNA clock)",
+      "commercialExample": "Epimorphy myDNAge ($299) or Horvath 2013 research clock",
+      "sampleType": "At-home finger-prick blood or saliva (DNA methylation)",
+      "retailPriceLabel": "$299",
+      "validationTier": "none",
+      "clockGeneration": "chronological",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Variation between duplicate measurements depends on the clock and the lab. A study of six research clocks did not establish a personal cutoff for this kit.",
+      "validationSummary": "The original formula was trained to estimate chronological age. The cited studies do not establish that the specific commercial version predicts treatment benefit.",
+      "whatItCanSubstantiate": "Rough chronological age estimation; not reliable for judging whether an intervention slowed biological aging.",
+      "whatItCannotSubstantiate": "Whether a lower age estimate after a program means the program slowed your aging. The research clock and a commercial adaptation may use different samples or methods.",
+      "papers": [
+        "higginsChen2022",
+        "mavrommatis2025",
+        "borrus2026"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#mydnage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#mydnage",
+      "paper_pmids": [
+        "36277076",
+        "41402269",
+        "42850743"
+      ]
+    },
+    {
+      "id": "proprietary-blood-score",
+      "name": "Proprietary blood-panel age score (InnerAge / Function Health)",
+      "commercialExample": "InsideTracker InnerAge 2.0 ($489) or Function Health Biological Age ($365/yr)",
+      "sampleType": "Venous blood draw (proprietary weighted formula)",
+      "retailPriceLabel": "$365 to $489",
+      "validationTier": "none",
+      "clockGeneration": "proprietary_blood",
+      "pcStabilized": false,
+      "unit": "years",
+      "noiseFloor": null,
+      "noiseSummary": "Formulas and replicate error margins are unpublished; as with any blood-based score, individual labs fluctuate with fasting state, training, hydration, and acute illness.",
+      "validationSummary": "The cited studies tested the published PhenoAge formula. They don’t establish how well either seller’s proprietary number predicts death.",
+      "whatItCanSubstantiate": "Measured lab values on the report can be reviewed separately from the seller’s age formula.",
+      "whatItCannotSubstantiate": "That the age number responds to a treatment in a way that improves health. If the panel includes all nine results, the published blood PhenoAge formula is also available for free.",
+      "papers": [
+        "levine2018",
+        "liu2018",
+        "moqri2024"
+      ],
+      "bioAgeTestAnchor": "/labs/biological-age-tests#insidetracker-innerage",
+      "review_url": "https://longevityfrontier.co/labs/biological-age-tests#insidetracker-innerage",
+      "paper_pmids": [
+        "29676998",
+        "30596641",
+        "38355974"
+      ]
+    }
+  ],
+  "reversing_ageing_claims": [
+    {
+      "id": "diet-lifestyle-8-week",
+      "shortLabel": "8-week diet & lifestyle study",
+      "headlineClaim": "\"An 8-week diet, sleep, exercise, and supplement program reversed biological age by 3.23 years.\"",
+      "wherePeopleSeeIt": "Podcast clips, supplement ads, and longevity books citing Fitzgerald et al. (2021).",
+      "defaultClockId": "mydnage-first-gen",
+      "defaultScoreDrop": 3.23,
+      "defaultInterval": "under_3m",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": false,
+      "studyReality": "Researchers assigned 43 men aged 50 to 72 to a program or a control group. They used the Horvath 2013 clock on saliva. The groups differed by 3.23 years in score change. Within the program group the average fall was 1.96 years, an inconclusive result (p = 0.066). Neither figure measures years of life gained.",
+      "evidenceStatus": "pilot_unreplicated",
+      "papers": [
+        "fitzgerald2021",
+        "higginsChen2022",
+        "borrus2026"
+      ],
+      "interventionPath": "/interventions/mediterranean-diet",
+      "interventionLabel": "Dietary pattern human evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=diet-lifestyle-8-week",
+      "paper_pmids": [
+        "33844651",
+        "36277076",
+        "42850743"
+      ]
+    },
+    {
+      "id": "calorie-restriction-calerie",
+      "shortLabel": "Calorie restriction (CALERIE 2-yr RCT)",
+      "headlineClaim": "\"25% calorie restriction slowed the pace of biological aging by 2% to 3% over two years.\"",
+      "wherePeopleSeeIt": "Academic longevity coverage and TruDiagnostic / DunedinPACE marketing.",
+      "defaultClockId": "dunedinpace-truage",
+      "defaultScoreDrop": 0.03,
+      "defaultInterval": "12m_plus",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": false,
+      "studyReality": "CALERIE randomized 220 adults without obesity. A later analysis of available blood samples found a small average effect on DunedinPACE after two years, with no statistically significant effect on the DNA versions of PhenoAge or GrimAge. It did not establish longer life.",
+      "evidenceStatus": "rct_small_signal",
+      "papers": [
+        "waziry2023",
+        "belsky2022",
+        "sehgal2026response"
+      ],
+      "interventionPath": "/interventions/caloric-restriction",
+      "interventionLabel": "Caloric restriction evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=calorie-restriction-calerie",
+      "paper_pmids": [
+        "37118425",
+        "35029144",
+        "42629466"
+      ]
+    },
+    {
+      "id": "glp1-semaglutide-32-week",
+      "shortLabel": "Semaglutide in a 32-week trial",
+      "headlineClaim": "\"Semaglutide reversed epigenetic biological age by 2 to 5 years in 32 weeks.\"",
+      "wherePeopleSeeIt": "2026 GLP-1 longevity headlines and telehealth marketing citing Corley et al. (2026).",
+      "defaultClockId": "grimage-clock-foundation",
+      "defaultScoreDrop": 3.1,
+      "defaultInterval": "6_to_12m",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": true,
+      "studyReality": "The 32-week trial studied adults with HIV-associated changes in body fat. A later analysis of 84 participants found changes in several DNA scores. The researchers expressed differences as rates per year. Their figures don’t measure years of life gained in 32 weeks. The study cannot establish the same effect in healthy adults.",
+      "evidenceStatus": "rct_posthoc_narrow",
+      "papers": [
+        "corley2026",
+        "borrus2026",
+        "moqri2024"
+      ],
+      "interventionPath": "/interventions/glp1-agonists-semaglutide-tirzepatide",
+      "interventionLabel": "GLP-1 agonists evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=glp1-semaglutide-32-week",
+      "paper_pmids": [
+        "42156721",
+        "42850743",
+        "38355974"
+      ]
+    },
+    {
+      "id": "omega3-multivitamin-rct",
+      "shortLabel": "Omega-3 / multivitamin (DO-HEALTH & COSMOS)",
+      "headlineClaim": "\"Daily omega-3 or a multivitamin slowed epigenetic biological aging in large RCTs.\"",
+      "wherePeopleSeeIt": "2025-2026 longevity news and supplement pages citing DO-HEALTH (n=777) or COSMOS (n=958).",
+      "defaultClockId": "grimage-clock-foundation",
+      "defaultScoreDrop": 0.3,
+      "defaultInterval": "12m_plus",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": true,
+      "studyReality": "DO-HEALTH studied omega-3 in 777 older adults over three years. COSMOS studied multivitamins in 958 people over two years. Both found small average differences on some DNA scores. A group average does not tell you how much change a kit can detect in one person or whether you will benefit.",
+      "evidenceStatus": "rct_small_signal",
+      "papers": [
+        "bischoffFerrari2025",
+        "li2026cosmos",
+        "higginsChen2022"
+      ],
+      "interventionPath": "/interventions/omega-3-fatty-acids",
+      "interventionLabel": "Omega-3 fatty acids evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=omega3-multivitamin-rct",
+      "paper_pmids": [
+        "39900648",
+        "41803341",
+        "36277076"
+      ]
+    },
+    {
+      "id": "thymus-triim-cocktail",
+      "shortLabel": "TRIIM thymus cocktail (-1.5 to -2.5 yrs)",
+      "headlineClaim": "\"A growth hormone, DHEA, and metformin cocktail reversed epigenetic aging by 1.5 to 2.5 years.\"",
+      "wherePeopleSeeIt": "Anti-aging clinic pitches and longevity forums citing Fahy et al. (2019).",
+      "defaultClockId": "grimage-clock-foundation",
+      "defaultScoreDrop": 2,
+      "defaultInterval": "12m_plus",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": true,
+      "studyReality": "Uncontrolled open-label 1-year pilot in just 9 men (no placebo or control arm). Mean epigenetic age fell ~1.5 years from baseline (-2.5 years vs no-treatment expectation) and GrimAge fell ~2 years alongside immune cell composition shifts. Without a randomized control arm or clinical disease/mortality endpoints, it cannot establish aging reversal.",
+      "evidenceStatus": "pilot_unreplicated",
+      "papers": [
+        "fahy2019",
+        "sehgal2026reliability",
+        "moqri2024"
+      ],
+      "interventionPath": "/interventions/metformin",
+      "interventionLabel": "Metformin evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=thymus-triim-cocktail",
+      "paper_pmids": [
+        "31496122",
+        "42525215",
+        "38355974"
+      ]
+    },
+    {
+      "id": "protocol-stack-90-day",
+      "shortLabel": "Blueprint / supplement stack (90-day retest)",
+      "headlineClaim": "\"Buy a biological age kit, follow this stack or protocol for 90 days, and verify your age reversed.\"",
+      "wherePeopleSeeIt": "Influencer longevity protocols, Blueprint-style leaderboards, and D2C DNA kit ads.",
+      "defaultClockId": "systemage-generation-lab",
+      "defaultScoreDrop": 2,
+      "defaultInterval": "under_3m",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": false,
+      "defaultCorroborated": false,
+      "studyReality": "A before-and-after pair lacks a comparison group. It cannot separate the effects of individual supplements, unrelated changes, recovery from illness or variation between samples. A lower score on day 90 cannot establish that the routine extended life.",
+      "evidenceStatus": "unproven_consumer_claim",
+      "papers": [
+        "poganik2023",
+        "sehgal2026reliability",
+        "borrus2026",
+        "sehgal2026response"
+      ],
+      "interventionPath": "/protocols/bryan-johnson-blueprint",
+      "interventionLabel": "Bryan Johnson Blueprint graded element by element",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=protocol-stack-90-day",
+      "paper_pmids": [
+        "37086720",
+        "42525215",
+        "42850743",
+        "42629466"
+      ]
+    },
+    {
+      "id": "custom-score-change",
+      "shortLabel": "Check my own or an advertised score drop",
+      "headlineClaim": "Test any claimed biological-age score drop against published reliability and human clinical evidence.",
+      "wherePeopleSeeIt": "Evaluating a retest result, a clinic brochure, or a friend's before-and-after screenshot.",
+      "defaultClockId": "phenoage-blood",
+      "defaultScoreDrop": 2,
+      "defaultInterval": "3_to_6m",
+      "defaultStandardized": true,
+      "defaultNoAcuteStress": true,
+      "defaultCorroborated": false,
+      "studyReality": "A report can document the number a formula returned. To interpret a difference, check the exact methods, the expected variation between visits and what else changed. Two scores alone cannot establish cause.",
+      "evidenceStatus": "unproven_consumer_claim",
+      "papers": [
+        "higginsChen2022",
+        "sehgal2026reliability",
+        "sehgal2026response",
+        "borrus2026"
+      ],
+      "interventionPath": "/interventions/epigenetic-clocks",
+      "interventionLabel": "Epigenetic clocks evidence grade",
+      "interactive_preset_url": "https://longevityfrontier.co/labs/biological-age-claim-check?claim=custom-score-change",
+      "paper_pmids": [
+        "36277076",
+        "42525215",
+        "42629466",
+        "42850743"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "levine2018",
+      "pmid": "29676998",
+      "label": "Levine et al., Aging 2018",
+      "journal": "Aging (Albany NY)",
+      "year": 2018,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/29676998/",
+      "keyFact": "Introduced PhenoAge from nine routine clinical blood markers plus chronological age, trained on mortality risk."
+    },
+    {
+      "id": "liu2018",
+      "pmid": "30596641",
+      "label": "Liu et al., PLOS Medicine 2018",
+      "journal": "PLOS Medicine",
+      "year": 2018,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/30596641/",
+      "keyFact": "Confirmed PhenoAge morbidity and mortality prediction across 11,432 NHANES IV adults over 12.6 years of follow-up."
+    },
+    {
+      "id": "lu2019",
+      "pmid": "30669119",
+      "label": "Lu et al., Aging 2019",
+      "journal": "Aging (Albany NY)",
+      "year": 2019,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/30669119/",
+      "keyFact": "Introduced DNAm GrimAge from methylation surrogates of plasma proteins and smoking; predicts lifespan and healthspan better than first-generation clocks."
+    },
+    {
+      "id": "belsky2022",
+      "pmid": "35029144",
+      "label": "Belsky et al., eLife 2022",
+      "journal": "eLife",
+      "year": 2022,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/35029144/",
+      "keyFact": "Built DunedinPACE from 20-year organ decline in the Dunedin Study, filtering out unreliable CpG probes; validated in five external cohorts."
+    },
+    {
+      "id": "higginsChen2022",
+      "pmid": "36277076",
+      "label": "Higgins-Chen et al., Nature Aging 2022",
+      "journal": "Nature Aging",
+      "year": 2022,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/36277076/",
+      "keyFact": "Showed technical noise creates up to 9-year deviations between replicates of traditional epigenetic clocks; principal-component (PC) retraining brings most replicates within 1.5 years."
+    },
+    {
+      "id": "poganik2023",
+      "pmid": "37086720",
+      "label": "Poganik et al., Cell Metabolism 2023",
+      "journal": "Cell Metabolism",
+      "year": 2023,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/37086720/",
+      "keyFact": "Demonstrated rapid, reversible biological-age spikes during major surgery, pregnancy, and severe COVID-19 that return to baseline upon recovery."
+    },
+    {
+      "id": "waziry2023",
+      "pmid": "37118425",
+      "label": "Waziry et al., Nature Aging 2023 (CALERIE)",
+      "journal": "Nature Aging",
+      "year": 2023,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/37118425/",
+      "keyFact": "CALERIE randomized 220 people. Analysis of blood DNA found a small effect on DunedinPACE and no statistically significant effect on DNA PhenoAge or GrimAge."
+    },
+    {
+      "id": "moqri2023",
+      "pmid": "37657418",
+      "label": "Moqri et al., Cell 2023",
+      "journal": "Cell",
+      "year": 2023,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/37657418/",
+      "keyFact": "Biomarkers of Aging Consortium framework distinguishing predictive biomarkers from clinically validated surrogate endpoints."
+    },
+    {
+      "id": "moqri2024",
+      "pmid": "38355974",
+      "label": "Moqri et al., Nature Medicine 2024",
+      "journal": "Nature Medicine",
+      "year": 2024,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/38355974/",
+      "keyFact": "No consensus clinical validation yet qualifies omic biological-age clocks as surrogate endpoints for longevity interventions."
+    },
+    {
+      "id": "mavrommatis2025",
+      "pmid": "41402269",
+      "label": "Mavrommatis et al., Nature Communications 2025",
+      "journal": "Nature Communications",
+      "year": 2025,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/41402269/",
+      "keyFact": "Unbiased comparison of 14 clocks across 174 incident diseases and mortality (n=18,859, 10-year follow-up): second- and third-generation clocks clearly outperform first-generation clocks."
+    },
+    {
+      "id": "sehgal2026reliability",
+      "pmid": "42525215",
+      "label": "Sehgal et al., Aging Cell 2026",
+      "journal": "Aging Cell",
+      "year": 2026,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42525215/",
+      "keyFact": "Across 18 epigenetic clocks, strong technical reproducibility did not predict biological reliability across short intervals with varying meals, stress, and immune cell composition."
+    },
+    {
+      "id": "sehgal2026response",
+      "pmid": "42629466",
+      "label": "Sehgal et al., Nature Medicine 2026 (TranslAGE)",
+      "journal": "Nature Medicine",
+      "year": 2026,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42629466/",
+      "keyFact": "Harmonized 51 human longitudinal intervention studies across 16 clocks: mortality and pace clocks respond most consistently, while surrogate-endpoint qualification remains a future goal."
+    },
+    {
+      "id": "borrus2026",
+      "pmid": "42850743",
+      "label": "Borrus et al., Aging Cell 2026",
+      "journal": "Aging Cell",
+      "year": 2026,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42850743/",
+      "keyFact": "The authors proposed looking for agreement among several reliable clocks in research, especially those trained on mortality or pace."
+    },
+    {
+      "id": "fitzgerald2021",
+      "pmid": "33844651",
+      "label": "Fitzgerald et al., Aging 2021",
+      "journal": "Aging (Albany NY)",
+      "year": 2021,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/33844651/",
+      "keyFact": "8-week diet/lifestyle pilot RCT (n=43 men 50-72) using saliva Horvath 2013 clock: -3.23 years vs control (p=0.018), -1.96 years vs own baseline (p=0.066)."
+    },
+    {
+      "id": "fahy2019",
+      "pmid": "31496122",
+      "label": "Fahy et al., Aging Cell 2019 (TRIIM)",
+      "journal": "Aging Cell",
+      "year": 2019,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/31496122/",
+      "keyFact": "Uncontrolled open-label 1-year pilot (n=9 men, GH + DHEA + metformin): -1.5 years mean epigenetic age vs baseline (-2.5 years vs no-treatment expectation); no control group or mortality outcome."
+    },
+    {
+      "id": "bischoffFerrari2025",
+      "pmid": "39900648",
+      "label": "Bischoff-Ferrari et al., Nature Aging 2025 (DO-HEALTH)",
+      "journal": "Nature Aging",
+      "year": 2025,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/39900648/",
+      "keyFact": "Post-hoc RCT analysis (n=777 older adults, 3 years): 1 g/day omega-3 slowed PhenoAge, GrimAge2, and DunedinPACE by 2.9 to 3.8 months over 3 years."
+    },
+    {
+      "id": "li2026cosmos",
+      "pmid": "41803341",
+      "label": "Li et al., Nature Medicine 2026 (COSMOS)",
+      "journal": "Nature Medicine",
+      "year": 2026,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/41803341/",
+      "keyFact": "Prespecified 2-year RCT analysis (n=958): daily multivitamin slowed PCGrimAge (-0.113 yrs/yr) and PCPhenoAge (-0.214 yrs/yr); cocoa extract had no effect; clinical aging relevance remains unproven."
+    },
+    {
+      "id": "corley2026",
+      "pmid": "42156721",
+      "label": "Corley et al., Nature Communications 2026",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42156721/",
+      "keyFact": "Post-hoc exploratory analysis of a 32-week phase 2b RCT in HIV-associated lipohypertrophy (n=84): semaglutide reduced PhenoAge (-4.9 yrs/yr), PCGrimAge (-3.1), GrimAge V2 (-2.3), OMICmAge (-2.2), and DunedinPACE (-0.09); generalizability limited."
+    },
+    {
+      "id": "shokhirev2024",
+      "pmid": "39411517",
+      "label": "Shokhirev et al., Frontiers in Aging 2024",
+      "journal": "Frontiers in Aging",
+      "year": 2024,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/39411517/",
+      "keyFact": "Maker-authored buccal DNAm clock (CheekAge) trained on 8,000+ cheek samples."
+    },
+    {
+      "id": "shokhirev2025",
+      "pmid": "40050559",
+      "label": "Shokhirev & Johnson, GeroScience 2025",
+      "journal": "GeroScience",
+      "year": 2025,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/40050559/",
+      "keyFact": "Maker-authored study linking CheekAge to disease and all-cause mortality using blood methylation datasets rather than cheek swabs."
+    },
+    {
+      "id": "mei2023",
+      "pmid": "37702598",
+      "label": "Mei et al., Aging 2023",
+      "journal": "Aging (Albany NY)",
+      "year": 2023,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/37702598/",
+      "keyFact": "Co-founder lab paper showing standard elastic-net clocks have low individual resolution and introducing a methylation noise-barometer method."
+    },
+    {
+      "id": "mei2025",
+      "pmid": "40560445",
+      "label": "Mei et al., GeroScience 2025",
+      "journal": "GeroScience",
+      "year": 2025,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/40560445/",
+      "keyFact": "Co-founder lab critique of linear age-clock assumptions; not a prospective independent mortality cohort validation of SystemAge organ scores."
+    },
+    {
+      "id": "kristic2014",
+      "pmid": "24325898",
+      "label": "Kristic et al., J Gerontol 2014",
+      "journal": "Journals of Gerontology Series A",
+      "year": 2014,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/24325898/",
+      "keyFact": "Genos-affiliated study showing three IgG glycans explained up to 58% of chronological age variance in 5,117 Europeans."
+    },
+    {
+      "id": "pribic2025",
+      "pmid": "40750782",
+      "label": "Pribic et al., npj Aging 2025",
+      "journal": "npj Aging",
+      "year": 2025,
+      "href": "https://pubmed.ncbi.nlm.nih.gov/40750782/",
+      "keyFact": "Small pilot subset (n=26) of CALERIE Phase 2 reporting borderline IgG glycan shifts after 2 years of calorie restriction (p=0.051 vs baseline)."
+    }
+  ]
+}
