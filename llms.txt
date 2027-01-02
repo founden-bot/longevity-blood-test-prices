@@ -1,8 +1,11 @@
 # US blood test prices without insurance (open data by Longevity Review)
 
-> 79 blood tests at 13 US sellers, 1210 prices read on each seller's own page, order fees included. Newest read 2026-12-30. CC BY 4.0.
+> 79 blood tests at 13 US sellers, 1344 prices read on each seller's own page, order fees included. Newest read 2026-12-31. CC BY 4.0.
 
 - Live comparison: https://longevityfrontier.co/labs/tests
+- Compare two public test menus (discontinued or renamed bundles): https://longevityfrontier.co/labs/compare-test-menus
+- Quest and Labcorp test code lookup: https://longevityfrontier.co/labs/test-code-lookup
+- Named lab packages compared (105 panels): https://longevityfrontier.co/labs/packages
 - January baseline checklist: https://longevityfrontier.co/labs/new-year-blood-test-checklist
 - How to compare one draw by test, state and lab: https://github.com/founden-bot/longevity-blood-test-prices/blob/main/skills/us-blood-test-prices/SKILL.md
 - Price study, beside what insurers and Medicare pay: https://longevityfrontier.co/labs/blood-test-price-study
@@ -38,7 +41,7 @@
 - Urine albumin-to-creatinine ratio: $16 at Anabolic Insights (Labcorp). https://longevityfrontier.co/labs/tests/uacr-kidney-urine
 - Creatine kinase, total: $6 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/creatine-kinase
 - Lipase: $12 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/lipase
-- Leptin: $33 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/leptin
+- Leptin: $31.09 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/leptin
 - Ferritin: $19 at Anabolic Insights (Labcorp). https://longevityfrontier.co/labs/tests/ferritin-test
 - Serum iron and iron-binding capacity: $19 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/iron-tibc
 - 25-hydroxy vitamin D: $18 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/vitamin-d-test
@@ -47,12 +50,12 @@
 - Red-cell magnesium: $16 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/magnesium-rbc
 - Serum zinc: $14 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/zinc
 - Serum or plasma copper: $22 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/copper
-- Serum or plasma iodine: $41 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/iodine
+- Serum or plasma iodine: $38.85 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/iodine
 - Methylmalonic acid: $32 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/methylmalonic-acid
 - Vitamin A (retinol): $21 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-a
 - Whole-blood vitamin B1 (thiamine): $32 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-b1
 - Plasma vitamin B6: $40 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-b6
-- Plasma vitamin C: $28 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-c
+- Plasma vitamin C: $26.47 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/vitamin-c
 - Thyroid-stimulating hormone: $7 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/tsh-test
 - Free thyroxine: $14 at Anabolic Insights (Quest). https://longevityfrontier.co/labs/tests/free-t4
 - Free triiodothyronine: $22 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/free-t3
@@ -86,10 +89,10 @@
 - Measles, mumps and rubella immunity (MMR titer): $66 at Private MD Labs (Quest). https://longevityfrontier.co/labs/tests/mmr-titer
 - Chickenpox immunity (varicella titer): $26.12 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/varicella-titer
 - Hepatitis B immunity (surface antibody, with a number): $25.49 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/hepatitis-b-titer
-- Tuberculosis blood test (QuantiFERON-TB Gold Plus): $85.30 at Mito Health (Quest). https://longevityfrontier.co/labs/tests/tb-blood-test
+- Tuberculosis blood test (QuantiFERON-TB Gold Plus): $81.80 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/tb-blood-test
 - Alzheimer's blood test (p-tau217): $203 at GoodLabs (Labcorp). https://longevityfrontier.co/labs/tests/alzheimers-blood-test
 - APOE gene test (e2, e3, e4): $120.84 at Mito Health (Quest). https://longevityfrontier.co/labs/tests/apoe-gene-test
 - Lead in blood: $23 at GoodLabs (Quest). https://longevityfrontier.co/labs/tests/lead
-- Mercury in blood: $32 at CalaDX (Labcorp). https://longevityfrontier.co/labs/tests/mercury
+- Mercury in blood: $29.96 at Mito Health (Labcorp). https://longevityfrontier.co/labs/tests/mercury
 
 Older files in data/, docs/ and reports/ are snapshots from November and December 2026 whose prices are not updated.

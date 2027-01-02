@@ -1,7 +1,7 @@
 slug,name,short_name,group,lowest_total_usd,lowest_seller,lab,price_usd,order_fee_usd,highest_total_usd,sellers_compared,insurers_paid_lab_2025_middle_usd,medicare_pays_lab_2026_usd,read_on,url
 apob,Apolipoprotein B,ApoB,Heart,19,Anabolic Insights,Quest,19,0,90,11,14.59,21.09,2026-12-30,https://longevityfrontier.co/labs/tests/apob-blood-test
 lpa,Lipoprotein(a),Lp(a),Heart,24,GoodLabs,Labcorp,16,8,51.9,11,11.54,14.32,2026-12-28,https://longevityfrontier.co/labs/tests/lipoprotein-a-test
-nmr-lipoprofile,LDL particle number (NMR LipoProfile),NMR LipoProfile,Heart,50,GoodLabs,Quest,38,12,183,7,,,2026-12-29,https://longevityfrontier.co/labs/tests/nmr-lipoprofile
+nmr-lipoprofile,LDL particle number (NMR LipoProfile),NMR LipoProfile,Heart,50,GoodLabs,Quest,38,12,183,8,,,2026-12-29,https://longevityfrontier.co/labs/tests/nmr-lipoprofile
 lipid-panel,Cholesterol and triglycerides,Lipid panel,Heart,10,Anabolic Insights,Quest,10,0,65,11,10.85,13.39,2026-12-30,https://longevityfrontier.co/labs/tests/lipid-panel-cholesterol-test
 hs-crp,High-sensitivity C-reactive protein,hs-CRP,Heart,19,Anabolic Insights,Labcorp,19,0,71,12,10.38,12.95,2026-12-30,https://longevityfrontier.co/labs/tests/hs-crp-test
 homocysteine,Homocysteine,Homocysteine,Heart,18,Anabolic Insights,Quest,18,0,81,11,13.8,17.92,2026-12-30,https://longevityfrontier.co/labs/homocysteine-test
@@ -10,7 +10,7 @@ lp-pla2,Lp-PLA2 activity,Lp-PLA2,Heart,48,GoodLabs,Quest,36,12,115,7,31.49,46.31
 oxidized-ldl,Oxidized LDL (oxLDL),Oxidized LDL,Heart,48,JustLabs,Quest,30,18,169,8,,,2026-12-28,https://longevityfrontier.co/labs/tests/oxidized-ldl
 tmao,Trimethylamine N-oxide,TMAO,Heart,40,GoodLabs,Labcorp,32,8,169,7,,,2026-12-28,https://longevityfrontier.co/labs/tests/tmao
 fibrinogen,Fibrinogen activity,Fibrinogen,Heart,22,GoodLabs,Quest,10,12,42.9,7,7.42,9.72,2026-12-28,https://longevityfrontier.co/labs/tests/fibrinogen
-mthfr-gene-test,MTHFR gene test (C677T and A1298C),MTHFR gene,Heart,83,GoodLabs,Labcorp,75,8,145,4,,,2026-12-29,https://longevityfrontier.co/labs/tests/mthfr-gene-test
+mthfr-gene-test,MTHFR gene test (C677T and A1298C),MTHFR gene,Heart,83,GoodLabs,Labcorp,75,8,179.99,5,,,2026-12-29,https://longevityfrontier.co/labs/tests/mthfr-gene-test
 hba1c,Hemoglobin A1c,HbA1c,Blood sugar and organs,9,Anabolic Insights,Quest,9,0,45,11,8.25,9.71,2026-12-30,https://longevityfrontier.co/labs/tests/a1c-test
 fasting-insulin,Fasting insulin,Insulin,Blood sugar and organs,7,Anabolic Insights,Quest,7,0,44,9,9,11.43,2026-12-30,https://longevityfrontier.co/labs/tests/fasting-insulin-test
 fasting-glucose,Fasting glucose,Glucose,Blood sugar and organs,5,Anabolic Insights,Quest,5,0,40,8,3.73,3.93,2026-12-30,https://longevityfrontier.co/labs/tests/fasting-glucose
@@ -18,14 +18,14 @@ uric-acid,Uric acid,Uric acid,Blood sugar and organs,9.5,Anabolic Insights,Quest
 c-peptide,C-peptide,C-peptide,Blood sugar and organs,21,Anabolic Insights,Labcorp,21,0,79,9,16.83,20.81,2026-12-30,https://longevityfrontier.co/labs/tests/c-peptide
 cmp,Comprehensive metabolic panel,CMP,Blood sugar and organs,7,Anabolic Insights,Quest,7,0,55,11,9.11,10.56,2026-12-30,https://longevityfrontier.co/labs/tests/cmp-blood-test
 cbc-with-differential,Complete blood count with differential,CBC,Blood sugar and organs,7,Anabolic Insights,Quest,7,0,35.9,11,6.89,7.77,2026-12-30,https://longevityfrontier.co/labs/tests/cbc-blood-test
-blood-type-test,Blood type (ABO and Rh),Blood type,Blood sugar and organs,19.99,Anabolic Insights,Quest,19.99,0,94.6,9,,,2026-12-30,https://longevityfrontier.co/labs/tests/blood-type-test
+blood-type-test,Blood type (ABO and Rh),Blood type,Blood sugar and organs,19.99,Anabolic Insights,Quest,19.99,0,94.6,10,,,2026-12-30,https://longevityfrontier.co/labs/tests/blood-type-test
 hepatic-liver-panel,Hepatic function panel,Liver panel,Blood sugar and organs,9.95,Anabolic Insights,Quest,9.95,0,43,8,7.06,8.17,2026-12-30,https://longevityfrontier.co/labs/tests/hepatic-liver-panel
 ggt,Gamma-glutamyl transferase,GGT,Blood sugar and organs,9,Anabolic Insights,Labcorp,9,0,59,10,5.77,7.2,2026-12-30,https://longevityfrontier.co/labs/tests/ggt
 cystatin-c,Cystatin C with eGFR,Cystatin C,Blood sugar and organs,24,Anabolic Insights,Labcorp,24,0,255,9,13.38,18.52,2026-12-30,https://longevityfrontier.co/labs/tests/cystatin-c
 uacr-kidney-urine,Urine albumin-to-creatinine ratio,uACR,Blood sugar and organs,16,Anabolic Insights,Labcorp,16,0,79,10,9.21,10.96,2026-12-30,https://longevityfrontier.co/labs/tests/uacr-kidney-urine
 creatine-kinase,"Creatine kinase, total",CK,Blood sugar and organs,6,Anabolic Insights,Quest,6,0,40,7,5.68,6.51,2026-12-30,https://longevityfrontier.co/labs/tests/creatine-kinase
 lipase,Lipase,Lipase,Blood sugar and organs,12,Anabolic Insights,Quest,12,0,71.5,10,6.1,6.89,2026-12-30,https://longevityfrontier.co/labs/tests/lipase
-leptin,Leptin,Leptin,Blood sugar and organs,33,CalaDX,Labcorp,33,0,99,11,,,2026-12-28,https://longevityfrontier.co/labs/tests/leptin
+leptin,Leptin,Leptin,Blood sugar and organs,31.09,Mito Health,Labcorp,19.59,11.5,99,11,,,2026-12-30,https://longevityfrontier.co/labs/tests/leptin
 ferritin,Ferritin,Ferritin,"Iron, vitamins and minerals",19,Anabolic Insights,Labcorp,19,0,59,10,11.45,13.63,2026-12-30,https://longevityfrontier.co/labs/tests/ferritin-test
 iron-tibc,Serum iron and iron-binding capacity,Iron + TIBC,"Iron, vitamins and minerals",19,GoodLabs,Quest,7,12,55,8,12.49,15.21,2026-12-28,https://longevityfrontier.co/labs/tests/iron-tibc
 vitamin-d,25-hydroxy vitamin D,Vitamin D,"Iron, vitamins and minerals",18,Anabolic Insights,Quest,18,0,99,11,24.12,29.6,2026-12-30,https://longevityfrontier.co/labs/tests/vitamin-d-test
@@ -34,12 +34,12 @@ folate,Serum folate,Folate,"Iron, vitamins and minerals",15,Anabolic Insights,La
 magnesium-rbc,Red-cell magnesium,Magnesium RBC,"Iron, vitamins and minerals",16,GoodLabs,Labcorp,8,8,72,9,6,6.7,2026-12-28,https://longevityfrontier.co/labs/tests/magnesium-rbc
 zinc,Serum zinc,Zinc,"Iron, vitamins and minerals",14,Anabolic Insights,Quest,14,0,200.3,11,9.21,11.39,2026-12-30,https://longevityfrontier.co/labs/tests/zinc
 copper,Serum or plasma copper,Copper,"Iron, vitamins and minerals",22,GoodLabs,Labcorp,14,8,63,8,10.11,12.41,2026-12-28,https://longevityfrontier.co/labs/tests/copper
-iodine,Serum or plasma iodine,Iodine,"Iron, vitamins and minerals",41,CalaDX,Labcorp,41,0,154,10,,,2026-12-28,https://longevityfrontier.co/labs/tests/iodine
+iodine,Serum or plasma iodine,Iodine,"Iron, vitamins and minerals",38.85,Mito Health,Labcorp,27.35,11.5,154,10,,,2026-12-30,https://longevityfrontier.co/labs/tests/iodine
 methylmalonic-acid,Methylmalonic acid,MMA,"Iron, vitamins and minerals",32,GoodLabs,Labcorp,24,8,145.9,9,14.92,21.21,2026-12-28,https://longevityfrontier.co/labs/tests/methylmalonic-acid
 vitamin-a,Vitamin A (retinol),Vitamin A,"Iron, vitamins and minerals",21,GoodLabs,Labcorp,13,8,76,9,9.39,11.61,2026-12-28,https://longevityfrontier.co/labs/tests/vitamin-a
 vitamin-b1,Whole-blood vitamin B1 (thiamine),Vitamin B1,"Iron, vitamins and minerals",32,GoodLabs,Labcorp,24,8,49.99,4,17.17,21.23,2026-12-28,https://longevityfrontier.co/labs/tests/vitamin-b1
-vitamin-b6,Plasma vitamin B6,Vitamin B6,"Iron, vitamins and minerals",40,GoodLabs,Labcorp,32,8,114,8,22.66,28.1,2026-12-28,https://longevityfrontier.co/labs/tests/vitamin-b6
-vitamin-c,Plasma vitamin C,Vitamin C,"Iron, vitamins and minerals",28,CalaDX,Labcorp,28,0,108,9,7.6,9.89,2026-12-28,https://longevityfrontier.co/labs/tests/vitamin-c
+vitamin-b6,Plasma vitamin B6,Vitamin B6,"Iron, vitamins and minerals",40,GoodLabs,Labcorp,32,8,113,7,22.66,28.1,2026-12-28,https://longevityfrontier.co/labs/tests/vitamin-b6
+vitamin-c,Plasma vitamin C,Vitamin C,"Iron, vitamins and minerals",26.47,Mito Health,Labcorp,14.97,11.5,108,9,7.6,9.89,2026-12-30,https://longevityfrontier.co/labs/tests/vitamin-c
 tsh-thyroid,Thyroid-stimulating hormone,TSH,Thyroid and hormones,7,Anabolic Insights,Quest,7,0,55,11,14.9,16.8,2026-12-30,https://longevityfrontier.co/labs/tests/tsh-test
 free-t4,Free thyroxine,Free T4,Thyroid and hormones,14,Anabolic Insights,Quest,14,0,40,9,7.49,9.02,2026-12-30,https://longevityfrontier.co/labs/tests/free-t4
 free-t3,Free triiodothyronine,Free T3,Thyroid and hormones,22,GoodLabs,Quest,10,12,89,10,13.57,16.94,2026-12-28,https://longevityfrontier.co/labs/tests/free-t3
@@ -63,18 +63,18 @@ cortisol,Cortisol,Cortisol,Thyroid and hormones,18,Anabolic Insights,Labcorp,18,
 aldosterone-renin-ratio,"Aldosterone, renin and their ratio",Aldosterone-renin ratio,Thyroid and hormones,63,GoodLabs,Quest,51,12,348.97,6,,,2026-12-29,https://longevityfrontier.co/labs/tests/aldosterone-renin-ratio
 pth,"Parathyroid hormone, intact",PTH,Thyroid and hormones,44,GoodLabs,Quest,32,12,118.5,8,35.98,41.28,2026-12-28,https://longevityfrontier.co/labs/tests/pth
 igf-1,Insulin-like growth factor 1,IGF-1,Thyroid and hormones,32,GoodLabs,Labcorp,24,8,139,10,16.46,21.26,2026-12-28,https://longevityfrontier.co/labs/igf-1-test
-psa-total,"Prostate-specific antigen, total",PSA,Thyroid and hormones,19.85,Mito Health,Quest,4.85,15,75,10,15.46,18.39,2026-12-28,https://longevityfrontier.co/labs/tests/psa-total
+psa-total,"Prostate-specific antigen, total",PSA,Thyroid and hormones,19.85,Mito Health,Quest,4.85,15,75,10,15.46,18.39,2026-12-30,https://longevityfrontier.co/labs/tests/psa-total
 crp,"C-reactive protein, standard",CRP,Inflammation and immunity,14,GoodLabs,Labcorp,6,8,43.9,7,4.5,5.18,2026-12-28,https://longevityfrontier.co/labs/tests/crp
 sed-rate,Erythrocyte sedimentation rate,ESR (sed rate),Inflammation and immunity,11,GoodLabs,Labcorp,3,8,39,8,2.3,2.7,2026-12-28,https://longevityfrontier.co/labs/tests/sed-rate
 ana,"Antinuclear antibody screen, with titer and pattern",ANA,Inflammation and immunity,18,GoodLabs,Quest,6,12,64,8,9.85,12.09,2026-12-28,https://longevityfrontier.co/labs/tests/ana
 rheumatoid-factor,Rheumatoid factor,Rheumatoid factor,Inflammation and immunity,15,Anabolic Insights,Quest,15,0,38,8,4.71,5.67,2026-12-30,https://longevityfrontier.co/labs/tests/rheumatoid-factor
-anti-ccp,Anti-CCP antibodies (rheumatoid arthritis),Anti-CCP,Inflammation and immunity,28,CalaDX,Labcorp,28,0,47,5,,,2026-12-29,https://longevityfrontier.co/labs/tests/anti-ccp
+anti-ccp,Anti-CCP antibodies (rheumatoid arthritis),Anti-CCP,Inflammation and immunity,28,CalaDX,Labcorp,28,0,47,5,,,2026-12-30,https://longevityfrontier.co/labs/tests/anti-ccp
 celiac-blood-test,Celiac disease antibodies (tTG-IgA) with total IgA,Celiac test,Inflammation and immunity,55.99,TestWell,Quest,49.99,6,294,7,17.04,20.83,2026-12-29,https://longevityfrontier.co/labs/tests/celiac-blood-test
 mmr-titer,"Measles, mumps and rubella immunity (MMR titer)",MMR titer,Inflammation and immunity,66,Private MD Labs,Quest,66,0,412.79,7,,,2026-12-30,https://longevityfrontier.co/labs/tests/mmr-titer
 varicella-titer,Chickenpox immunity (varicella titer),Varicella titer,Inflammation and immunity,26.12,Mito Health,Labcorp,14.62,11.5,71,7,,,2026-12-30,https://longevityfrontier.co/labs/tests/varicella-titer
 hepatitis-b-titer,"Hepatitis B immunity (surface antibody, with a number)",Hepatitis B titer,Inflammation and immunity,25.49,Mito Health,Labcorp,13.99,11.5,89,5,,,2026-12-30,https://longevityfrontier.co/labs/tests/hepatitis-b-titer
-tb-blood-test,Tuberculosis blood test (QuantiFERON-TB Gold Plus),TB blood test,Inflammation and immunity,85.3,Mito Health,Quest,70.3,15,240,8,,,2026-12-30,https://longevityfrontier.co/labs/tests/tb-blood-test
+tb-blood-test,Tuberculosis blood test (QuantiFERON-TB Gold Plus),TB blood test,Inflammation and immunity,81.8,Mito Health,Labcorp,70.3,11.5,240,8,,,2026-12-30,https://longevityfrontier.co/labs/tests/tb-blood-test
 alzheimers-blood-test,Alzheimer's blood test (p-tau217),p-tau217,Brain and memory,203,GoodLabs,Labcorp,195,8,282,3,,,2026-12-28,https://longevityfrontier.co/labs/tests/alzheimers-blood-test
-apoe-gene-test,"APOE gene test (e2, e3, e4)",APOE gene,Brain and memory,120.84,Mito Health,Quest,105.84,15,228.9,5,,,2026-12-28,https://longevityfrontier.co/labs/tests/apoe-gene-test
+apoe-gene-test,"APOE gene test (e2, e3, e4)",APOE gene,Brain and memory,120.84,Mito Health,Quest,105.84,15,228.9,5,,,2026-12-30,https://longevityfrontier.co/labs/tests/apoe-gene-test
 lead,Lead in blood,Lead,Metals,23,GoodLabs,Quest,11,12,59,9,9.69,12.11,2026-12-28,https://longevityfrontier.co/labs/tests/lead
-mercury,Mercury in blood,Mercury,Metals,32,CalaDX,Labcorp,32,0,104.9,8,12.52,16.26,2026-12-28,https://longevityfrontier.co/labs/tests/mercury
+mercury,Mercury in blood,Mercury,Metals,29.96,Mito Health,Labcorp,18.46,11.5,104.9,8,12.52,16.26,2026-12-30,https://longevityfrontier.co/labs/tests/mercury
