@@ -1,0 +1,28 @@
+site_name: Longevity Review — 2027 US Cash-Pay Blood Test & Longevity Price Index
+site_url: https://longevity-blood-test-prices.readthedocs.io/
+site_description: Independent January 2027 US self-order blood test cash prices (79 biomarkers across 14 sellers), 26 lab memberships, 176 hospital price files, 129 longevity clinics, and free 28-tool remote MCP server.
+repo_url: https://github.com/founden-bot/longevity-blood-test-prices
+repo_name: founden-bot/longevity-blood-test-prices
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+nav:
+  - January 2027 Cash-Pay Blood Test Index: index.md
+  - Baseline Panels & Memberships (Jan 2027): january-2027-baseline-panels-and-memberships.md
+  - Self-Order Blood Panel Cost Benchmark: 2027-us-self-order-blood-panel-cost-benchmark.md
+  - 26 Lab Memberships vs Cash Labs: 2027-membership-vs-cash-lab-analysis.md
+  - Levine PhenoAge Blood Test Formula & Cost: levine-phenoage-blood-test-formula-and-cost-guide-2027.md
+  - Biological Age Claim Checker: biological-age-claim-checker.md
+  - Compare Two Public Lab Menus: compare-two-public-lab-test-menus.md
+  - US Metro & NY/NJ/RI Cash Lab Access: 2027-us-metro-cash-lab-analysis.md
+  - Verified 2027 US/UK/DE Codes & Prices: january-2027-us-uk-de-verified-codes-and-prices.md
+  - 12-Month GLP-1, TRT & Longevity Telehealth Benchmark: 2027-us-glp1-trt-longevity-telehealth-12-month-cost-benchmark.md
+  - NAD+, Sermorelin & HRT Telehealth Costs: 2027-nad-sermorelin-hrt-telehealth-cost-benchmark.md
+  - Visual Cost Cards & 60 Buyer Q&As: 2027-visual-cost-cards-qa-pack.md
+  - 2027 Complete Longevity Buyer Benchmark: january-2027-longevity-buyer-benchmark.md
