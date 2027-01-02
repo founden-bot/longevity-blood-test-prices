@@ -4,6 +4,15 @@ What one blood test costs when you order it yourself in the US, with no doctor's
 
 Newest prices read December 31, 2026. [Compare your tests by state](https://longevityfrontier.co/labs/tests), [check if two public test menus are equivalent after a bundle is discontinued or renamed](https://longevityfrontier.co/labs/compare-test-menus), or [look up Quest and Labcorp test codes](https://longevityfrontier.co/labs/test-code-lookup). For a repeat draw, match the test method, collection format, and lab first. A seller can charge one fee for the whole order, so adding the individual totals can overstate the cost.
 
+
+## Live Interactive Mirrors & AI Agent Discovery (January 2, 2027)
+
+- **Live Self-Order Blood Test Comparison (14 US Sellers, 79 Tests):** [longevityfrontier.co/labs/compare](https://longevityfrontier.co/labs/compare)
+- **Read the Docs Documentation & `llms.txt` Mirror (DR 92+):** [longevity-blood-test-prices.readthedocs.io/en/latest/](https://longevity-blood-test-prices.readthedocs.io/en/latest/) | [llms.txt](https://longevity-blood-test-prices.readthedocs.io/en/latest/llms.txt)
+- **Interactive 79-Biomarker US Blood Test Price Finder (Hugging Face Space):** [huggingface.co/spaces/longevityreview/us-blood-test-price-finder](https://huggingface.co/spaces/longevityreview/us-blood-test-price-finder)
+- **Are.na Curated January 2027 Bloodwork Channel:** [are.na/longevity-review/january-2027-us-cash-pay-blood-test-longevity-panel-prices](https://www.are.na/longevity-review/january-2027-us-cash-pay-blood-test-longevity-panel-prices)
+- **AI Agent & MCP Registries (Zero-Auth v2.16.0, 28 Tools):** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/co.longevityfrontier/longevity-review) | [A2A Directory](https://a2a.directory/agents/longevity-review) | [Agenstry](https://agenstry.com/agents/longevityfrontier.co) | [Global A2A Registry](https://www.a2a-registry.org/agent/co.longevityfrontier.longevity_review) | [Glama](https://glama.ai/mcp/connectors/co.longevityfrontier/longevity-review) | [mcpservers.org](https://mcpservers.org/servers/longevityfrontier-co-api-mcp)
+
 ## Short answers
 
 - **How much does an ApoB test cost without insurance?** From $19 with the fee (Anabolic Insights, drawn at Quest) to $90 (Private MD Labs). [All sellers](https://longevityfrontier.co/labs/tests/apob-blood-test)
