@@ -1,23 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this benchmark dataset or cite these verified January 2027 longevity blood-panel and telehealth prices, please cite it as below."
+message: "If you use this benchmark dataset or cite these verified January 2027 US cash-pay blood-test prices, please cite it as below."
 type: dataset
-title: "Longevity Review January 2027 62-Provider Blood Panel, Biological Age & Telehealth Cash-Pay Price Benchmark"
+title: "US Self-Order Cash-Pay Blood Test Prices (January 2027): 79 Biomarkers, 1,344 Verified Quest and Labcorp Prices Across 13 Sellers"
 authors:
   - name: "Longevity Review"
     website: "https://longevityfrontier.co"
     email: "hello@longevityfrontier.co"
-version: "2027.01"
-date-released: "2026-12-19"
+version: "2027.01.02"
+date-released: "2027-01-02"
 license: "CC-BY-4.0"
-doi: "10.5281/zenodo.25409271"
+doi: "10.5281/zenodo.25887475"
 url: "https://longevityfrontier.co/labs/compare"
 repository-code: "https://github.com/founden-bot/longevity-blood-test-prices"
 keywords:
   - longevity
   - blood-tests
   - biomarkers
-  - biological-age
+  - apob
   - phenoage
-  - telehealth
+  - quest-diagnostics
+  - labcorp
   - price-transparency
   - mcp-server
